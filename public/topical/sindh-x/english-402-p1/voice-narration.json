@@ -1,0 +1,237 @@
+{
+  "paperId": "voice-narration",
+  "title": "Voice and Narration Mastery",
+  "subjectCode": "402",
+  "subjectName": "English Grammar",
+  "paperType": "MCQ",
+  "topic": "Voice and Narration",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Choose the correct Passive Voice for the sentence: 'The students are writing a poem.'",
+      "options": {
+        "a": "A poem is written by the students.",
+        "b": "A poem is being written by the students.",
+        "c": "A poem has been written by the students.",
+        "d": "A poem was being written by the students."
+      },
+      "correctAnswer": "B",
+      "explanation": "The original sentence is in the Present Continuous Tense. The passive structure requires 'is/am/are + being + past participle'.",
+      "subtopic": "Present Continuous Passive",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Convert the following sentence into Indirect Narration: She said, 'I am happy to be here today.'",
+      "options": {
+        "a": "She said that she was happy to be there today.",
+        "b": "She said that she was happy to be here that day.",
+        "c": "She said that she was happy to be there that day.",
+        "d": "She says that she is happy to be there that day."
+      },
+      "correctAnswer": "C",
+      "explanation": "The tense (am -> was) and time/place words (here -> there, today -> that day) must all be shifted in Indirect Speech.",
+      "subtopic": "Narration: Statement (Tense Shift)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Choose the correct Active Voice for the sentence: 'The bell was rung by the peon.'",
+      "options": {
+        "a": "The peon rings the bell.",
+        "b": "The peon rang the bell.",
+        "c": "The peon has rung the bell.",
+        "d": "The peon was ringing the bell."
+      },
+      "correctAnswer": "B",
+      "explanation": "The passive form 'was rung' indicates the Simple Past Tense, so the active form must be 'rang'.",
+      "subtopic": "Simple Past Active",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Convert to Indirect Speech: The teacher said to the student, 'Why are you late?'",
+      "options": {
+        "a": "The teacher asked the student why he was late.",
+        "b": "The teacher asked the student why was he late.",
+        "c": "The teacher asked the student why he is late.",
+        "d": "The teacher said why he was late."
+      },
+      "correctAnswer": "A",
+      "explanation": "For interrogative sentences, 'said to' changes to 'asked', the structure becomes assertive (Subject + Verb), and the tense shifts (are -> was).",
+      "subtopic": "Narration: Interrogative",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Choose the correct Passive Voice for: 'We can solve this problem.'",
+      "options": {
+        "a": "This problem is solved by us.",
+        "b": "This problem was solved by us.",
+        "c": "This problem can be solved by us.",
+        "d": "This problem could be solved by us."
+      },
+      "correctAnswer": "C",
+      "explanation": "Passive voice for modal verbs uses the structure: Modal + be + Past Participle.",
+      "subtopic": "Modal Verb Passive",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Convert to Indirect Speech: My father asked me, 'What is your name?'",
+      "options": {
+        "a": "My father asked me what your name was.",
+        "b": "My father asked me what my name was.",
+        "c": "My father asked me what is my name.",
+        "d": "My father asked me that what my name was."
+      },
+      "correctAnswer": "B",
+      "explanation": "Pronoun ('your' to 'my') and tense ('is' to 'was') shifts are required, and the wh-word acts as the connector.",
+      "subtopic": "Narration: Interrogative (Wh-word)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Choose the correct Passive Voice: 'Who broke the glass?'",
+      "options": {
+        "a": "By whom was the glass broken?",
+        "b": "By whom the glass was broken?",
+        "c": "The glass was broken by whom?",
+        "d": "Who was the glass broken by?"
+      },
+      "correctAnswer": "A",
+      "explanation": "The active subject 'Who' changes to 'By whom' in the passive voice, maintaining the interrogative structure.",
+      "subtopic": "Passive: Interrogative ('Who')",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Convert to Indirect Speech: The officer commanded the soldiers, 'March forward.'",
+      "options": {
+        "a": "The officer told the soldiers to march forward.",
+        "b": "The officer ordered the soldiers to march forward.",
+        "c": "The officer commanded the soldiers that they should march forward.",
+        "d": "The officer asked the soldiers if they march forward."
+      },
+      "correctAnswer": "B",
+      "explanation": "Imperative sentences convert using a suitable reporting verb (ordered) followed by 'to' + base verb.",
+      "subtopic": "Narration: Imperative",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Choose the correct Passive Voice: 'The mechanic had fixed the car.'",
+      "options": {
+        "a": "The car was fixed by the mechanic.",
+        "b": "The car has been fixed by the mechanic.",
+        "c": "The car had been fixed by the mechanic.",
+        "d": "The car is fixed by the mechanic."
+      },
+      "correctAnswer": "C",
+      "explanation": "The Passive Voice for the Past Perfect Tense is: Object + had been + Past Participle + by + Subject.",
+      "subtopic": "Past Perfect Passive",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Convert to Indirect Speech: He said to me, 'I did not see you yesterday.'",
+      "options": {
+        "a": "He told me that he did not see me the day before.",
+        "b": "He told me that he had not seen me yesterday.",
+        "c": "He told me that he had not seen me the previous day.",
+        "d": "He told me that he had not seen you the previous day."
+      },
+      "correctAnswer": "C",
+      "explanation": "The Simple Past ('did not see') changes to Past Perfect ('had not seen'). 'Yesterday' changes to 'the previous day'.",
+      "subtopic": "Narration: Simple Past Shift",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Choose the correct Active Voice: 'A noise was being made by the children.'",
+      "options": {
+        "a": "The children make a noise.",
+        "b": "The children were making a noise.",
+        "c": "The children made a noise.",
+        "d": "The children have made a noise."
+      },
+      "correctAnswer": "B",
+      "explanation": "'Was being made' is the Passive Voice of the Past Continuous Tense ('were making').",
+      "subtopic": "Past Continuous Active",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Convert to Indirect Speech: The priest said, 'May God save us all!'",
+      "options": {
+        "a": "The priest prayed that God might save them all.",
+        "b": "The priest said that God may save them all.",
+        "c": "The priest wished that God saved them all.",
+        "d": "The priest asked if God might save us all."
+      },
+      "correctAnswer": "A",
+      "explanation": "Exclamatory/Optative sentences use a reporting verb like 'prayed', 'may' changes to 'might', and pronouns shift ('us' to 'them').",
+      "subtopic": "Narration: Optative Sentence",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Choose the correct Passive Voice: 'I will write a novel.'",
+      "options": {
+        "a": "A novel is written by me.",
+        "b": "A novel will be written by me.",
+        "c": "A novel would be written by me.",
+        "d": "A novel was written by me."
+      },
+      "correctAnswer": "B",
+      "explanation": "The Passive Voice for the Simple Future Tense is: Object + will be + Past Participle + by + Subject.",
+      "subtopic": "Simple Future Passive",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Convert to Indirect Speech: She said, 'Wow! That is a great performance.'",
+      "options": {
+        "a": "She exclaimed with joy that that was a great performance.",
+        "b": "She said that that was a great performance.",
+        "c": "She exclaimed that that is a great performance.",
+        "d": "She exclaimed that that had been a great performance."
+      },
+      "correctAnswer": "A",
+      "explanation": "The interjection is replaced with 'exclaimed with joy/wonder'. 'is' shifts to 'was'.",
+      "subtopic": "Narration: Exclamatory Sentence",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Choose the correct Passive Voice for the Imperative Sentence: 'Help the poor.'",
+      "options": {
+        "a": "The poor are helped.",
+        "b": "Let the poor be helped.",
+        "c": "You are requested to help the poor.",
+        "d": "Both B and C are correct."
+      },
+      "correctAnswer": "D",
+      "explanation": "Imperative sentences can be converted using 'Let... be...' (for commands) or 'You are requested/advised...' (for polite requests/advice).",
+      "subtopic": "Imperative Passive (Advice/Request)",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}
+

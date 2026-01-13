@@ -1,0 +1,71 @@
+{
+  "paperId": "chemistry-5070-topical-p1-bonding",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "Topical P1 - Chemical Bonding",
+  "topic": "Chemical Bonding",
+  "totalQuestions": 3,
+  "totalMarks": 3,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "What type of bonding occurs in sodium chloride (NaCl)?",
+      "questionImage": "",
+      "options": {
+        "A": "Ionic bonding",
+        "B": "Covalent bonding",
+        "C": "Metallic bonding",
+        "D": "Hydrogen bonding"
+      },
+      "correctAnswer": "A",
+      "explanation": "Sodium chloride (NaCl) is an ionic compound formed by the transfer of electrons from sodium to chlorine.",
+      "topic": "Chemical Bonding",
+      "subtopic": "Ionic Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Which of the following compounds contains covalent bonds?",
+      "questionImage": "",
+      "options": {
+        "A": "NaCl",
+        "B": "MgO",
+        "C": "H2O",
+        "D": "CaCl2"
+      },
+      "correctAnswer": "C",
+      "explanation": "Water (H2O) contains covalent bonds where electrons are shared between hydrogen and oxygen atoms.",
+      "topic": "Chemical Bonding",
+      "subtopic": "Covalent Bonding",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "What is the bond angle in a water molecule?",
+      "questionImage": "",
+      "options": {
+        "A": "90°",
+        "B": "104.5°",
+        "C": "109.5°",
+        "D": "120°"
+      },
+      "correctAnswer": "B",
+      "explanation": "The bond angle in a water molecule is approximately 104.5° due to the bent shape caused by lone pairs on the oxygen atom.",
+      "topic": "Chemical Bonding",
+      "subtopic": "Molecular Geometry",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+

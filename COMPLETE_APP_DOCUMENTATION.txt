@@ -1,0 +1,2502 @@
+﻿================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    Version 1.0.0 - Comprehensive Guide
+    Generated: January 2025
+================================================================================
+
+TABLE OF CONTENTS
+==================
+1. APPLICATION OVERVIEW
+2. SYSTEM ARCHITECTURE
+3. TECHNOLOGY STACK
+4. PROJECT STRUCTURE
+5. USER ROLES & PERMISSIONS
+6. ALL SUPPORTED SUBJECTS
+7. ALL COMPONENTS (DETAILED)
+8. ALL UTILITY FUNCTIONS
+9. DATABASE SCHEMA (COMPLETE)
+10. APPLICATION FLOWS & ROUTING
+11. FEATURES BREAKDOWN
+12. TEST SYSTEM (COMPLETE)
+13. CLASS MANAGEMENT SYSTEM
+14. AUTHENTICATION SYSTEM
+15. PAPER REVIEW SYSTEM
+16. TOPICAL QUESTIONS SYSTEM
+17. ENGLISH READING SYSTEM
+18. SESSION TRACKING
+19. UI/UX FEATURES
+20. SECURITY FEATURES
+21. CONFIGURATION
+22. SETUP INSTRUCTIONS
+23. FILE ORGANIZATION
+24. FUTURE ENHANCEMENTS
+
+================================================================================
+1. APPLICATION OVERVIEW
+================================================================================
+
+WHAT IS THIS APPLICATION?
+--------------------------
+Excellence Tuition Centre LMS is a comprehensive Learning Management System 
+designed specifically for Cambridge O-Level, IGCSE, and other board exam 
+preparation. It provides a complete platform for students to practice past 
+papers, take tests, and track their progress, while enabling teachers and 
+administrators to manage classes, create tests, and monitor student 
+performance.
+
+CORE PURPOSE:
+- Provide students with access to past papers and topical questions
+- Enable teachers to create and manage tests
+- Track student progress and performance
+- Support multiple examination boards and subjects
+- Offer role-based access control (Student, Teacher, Admin)
+- Provide real-time analytics and reporting
+
+VERSION INFORMATION:
+- Current Version: 1.0.0 (Stable Release)
+- Technology: React 18.2.0, Vite 5.2.0, Supabase
+- Database: PostgreSQL (via Supabase)
+- Build Tool: Vite
+- Package Manager: npm
+
+================================================================================
+2. SYSTEM ARCHITECTURE
+================================================================================
+
+ARCHITECTURE OVERVIEW:
+---------------------
+The application follows a modern single-page application (SPA) architecture:
+
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚                      CLIENT SIDE (React)                     â”‚
+â”œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤
+â”‚                                                             â”‚
+â”‚  â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”    â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”    â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â” â”‚
+â”‚  â”‚   App.jsx    â”‚â”€â”€â”€â–¶â”‚  Components  â”‚â”€â”€â”€â–¶â”‚    Utils     â”‚ â”‚
+â”‚  â”‚  (Router)    â”‚    â”‚  (UI Views)  â”‚    â”‚  (Functions) â”‚ â”‚
+â”‚  â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜    â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜    â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜ â”‚
+â”‚         â”‚                   â”‚                   â”‚          â”‚
+â”‚         â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜          â”‚
+â”‚                             â”‚                               â”‚
+â”‚                    â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â–¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”                    â”‚
+â”‚                    â”‚  AuthContext      â”‚                    â”‚
+â”‚                    â”‚  (State Mgmt)     â”‚                    â”‚
+â”‚                    â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜                    â”‚
+â”‚                              â”‚                               â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+                               â”‚
+                               â–¼
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚                    SUPABASE BACKEND                         â”‚
+â”œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤
+â”‚                                                             â”‚
+â”‚  â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”    â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”    â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â” â”‚
+â”‚  â”‚   Auth       â”‚    â”‚  PostgreSQL  â”‚    â”‚  Storage     â”‚ â”‚
+â”‚  â”‚ (Login/Sign) â”‚    â”‚   Database   â”‚    â”‚   (PDFs)     â”‚ â”‚
+â”‚  â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜    â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜    â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜ â”‚
+â”‚                                                             â”‚
+â”‚  Tables:                                                    â”‚
+â”‚  â€¢ auth.users          â€¢ user_profiles                     â”‚
+â”‚  â€¢ student_attempts     â€¢ tests                            â”‚
+â”‚  â€¢ test_questions      â€¢ test_attempts                     â”‚
+â”‚  â€¢ test_assignments    â€¢ test_approvals                    â”‚
+â”‚  â€¢ test_question_grades â€¢ classes                          â”‚
+â”‚  â€¢ class_teachers      â€¢ class_students                   â”‚
+â”‚  â€¢ class_subjects                                         â”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜
+
+DATA FLOW:
+----------
+1. User Authentication:
+   User â†’ Login/Signup â†’ Supabase Auth â†’ AuthContext â†’ Load Profile â†’ Set Role
+
+2. Paper Taking:
+   Select Subject â†’ Select Paper â†’ Load PDF â†’ Answer Questions â†’ 
+   Submit â†’ Calculate Results â†’ Save to DB â†’ Show Results
+
+3. Test System:
+   Teacher Creates Test â†’ Assigns to Class/Student â†’ Student Takes Test â†’ 
+   Auto-Grade MCQ â†’ Teacher Reviews Theory â†’ Approve â†’ Student Sees Results
+
+4. Session Tracking:
+   User Logs In â†’ initSessionTracking() â†’ Update Every 30s â†’ 
+   Save to localStorage â†’ On Logout: Save to Database
+
+================================================================================
+3. TECHNOLOGY STACK
+================================================================================
+
+FRONTEND:
+---------
+- React.js 18.2.0 - Component-based UI library
+- Vite 5.2.0 - Build tool and development server
+- React Context API - Global state management
+- React Hooks (useState, useEffect, useRef, useMemo, useCallback)
+- CSS3 - Styling with component-specific CSS files
+
+BACKEND:
+--------
+- Supabase - Backend-as-a-Service
+  - Authentication: Email/Password with email verification
+  - Database: PostgreSQL with Row Level Security (RLS)
+  - Real-time subscriptions (for future features)
+  - Storage: File storage for PDFs (future)
+
+DATABASE:
+---------
+- PostgreSQL (via Supabase)
+- Row Level Security (RLS) policies for data access control
+- JSONB columns for flexible data storage
+- UUID primary keys
+- Timestamp tracking (created_at, updated_at)
+
+DEPENDENCIES:
+-------------
+Production:
+- react: ^18.2.0
+- react-dom: ^18.2.0
+- @supabase/supabase-js: ^2.78.0
+
+Development:
+- vite: ^5.2.0
+- @vitejs/plugin-react: ^4.2.1
+- eslint: ^8.57.0
+- @types/react: ^18.2.66
+- @types/react-dom: ^18.2.22
+
+================================================================================
+END OF PART 1
+================================================================================
+
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 2: PROJECT STRUCTURE & USER ROLES
+================================================================================
+
+4. PROJECT STRUCTURE
+================================================================================
+
+Excellence Tuition Centre LMS/
+â”œâ”€â”€ public/
+â”‚   â”œâ”€â”€ Chemistry MCQ PP/              # Chemistry past papers (PDFs)
+â”‚   â”‚   â”œâ”€â”€ 0620_s25_qp_11.pdf        # IGCSE papers
+â”‚   â”‚   â”œâ”€â”€ 5070_s25_qp_11.pdf        # O-Level papers
+â”‚   â”‚   â””â”€â”€ [2018-2025 papers]
+â”‚   â”œâ”€â”€ Physics MCQ PP/                # Physics past papers
+â”‚   â”œâ”€â”€ Physics 0625 MCQ PP/          # IGCSE Physics papers
+â”‚   â”œâ”€â”€ Computer 2210 MCQ PP/         # Computer Science papers
+â”‚   â”œâ”€â”€ Computer 0478 MCQ PP/         # IGCSE Computer Science
+â”‚   â”œâ”€â”€ Biology 0610 MCQ PP/          # IGCSE Biology
+â”‚   â”œâ”€â”€ Biology 5090 MCQ PP/          # O-Level Biology
+â”‚   â”œâ”€â”€ Economics 0455 MCQ PP/        # IGCSE Economics
+â”‚   â”œâ”€â”€ Economics 2281 MCQ PP/        # O-Level Economics
+â”‚   â”œâ”€â”€ Accounting 0452 MCQ PP/       # IGCSE Accounting
+â”‚   â”œâ”€â”€ Accounting 7707 MCQ PP/        # O-Level Accounting
+â”‚   â”œâ”€â”€ Add-Maths 4037 MCQ PP/         # O-Level Additional Mathematics
+â”‚   â”œâ”€â”€ passages-database.json         # English reading passages
+â”‚   â””â”€â”€ topical/                       # Topical question JSON files
+â”‚       â”œâ”€â”€ chemistry-5070-p1/         # Chemistry topical questions
+â”‚       â”œâ”€â”€ pakistan-studies-2059-p1/ # Pakistan Studies questions
+â”‚       â””â”€â”€ sindh-x/                   # Sindh Board questions
+â”‚
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ components/                    # React components (45+ files)
+â”‚   â”‚   â”œâ”€â”€ AdminDashboard.jsx        # Admin dashboard
+â”‚   â”‚   â”œâ”€â”€ AdminDashboard.css
+â”‚   â”‚   â”œâ”€â”€ Analytics.jsx             # Analytics component
+â”‚   â”‚   â”œâ”€â”€ Analytics.css
+â”‚   â”‚   â”œâ”€â”€ BoardSelector.jsx         # Board selection
+â”‚   â”‚   â”œâ”€â”€ BoardSelector.css
+â”‚   â”‚   â”œâ”€â”€ ChemistryPaperTypeSelector.jsx  # Chemistry paper type
+â”‚   â”‚   â”œâ”€â”€ ChemistryPaperTypeSelector.css
+â”‚   â”‚   â”œâ”€â”€ ClassAnalytics.jsx       # Class performance analytics
+â”‚   â”‚   â”œâ”€â”€ ClassAnalytics.css
+â”‚   â”‚   â”œâ”€â”€ ClassCard.jsx             # Class card display
+â”‚   â”‚   â”œâ”€â”€ ClassManagement.jsx       # Class management
+â”‚   â”‚   â”œâ”€â”€ ClassManagement.css
+â”‚   â”‚   â”œâ”€â”€ DateTimeDisplay.jsx       # Date/time display
+â”‚   â”‚   â”œâ”€â”€ EnglishReading.jsx        # English reading interface
+â”‚   â”‚   â”œâ”€â”€ EnglishReading.css
+â”‚   â”‚   â”œâ”€â”€ EnglishResults.jsx        # English results
+â”‚   â”‚   â”œâ”€â”€ EnglishResults.css
+â”‚   â”‚   â”œâ”€â”€ EnglishWelcome.jsx        # English welcome screen
+â”‚   â”‚   â”œâ”€â”€ EnglishWelcome.css
+â”‚   â”‚   â”œâ”€â”€ ErrorBoundary.jsx         # Error boundary
+â”‚   â”‚   â”œâ”€â”€ Login.jsx                 # Login component
+â”‚   â”‚   â”œâ”€â”€ Login.css
+â”‚   â”‚   â”œâ”€â”€ MathText.jsx             # Math text rendering
+â”‚   â”‚   â”œâ”€â”€ PaperReview.jsx          # Paper review interface
+â”‚   â”‚   â”œâ”€â”€ PaperReview.css
+â”‚   â”‚   â”œâ”€â”€ PaperSelector.jsx         # Paper selection
+â”‚   â”‚   â”œâ”€â”€ PaperSelector.css
+â”‚   â”‚   â”œâ”€â”€ PastPaperReview.jsx      # Past paper review
+â”‚   â”‚   â”œâ”€â”€ PhysicsPaperTypeSelector.jsx  # Physics paper type
+â”‚   â”‚   â”œâ”€â”€ PhysicsPaperTypeSelector.css
+â”‚   â”‚   â”œâ”€â”€ PlaceholderView.jsx       # Placeholder component
+â”‚   â”‚   â”œâ”€â”€ PlaceholderView.css
+â”‚   â”‚   â”œâ”€â”€ QuestionSelector.jsx     # Question selector for tests
+â”‚   â”‚   â”œâ”€â”€ QuestionSelector.css
+â”‚   â”‚   â”œâ”€â”€ ResetPassword.jsx        # Password reset
+â”‚   â”‚   â”œâ”€â”€ Results.jsx               # Results display
+â”‚   â”‚   â”œâ”€â”€ Results.css
+â”‚   â”‚   â”œâ”€â”€ SelectionWrapper.jsx      # Reusable selection wrapper
+â”‚   â”‚   â”œâ”€â”€ SelectionWrapper.css
+â”‚   â”‚   â”œâ”€â”€ Signup.jsx                # Registration
+â”‚   â”‚   â”œâ”€â”€ StudentTestList.jsx      # Student test list
+â”‚   â”‚   â”œâ”€â”€ StudentTestList.css
+â”‚   â”‚   â”œâ”€â”€ SubjectSelector.jsx      # Subject selection
+â”‚   â”‚   â”œâ”€â”€ SubjectSelector.css
+â”‚   â”‚   â”œâ”€â”€ SystemHealth.jsx         # System health check
+â”‚   â”‚   â”œâ”€â”€ SystemHealth.css
+â”‚   â”‚   â”œâ”€â”€ TeacherDashboard.jsx     # Teacher dashboard
+â”‚   â”‚   â”œâ”€â”€ TeacherDashboard.css
+â”‚   â”‚   â”œâ”€â”€ TestApproval.jsx         # Test approval interface
+â”‚   â”‚   â”œâ”€â”€ TestApproval.css
+â”‚   â”‚   â”œâ”€â”€ TestCreation.jsx         # Test creation form
+â”‚   â”‚   â”œâ”€â”€ TestCreation.css
+â”‚   â”‚   â”œâ”€â”€ TestManagement.jsx       # Test management
+â”‚   â”‚   â”œâ”€â”€ TestManagement.css
+â”‚   â”‚   â”œâ”€â”€ TestResults.jsx          # Test results view
+â”‚   â”‚   â”œâ”€â”€ TestResults.css
+â”‚   â”‚   â”œâ”€â”€ TestTaking.jsx           # Test taking interface
+â”‚   â”‚   â”œâ”€â”€ TestTaking.css
+â”‚   â”‚   â”œâ”€â”€ TheoryQuestionReview.jsx # Theory question review
+â”‚   â”‚   â”œâ”€â”€ Toast.jsx                # Toast notification
+â”‚   â”‚   â”œâ”€â”€ Toast.css
+â”‚   â”‚   â”œâ”€â”€ TopicalPaperReview.jsx   # Topical paper review
+â”‚   â”‚   â”œâ”€â”€ TopicalPaperSelector.jsx # Topical paper selector
+â”‚   â”‚   â”œâ”€â”€ UserApproval.jsx         # User approval interface
+â”‚   â”‚   â”œâ”€â”€ UserApproval.css
+â”‚   â”‚   â”œâ”€â”€ UserManagement.jsx       # User management
+â”‚   â”‚   â”œâ”€â”€ UserManagement.css
+â”‚   â”‚   â”œâ”€â”€ UserStats.jsx            # User statistics
+â”‚   â”‚   â””â”€â”€ UserStats.css
+â”‚   â”‚
+â”‚   â”œâ”€â”€ contexts/
+â”‚   â”‚   â””â”€â”€ AuthContext.jsx          # Authentication context provider
+â”‚   â”‚
+â”‚   â”œâ”€â”€ utils/                        # Utility functions (25+ files)
+â”‚   â”‚   â”œâ”€â”€ Account7707Processor.js # O-Level Accounting processor
+â”‚   â”‚   â”œâ”€â”€ Accounting0452Processor.js  # IGCSE Accounting processor
+â”‚   â”‚   â”œâ”€â”€ AddMaths4037Processor.js # Additional Maths processor
+â”‚   â”‚   â”œâ”€â”€ Biology0610Processor.js # IGCSE Biology processor
+â”‚   â”‚   â”œâ”€â”€ Biology5090Processor.js # O-Level Biology processor
+â”‚   â”‚   â”œâ”€â”€ Computer0478Processor.js # IGCSE Computer Science processor
+â”‚   â”‚   â”œâ”€â”€ Computer2210Processor.js # O-Level Computer Science processor
+â”‚   â”‚   â”œâ”€â”€ deviceDetector.js        # Device detection utility
+â”‚   â”‚   â”œâ”€â”€ Economics0455Processor.js  # IGCSE Economics processor
+â”‚   â”‚   â”œâ”€â”€ Economics2281Processor.js  # O-Level Economics processor
+â”‚   â”‚   â”œâ”€â”€ EnglishMarking.js        # English marking logic
+â”‚   â”‚   â”œâ”€â”€ inactivityTracker.js     # Inactivity tracking
+â”‚   â”‚   â”œâ”€â”€ PDFProcessor.js          # Chemistry processor (base)
+â”‚   â”‚   â”œâ”€â”€ Physics0625Processor.js # IGCSE Physics processor
+â”‚   â”‚   â”œâ”€â”€ PhysicsPDFProcessor.js   # O-Level Physics processor
+â”‚   â”‚   â”œâ”€â”€ saveAttempt.js           # Database save utilities
+â”‚   â”‚   â”œâ”€â”€ sessionPreferences.js   # Session preferences
+â”‚   â”‚   â”œâ”€â”€ sessionTracker.js         # Session time tracking
+â”‚   â”‚   â”œâ”€â”€ SubjectPDFProcessor.js   # Base processor class
+â”‚   â”‚   â”œâ”€â”€ supabase.js               # Supabase client configuration
+â”‚   â”‚   â”œâ”€â”€ testSystem.js             # Test system utilities
+â”‚   â”‚   â”œâ”€â”€ toastManager.js           # Toast notification manager
+â”‚   â”‚   â””â”€â”€ TopicalPaperProcessor.js # Topical paper processor
+â”‚   â”‚
+â”‚   â”œâ”€â”€ App.jsx                      # Main application component (1033 lines)
+â”‚   â”œâ”€â”€ App.css                      # Main application styles
+â”‚   â”œâ”€â”€ index.css                    # Global styles
+â”‚   â””â”€â”€ main.jsx                     # React entry point
+â”‚
+â”œâ”€â”€ package.json                     # Dependencies and scripts
+â”œâ”€â”€ vite.config.js                   # Vite configuration
+â”œâ”€â”€ index.html                        # HTML template
+â”œâ”€â”€ README.md                         # Project readme
+â”œâ”€â”€ CHANGELOG.md                      # Version history
+â”œâ”€â”€ VERSION.md                        # Version information
+â””â”€â”€ DEVELOPMENT_WORKFLOW.md          # Development workflow guide
+
+================================================================================
+5. USER ROLES & PERMISSIONS
+================================================================================
+
+ROLE 1: STUDENT ðŸ‘¨â€ðŸŽ“
+-------------------
+Default Role - Assigned if no role specified during signup
+
+FEATURES:
+---------
+âœ… Access to all past papers (MCQ format)
+âœ… Access to topical questions (theory and MCQ)
+âœ… English reading comprehension exercises
+âœ… View personal results and scores
+âœ… Personal dashboard with statistics:
+   - Total Attempts (count)
+   - Average Score (percentage)
+   - Completed Papers (unique count)
+   - Study Time (hours & minutes from attempts)
+   - System Usage Time (hours & minutes total app time)
+âœ… Real-time date and time display
+âœ… Subject selection by board
+âœ… View assigned tests
+âœ… Take tests (MCQ and theory)
+âœ… View approved test results
+âœ… Cannot retake submitted tests
+âœ… View test history
+
+DASHBOARD VIEW:
+- Board Selector (if student)
+- Subject Selector with statistics cards
+- "View My Tests" button
+- Test list (available and completed)
+
+RESTRICTIONS:
+- Cannot create tests
+- Cannot approve tests
+- Cannot manage users
+- Cannot manage classes
+- Cannot see other students' results
+- Cannot retake submitted tests
+
+ROLE 2: TEACHER ðŸ‘¨â€ðŸ«
+-------------------
+Can be selected during signup, requires admin approval
+
+FEATURES:
+---------
+âœ… All student features (can take papers for practice)
+âœ… View all students' attempts
+âœ… Class-wide statistics:
+   - Total Students (assigned to teacher)
+   - Total Attempts (all assigned students)
+   - Average Score (class-wide)
+   - Active Students (last 7 days)
+âœ… Recent Attempts list (with student names)
+âœ… All Students list (assigned students)
+âœ… Auto-refreshing dashboard (every 10 seconds)
+âœ… Create and manage tests
+âœ… Select questions from existing JSON files
+âœ… Assign tests to classes or individual students
+âœ… Review and grade test attempts
+âœ… Modify marks before approval
+âœ… Approve/reject test attempts
+âœ… Create and manage classes
+âœ… Assign students to classes
+âœ… Assign subjects to classes
+âœ… View class analytics
+âœ… View individual student performance
+âœ… User approval (approve student signups)
+
+DASHBOARD VIEW:
+- Teacher Dashboard with statistics
+- Test Management section
+- Class Management section
+- User Approval section
+- Test Approval section
+
+RESTRICTIONS:
+- Cannot manage other teachers
+- Cannot change user roles
+- Cannot access admin features
+- Can only see students assigned to them
+
+ROLE 3: ADMIN ðŸ‘¨â€ðŸ’¼
+------------------
+Can be selected during signup, typically first user is admin
+
+FEATURES:
+---------
+âœ… All teacher features
+âœ… System-wide analytics:
+   - Total Users (all users)
+   - Total Students/Teachers/Admins (counts)
+   - Total Attempts (platform-wide)
+   - Average Score (platform-wide)
+âœ… User Management:
+   - View all users with roles
+   - See user details (name, email, role)
+   - Change user roles
+   - Approve/reject user signups
+   - Manage user accounts
+âœ… Recent Activity monitoring
+âœ… Platform statistics
+âœ… System health monitoring
+âœ… Access to all classes
+âœ… Access to all tests
+âœ… Access to all student data
+
+DASHBOARD VIEW:
+- Admin Dashboard with system statistics
+- User Management section
+- System Health section
+- All teacher features
+
+RESTRICTIONS:
+- None (full system access)
+
+================================================================================
+END OF PART 2
+================================================================================
+
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 3: SUBJECTS & COMPONENTS
+================================================================================
+
+6. ALL SUPPORTED SUBJECTS
+================================================================================
+
+CAMBRIDGE O-LEVEL SUBJECTS:
+----------------------------
+1. English 1123
+   - Special interface with reading comprehension
+   - Semantic matching for answers
+   - Passage-based questions
+   - Papers: Available in passages-database.json
+
+2. Chemistry 5070
+   - MCQ Papers (40 questions)
+   - Papers: 2018-2025 (Summer & Winter)
+   - Topical questions available
+   - Paper types: Past Papers, Topical Papers
+
+3. Physics 5054
+   - Paper 1 (MCQ) - 40 questions
+   - Paper 2 (Theory) - Placeholder
+   - Papers: 2018-2025 (Summer & Winter)
+
+4. Economics 2281
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+5. Accounting 7707
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+6. Add-Maths 4037
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+7. Biology 5090
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+8. Computer Science 2210
+   - Paper 1/Paper 2 structure
+   - Papers: Summer 2025 available
+   - MCQ format
+
+CAMBRIDGE IGCSE SUBJECTS:
+--------------------------
+9. Accounting 0452
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+10. Biology 0610
+    - Paper 1/Paper 2 structure
+    - MCQ format
+
+11. Economics 0455
+    - Paper 1/Paper 2 structure
+    - MCQ format
+
+12. Physics 0625
+    - Paper 1/Paper 2 structure
+    - MCQ format
+
+13. Computer Science 0478
+    - Paper 1/Paper 2 structure
+    - MCQ format
+
+OTHER BOARDS:
+-------------
+14. Pakistan Studies 2059 (O-Level)
+    - Paper 1 (Theory questions)
+    - Topical questions available
+    - Topics: Shah Waliullah, Haji Shariatullah, Sayyid Ahmad Shaheed Barelvi
+
+15. Sindh Board X
+    - English 402 (Paper 1)
+    - Physics SBPX-501 (Paper 1)
+    - Topical questions available
+
+BOARD STRUCTURE:
+----------------
+- Cambridge O-Level
+- Cambridge IGCSE
+- Cambridge A-Level (placeholder)
+- Sindh Board IX
+- Sindh Board X
+- Sindh Board XI
+- AKUEB IX
+- AKUEB X
+- AKUEB XI
+- AKUEB XII
+
+================================================================================
+7. ALL COMPONENTS (DETAILED)
+================================================================================
+
+AUTHENTICATION COMPONENTS:
+--------------------------
+1. Login.jsx
+   Purpose: User authentication
+   Features:
+   - Email/password login
+   - "Remember Me" functionality (saves email to localStorage)
+   - Link to signup
+   - Link to password reset
+   - Error handling
+   - Loading states
+
+2. Signup.jsx
+   Purpose: New user registration
+   Features:
+   - Full name input
+   - Email input
+   - Password input
+   - Confirm password
+   - Role selection (Student, Teacher, Admin)
+   - Email validation
+   - Password strength check
+   - Creates user in Supabase Auth
+   - Creates profile in user_profiles table
+   - Sets approval_status to 'pending' for students
+
+3. ResetPassword.jsx
+   Purpose: Password reset functionality
+   Features:
+   - Email input
+   - Sends reset link via Supabase
+   - Confirmation message
+
+4. AuthContext.jsx (Context)
+   Purpose: Global authentication state
+   Features:
+   - User session management
+   - Role loading
+   - Profile loading
+   - Login/logout functions
+   - Signup function
+   - Password reset function
+   - Auto-loads session on app start
+   - Listens for auth state changes
+
+DASHBOARD COMPONENTS:
+---------------------
+5. SubjectSelector.jsx
+   Purpose: Subject selection for students
+   Features:
+   - Dropdown menu for subjects (filtered by board)
+   - Dashboard statistics display:
+     * Total Attempts
+     * Average Score
+     * Completed Papers
+     * Study Time (hrs & min)
+     * System Usage Time (hrs & min)
+   - Auto-refreshing stats (every 5 seconds)
+   - "View My Tests" button
+   - Board display
+   - Back to board selector
+
+6. TeacherDashboard.jsx
+   Purpose: Teacher analytics dashboard
+   Features:
+   - Class statistics:
+     * Total Students (assigned)
+     * Total Attempts
+     * Average Score
+     * Active Students (last 7 days)
+   - Recent Attempts list (with student names)
+   - All Students list
+   - Auto-refreshing (every 10 seconds)
+   - Links to Test Management
+   - Links to Class Management
+   - Links to User Approval
+
+7. AdminDashboard.jsx
+   Purpose: System administration
+   Features:
+   - Platform-wide statistics:
+     * Total Users
+     * Total Students/Teachers/Admins
+     * Total Attempts
+     * Average Score
+   - User Management link
+   - System Health link
+   - Recent Activity monitoring
+   - All admin features access
+
+8. BoardSelector.jsx
+   Purpose: Board selection (for students)
+   Features:
+   - List of available boards
+   - Board icons and descriptions
+   - Saves board preference to localStorage
+   - Navigates to subject selector
+
+PAPER REVIEW COMPONENTS:
+------------------------
+9. PaperSelector.jsx
+   Purpose: Paper selection interface
+   Features:
+   - Lists available papers for selected subject
+   - Paper type filtering (Paper 1/Paper 2)
+   - Year and session display
+   - Paper selection
+   - Back navigation
+
+10. PaperReview.jsx
+    Purpose: MCQ paper interface
+    Features:
+    - PDF viewer (question paper) - left panel
+    - Answer sheet (40 questions) - right panel
+    - Resizable panels (drag to resize)
+    - Radio button selection for each question
+    - Question navigation
+    - Submit button
+    - Clear answers button
+    - Time tracking (start time recorded)
+    - Auto-saves answers (localStorage)
+
+11. Results.jsx
+    Purpose: Display results after submission
+    Features:
+    - Score summary:
+      * Correct answers count
+      * Incorrect answers count
+      * Unanswered count
+      * Percentage score
+    - Question-by-question review
+    - Expandable explanations
+    - Color-coded results (green=correct, red=incorrect, gray=unanswered)
+    - Retake option
+    - Back to papers option
+    - Saves attempt to database
+
+12. PhysicsPaperTypeSelector.jsx
+    Purpose: Paper type selection for Physics
+    Features:
+    - Paper 1 (MCQ) option
+    - Paper 2 (Theory) option - placeholder
+    - Back navigation
+
+13. ChemistryPaperTypeSelector.jsx
+    Purpose: Paper type selection for Chemistry
+    Features:
+    - Past Papers option
+    - Topical Papers option
+    - Paper 1/Paper 2/Paper 4 selection
+    - Back navigation
+
+14. TopicalPaperSelector.jsx
+    Purpose: Topical paper selection
+    Features:
+    - Lists available topical papers
+    - Topic-based organization
+    - Paper selection
+    - Back navigation
+
+15. TopicalPaperReview.jsx
+    Purpose: Topical paper review interface
+    Features:
+    - Displays topical questions
+    - MCQ question handling
+    - Theory question handling
+    - Answer input
+    - Submit functionality
+
+16. TheoryQuestionReview.jsx
+    Purpose: Theory question review interface
+    Features:
+    - Text input for theory answers
+    - Question number and marks display
+    - Model answer display (after submission)
+    - Marking points display
+    - Teacher feedback display (if available)
+
+17. PastPaperReview.jsx
+    Purpose: Past paper review (legacy)
+    Features:
+    - Similar to PaperReview but for past papers
+
+ENGLISH COMPONENTS:
+-------------------
+18. EnglishWelcome.jsx
+    Purpose: English subject welcome screen
+    Features:
+    - Passage selection
+    - Passage descriptions
+    - Start reading button
+    - Back navigation
+
+19. EnglishReading.jsx
+    Purpose: English reading comprehension interface
+    Features:
+    - Passage display
+    - Question display
+    - Answer input (text fields)
+    - Submit button
+    - Time tracking
+    - Auto-saves answers
+
+20. EnglishResults.jsx
+    Purpose: English results display
+    Features:
+    - Score summary
+    - Question-by-question review
+    - User answers vs correct answers
+    - Semantic matching results
+    - Examiner-style feedback
+    - Saves attempt to database
+
+================================================================================
+END OF PART 3
+================================================================================
+
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 4: TEST SYSTEM & CLASS MANAGEMENT COMPONENTS
+================================================================================
+
+TEST SYSTEM COMPONENTS:
+-----------------------
+21. TestCreation.jsx
+    Purpose: Create new tests
+    Features:
+    - Test title input
+    - Test description input
+    - Subject selection
+    - Time limit input (optional)
+    - Start date/end date selection
+    - Publish toggle
+    - Question selector integration
+    - Add questions (MCQ and theory)
+    - Assign to classes or students
+    - Total marks calculation
+    - Save test
+
+22. TestManagement.jsx
+    Purpose: Manage created tests
+    Features:
+    - List of all tests created by teacher
+    - Test status (draft/published)
+    - Edit test
+    - Delete test
+    - View test details
+    - Publish/unpublish test
+
+23. TestApproval.jsx
+    Purpose: Review and approve test attempts
+    Features:
+    - List of submitted test attempts
+    - Student information
+    - Question-by-question review
+    - Auto-graded MCQ scores
+    - Theory question grading interface
+    - Mark modification (before approval)
+    - Teacher feedback input
+    - Approve/reject buttons
+    - Final marks calculation
+
+24. StudentTestList.jsx
+    Purpose: Student view of available tests
+    Features:
+    - Available tests list
+    - Test history (completed tests)
+    - Test details (marks, time limit, dates)
+    - Start test button
+    - View results button (if approved)
+    - "Already Submitted" indicator
+
+25. TestTaking.jsx
+    Purpose: Test taking interface
+    Features:
+    - Test questions display
+    - MCQ question interface
+    - Theory question interface
+    - Answer input
+    - Timer (if time limit set)
+    - Submit button
+    - Confirmation before submission
+    - Prevents retaking
+    - Saves attempt to database
+
+26. TestResults.jsx
+    Purpose: View approved test results
+    Features:
+    - Test summary
+    - Question-by-question review
+    - Marks breakdown
+    - Teacher feedback display
+    - Final score
+    - Percentage calculation
+
+27. QuestionSelector.jsx
+    Purpose: Select questions from JSON files
+    Features:
+    - Subject selection
+    - Topic selection
+    - Question list display
+    - Question preview
+    - Add question to test
+    - Filter by question type
+    - Search functionality
+
+CLASS MANAGEMENT COMPONENTS:
+---------------------------
+28. ClassManagement.jsx
+    Purpose: Create and manage classes
+    Features:
+    - List of all classes
+    - Create new class form
+    - Edit class
+    - Delete class
+    - Board selection (first step)
+    - Subject selection (after board)
+    - Teacher assignment
+    - Student enrollment
+    - Class details view
+
+29. ClassCard.jsx
+    Purpose: Display class information
+    Features:
+    - Class name and description
+    - Board information
+    - Subjects list
+    - Teachers list
+    - Students count
+    - Edit/delete buttons
+    - View analytics button
+
+30. ClassAnalytics.jsx
+    Purpose: Class performance analytics
+    Features:
+    - Class statistics
+    - Individual student performance
+    - Subject-wise breakdown
+    - Color-coded scores
+    - Performance trends
+    - Export options (future)
+
+USER MANAGEMENT COMPONENTS:
+---------------------------
+31. UserApproval.jsx
+    Purpose: Approve/reject user signups
+    Features:
+    - List of pending users
+    - User details (name, email, role)
+    - Approve button
+    - Reject button
+    - Filter by role
+    - Search functionality
+
+32. UserManagement.jsx
+    Purpose: Manage all users
+    Features:
+    - List of all users
+    - User details
+    - Role change
+    - User status
+    - Search and filter
+
+33. UserStats.jsx
+    Purpose: Individual user statistics
+    Features:
+    - User performance metrics
+    - Attempt history
+    - Score trends
+
+UTILITY COMPONENTS:
+------------------
+34. DateTimeDisplay.jsx
+    Purpose: Display current date and time
+    Features:
+    - Real-time clock
+    - Date display
+    - Auto-updates every second
+    - Formatted display
+
+35. ErrorBoundary.jsx
+    Purpose: Catch React errors
+    Features:
+    - Error catching
+    - Error display
+    - Fallback UI
+
+36. SelectionWrapper.jsx
+    Purpose: Reusable wrapper for selection views
+    Features:
+    - Consistent header
+    - Back button
+    - Subject title display
+    - Content area
+
+37. PlaceholderView.jsx
+    Purpose: Placeholder for coming soon features
+    Features:
+    - Title display
+    - Message display
+    - Icon display
+    - Back button
+    - Primary action button (optional)
+
+38. Toast.jsx
+    Purpose: Toast notification component
+    Features:
+    - Success messages
+    - Error messages
+    - Info messages
+    - Auto-dismiss
+    - Animation
+
+39. SystemHealth.jsx
+    Purpose: System health monitoring
+    Features:
+    - Database connection status
+    - API status
+    - System metrics
+
+40. Analytics.jsx
+    Purpose: Analytics display
+    Features:
+    - Charts and graphs (future)
+    - Performance metrics
+    - Trend analysis
+
+41. MathText.jsx
+    Purpose: Math equation rendering
+    Features:
+    - Math notation support
+    - Equation display
+
+================================================================================
+END OF PART 4
+================================================================================
+
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 5: UTILITY FUNCTIONS & DATABASE SCHEMA
+================================================================================
+
+8. ALL UTILITY FUNCTIONS
+================================================================================
+
+AUTHENTICATION UTILITIES:
+-------------------------
+Location: src/utils/supabase.js
+- supabase client configuration
+- Supabase URL: https://lhfcnhlkxaaroszfwojk.supabase.co
+- Supabase anon key configuration
+- Client initialization with session persistence
+- testSupabaseConnection() - Test database connection
+- handleSupabaseError() - Enhanced error handling
+
+Location: src/contexts/AuthContext.jsx
+- login(email, password)
+- signup(email, password, fullName, role)
+- logout()
+- resetPassword(email)
+- loadUserProfile(userId)
+
+PDF PROCESSORS:
+--------------
+Each subject has its own processor extending SubjectPDFProcessor:
+
+1. PDFProcessor.js (Chemistry 0620/5070)
+   - getAvailablePapers()
+   - loadPaper(paperId)
+   - getMarkingScheme(paperId)
+   - processAnswers(userAnswers, markingScheme)
+   - Papers: 2018-2025 (Summer & Winter)
+
+2. PhysicsPDFProcessor.js (Physics 5054)
+   - Similar structure to PDFProcessor
+   - Paper 1 (MCQ) support
+   - Paper 2 (Theory) placeholder
+
+3. Physics0625Processor.js (IGCSE Physics)
+   - IGCSE Physics specific processing
+   - Paper 1/Paper 2 structure
+
+4. Economics2281Processor.js (O-Level Economics)
+   - Economics paper processing
+   - Paper 1/Paper 2 structure
+
+5. Economics0455Processor.js (IGCSE Economics)
+   - IGCSE Economics processing
+   - Paper 1/Paper 2 structure
+
+6. Account7707Processor.js (O-Level Accounting)
+   - Accounting paper processing
+   - Paper 1/Paper 2 structure
+
+7. Accounting0452Processor.js (IGCSE Accounting)
+   - IGCSE Accounting processing
+   - Paper 1/Paper 2 structure
+
+8. AddMaths4037Processor.js (Additional Mathematics)
+   - Math paper processing
+   - Paper 1/Paper 2 structure
+
+9. Biology5090Processor.js (O-Level Biology)
+   - Biology paper processing
+   - Paper 1/Paper 2 structure
+
+10. Biology0610Processor.js (IGCSE Biology)
+    - IGCSE Biology processing
+    - Paper 1/Paper 2 structure
+
+11. Computer2210Processor.js (O-Level Computer Science)
+    - Computer Science processing
+    - Paper 1/Paper 2 structure
+    - Summer 2025 papers available
+
+12. Computer0478Processor.js (IGCSE Computer Science)
+    - IGCSE Computer Science processing
+    - Paper 1/Paper 2 structure
+
+13. SubjectPDFProcessor.js (Base class)
+    - Base processor with common functionality
+    - Extended by all subject processors
+    - Common methods for all processors
+
+TOPICAL PROCESSORS:
+-------------------
+14. TopicalPaperProcessor.js
+    - loadTopicalPapers(subjectCode, paperType)
+    - getTopics(subjectCode)
+    - processTopicalAnswers(questions, userAnswers)
+    - Auto-grade theory questions (basic keyword matching)
+    - Supports MCQ and theory questions
+
+ENGLISH UTILITIES:
+-----------------
+15. EnglishMarking.js
+    - markEnglishAnswers(userAnswers, correctAnswers)
+    - Semantic matching algorithm:
+      * Exact match checking
+      * Contains match checking
+      * Keyword-based matching (70% threshold)
+      * Partial credit for keyword matches
+    - Score calculation
+    - Feedback generation
+    - Examiner-style feedback
+
+DATABASE UTILITIES:
+------------------
+16. saveAttempt.js
+    - saveMCQAttempt(attemptData)
+    - saveEnglishAttempt(attemptData)
+    - saveAttempt() (generic)
+    - Saves to student_attempts table
+    - Includes score_details, user_answers, time_taken
+
+17. sessionTracker.js
+    - initSessionTracking()
+    - updateSessionTime()
+    - getTotalSessionTime()
+    - formatTime(seconds) - Formats as "Xh Ymin"
+    - saveSessionTimeToDatabase()
+    - clearSessionTracking()
+    - Updates every 30 seconds
+    - Saves to localStorage
+    - Persists to database on logout
+
+18. inactivityTracker.js
+    - initInactivityTracking(onLogout, minutes)
+    - clearInactivityTracking()
+    - resetInactivity()
+    - Auto-logout after 3 minutes inactivity (default)
+    - Warning notification at 2.5 minutes
+    - Tracks: mouse, keyboard, scroll, touch events
+    - Resets timer on any activity
+
+TEST SYSTEM UTILITIES:
+---------------------
+19. testSystem.js (Comprehensive test system)
+    Functions:
+    - createTest(testData) - Creates test with questions and assignments
+    - getTeacherTests() - Gets all tests created by teacher
+    - getStudentTests() - Gets tests assigned to student
+    - getTestDetails(testId) - Gets full test details with questions
+    - submitTestAttempt(testId, answers, timeTaken) - Submits student attempt
+    - getTestAttemptsForReview(testId) - Gets attempts for teacher review
+    - approveTestAttempt(attemptId, teacherFeedback) - Approves attempt
+    - updateQuestionGrade(attemptId, questionNumber, grade, feedback)
+    - getStudentTestAttempts() - Gets student's test history
+    - hasStudentAttemptedTest(testId) - Checks if student already attempted
+    - Auto-grading for MCQ questions
+    - Basic auto-grading for theory questions (keyword matching)
+
+SESSION UTILITIES:
+-----------------
+20. sessionPreferences.js
+    - getBoardPreference() - Gets saved board from localStorage
+    - saveBoardPreference(boardId) - Saves board preference
+    - clearBoardPreference() - Clears saved preference
+
+21. deviceDetector.js
+    - detectDevice() - Detects device type
+    - detectDeviceInfo() - Gets device information
+    - isMobile() - Checks if mobile device
+    - isTablet() - Checks if tablet
+    - isDesktop() - Checks if desktop
+
+NOTIFICATION UTILITIES:
+---------------------
+22. toastManager.js
+    - toast.success(message) - Success notification
+    - toast.error(message) - Error notification
+    - toast.info(message) - Info notification
+    - initToastContainer() - Initializes toast container
+    - Auto-dismiss after 3 seconds
+    - Non-intrusive design
+    - Animation effects
+
+================================================================================
+9. DATABASE SCHEMA (COMPLETE)
+================================================================================
+
+SUPABASE TABLES:
+---------------
+
+1. auth.users (Supabase managed)
+   - id (UUID, primary key)
+   - email (text)
+   - encrypted_password (text)
+   - email_confirmed_at (timestamp)
+   - created_at (timestamp)
+   - updated_at (timestamp)
+
+2. user_profiles
+   Columns:
+   - id (UUID, primary key, references auth.users)
+   - full_name (varchar 255)
+   - email (varchar 255)
+   - role (varchar 20) - 'student', 'teacher', 'admin'
+   - approval_status (varchar 20) - 'pending', 'approved', 'rejected'
+   - approved_by (UUID, references user_profiles)
+   - approved_at (timestamp)
+   - total_session_time (integer) - seconds
+   - created_at (timestamp)
+   - updated_at (timestamp)
+   
+   Indexes:
+   - idx_user_profiles_role on role
+   - idx_user_profiles_approval on approval_status
+
+3. student_attempts
+   Columns:
+   - id (UUID, primary key)
+   - user_id (UUID, references auth.users)
+   - subject_code (varchar 10)
+   - subject_name (varchar 100)
+   - paper_id (varchar 100)
+   - paper_title (varchar 200)
+   - paper_type (varchar 50) - 'MCQ', 'Theory', 'English'
+   - paper_number (integer)
+   - total_questions (integer)
+   - correct_answers (integer)
+   - incorrect_answers (integer)
+   - unanswered (integer)
+   - percentage (decimal 5,2)
+   - score_details (JSONB)
+   - time_taken (integer) - seconds
+   - started_at (timestamp)
+   - submitted_at (timestamp)
+   - user_answers (JSONB)
+   - mode (varchar 20) - 'practice', 'test'
+   - created_at (timestamp)
+   
+   Indexes:
+   - idx_student_attempts_user_id on user_id
+   - idx_student_attempts_subject on subject_code
+   - idx_student_attempts_submitted on submitted_at DESC
+   - idx_student_attempts_paper_id on paper_id
+
+4. tests
+   Columns:
+   - id (UUID, primary key)
+   - title (varchar 255)
+   - description (text)
+   - subject_code (varchar 10)
+   - subject_name (varchar 100)
+   - created_by (UUID, references auth.users)
+   - time_limit_minutes (integer, nullable)
+   - total_marks (integer)
+   - is_published (boolean, default false)
+   - start_date (timestamp, nullable)
+   - end_date (timestamp, nullable)
+   - created_at (timestamp)
+   - updated_at (timestamp)
+   
+   Indexes:
+   - idx_tests_created_by on created_by
+   - idx_tests_published on is_published
+   - idx_tests_subject on subject_code
+
+5. test_questions
+   Columns:
+   - id (UUID, primary key)
+   - test_id (UUID, references tests)
+   - question_number (integer)
+   - question_type (varchar 20) - 'mcq', 'theory'
+   - question_text (text)
+   - question_image (text, nullable) - URL
+   - marks (integer)
+   - options (JSONB, nullable) - for MCQ
+   - correct_answer (varchar 10, nullable) - for MCQ
+   - explanation (text, nullable)
+   - model_answer (text, nullable) - for theory
+   - marking_points (text, nullable) - for theory
+   - answer_rows (integer, nullable) - for theory input
+   - created_at (timestamp)
+   
+   Indexes:
+   - idx_test_questions_test_id on test_id
+   - idx_test_questions_number on (test_id, question_number)
+
+6. test_assignments
+   Columns:
+   - id (UUID, primary key)
+   - test_id (UUID, references tests)
+   - assigned_to_type (varchar 20) - 'student', 'class'
+   - assigned_to_id (UUID)
+   - assigned_by (UUID, references auth.users)
+   - created_at (timestamp)
+   
+   Indexes:
+   - idx_test_assignments_test_id on test_id
+   - idx_test_assignments_assigned on (assigned_to_type, assigned_to_id)
+
+7. test_attempts
+   Columns:
+   - id (UUID, primary key)
+   - test_id (UUID, references tests)
+   - student_id (UUID, references auth.users)
+   - answers (JSONB)
+   - started_at (timestamp)
+   - submitted_at (timestamp)
+   - time_taken (integer) - seconds
+   - is_approved (boolean, default false)
+   - approved_by (UUID, references auth.users, nullable)
+   - approved_at (timestamp, nullable)
+   - teacher_modified_results (JSONB, nullable)
+   - created_at (timestamp)
+   
+   Indexes:
+   - idx_test_attempts_test_id on test_id
+   - idx_test_attempts_student_id on student_id
+   - idx_test_attempts_submitted on submitted_at DESC
+
+8. test_question_grades
+   Columns:
+   - id (UUID, primary key)
+   - test_attempt_id (UUID, references test_attempts)
+   - question_number (integer)
+   - auto_grade (decimal 5,2) - for MCQ auto-grading
+   - teacher_grade (decimal 5,2, nullable) - teacher override
+   - teacher_feedback (text, nullable)
+   - created_at (timestamp)
+   - updated_at (timestamp)
+   
+   Indexes:
+   - idx_test_question_grades_attempt on test_attempt_id
+   - idx_test_question_grades_question on (test_attempt_id, question_number)
+
+9. test_approvals
+   Columns:
+   - id (UUID, primary key)
+   - test_attempt_id (UUID, references test_attempts)
+   - approved_by (UUID, references auth.users)
+   - approved_at (timestamp)
+   - final_marks (decimal 5,2)
+   - feedback (text, nullable)
+   
+   Indexes:
+   - idx_test_approvals_attempt on test_attempt_id
+
+10. classes
+    Columns:
+    - id (UUID, primary key)
+    - name (varchar 255)
+    - description (text, nullable)
+    - board_id (varchar 50)
+    - created_by (UUID, references auth.users)
+    - created_at (timestamp)
+    - updated_at (timestamp)
+    
+    Indexes:
+    - idx_classes_created_by on created_by
+    - idx_classes_board on board_id
+
+11. class_teachers
+    Columns:
+    - id (UUID, primary key)
+    - class_id (UUID, references classes)
+    - teacher_id (UUID, references auth.users)
+    - created_at (timestamp)
+    
+    Indexes:
+    - idx_class_teachers_class on class_id
+    - idx_class_teachers_teacher on teacher_id
+
+12. class_students
+    Columns:
+    - id (UUID, primary key)
+    - class_id (UUID, references classes)
+    - student_id (UUID, references auth.users)
+    - enrolled_at (timestamp)
+    
+    Indexes:
+    - idx_class_students_class on class_id
+    - idx_class_students_student on student_id
+
+13. class_subjects
+    Columns:
+    - id (UUID, primary key)
+    - class_id (UUID, references classes)
+    - subject_code (varchar 10)
+    - subject_name (varchar 100)
+    - created_at (timestamp)
+    
+    Indexes:
+    - idx_class_subjects_class on class_id
+    - idx_class_subjects_code on subject_code
+
+ROW LEVEL SECURITY (RLS):
+-------------------------
+All tables have RLS enabled with policies:
+- Users can view their own data
+- Teachers can view data for assigned students
+- Admins can view all data
+- Users can insert their own attempts
+- Teachers can insert/update tests they created
+- Direct ownership checks (auth.uid() = created_by) to prevent recursion
+- No recursive policy calls to avoid infinite loops
+
+================================================================================
+END OF PART 5
+================================================================================
+
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 6: APPLICATION FLOWS & FEATURES
+================================================================================
+
+10. APPLICATION FLOWS & ROUTING
+================================================================================
+
+CURRENT VIEW STATES:
+-------------------
+The application uses a state-based routing system with 'currentView' state:
+
+1. 'board' - Board selection (students only)
+2. 'subjects' - Subject selection
+3. 'selector' - Paper selector
+4. 'physics-paper-type' - Physics paper type selection
+5. 'chemistry-paper-type' - Chemistry paper type selection
+6. 'topical-selector' - Topical paper selector
+7. 'topical-placeholder' - Placeholder for unavailable topical papers
+8. 'review' - Paper review interface
+9. 'results' - Results display
+10. 'english-welcome' - English welcome screen
+11. 'english-reading' - English reading interface
+12. 'english-results' - English results display
+13. 'student-tests' - Student test list
+14. 'test-taking' - Test taking interface
+15. 'test-results' - Test results view
+
+STUDENT FLOW:
+------------
+Login â†’ Board Selector â†’ Subject Selector â†’ 
+  â†’ Chemistry: Paper Type Selector â†’ Past/Topical â†’ Paper Selector â†’ 
+  â†’ Physics/Others: Paper Type Selector (1/2) â†’ Paper Selector â†’ 
+  â†’ Paper Review (Answer Questions) â†’ Submit â†’ Results â†’ 
+  â†’ Back to Papers or Retake
+
+OR
+
+Login â†’ Subject Selector â†’ "View My Tests" â†’ 
+  â†’ Test List â†’ Start Test â†’ Test Taking â†’ Submit â†’ 
+  â†’ Wait for Approval â†’ View Results
+
+ENGLISH FLOW:
+-------------
+Login â†’ Subject Selector â†’ Select English 1123 â†’ 
+  â†’ English Welcome â†’ Select Passage â†’ 
+  â†’ English Reading (Answer Questions) â†’ Submit â†’ 
+  â†’ English Results â†’ Try Another or Back
+
+TEACHER FLOW:
+-------------
+Login â†’ Teacher Dashboard â†’ 
+  â†’ Test Management â†’ Create Test â†’ Question Selector â†’ 
+  â†’ Assign to Classes/Students â†’ Publish â†’ 
+  â†’ Test Approval â†’ Review Attempts â†’ Grade â†’ Approve â†’ 
+  â†’ Class Management â†’ Create Class â†’ Assign Teachers/Students â†’ 
+  â†’ User Approval â†’ Approve/Reject Students â†’ 
+  â†’ View Analytics
+
+ADMIN FLOW:
+-----------
+Login â†’ Admin Dashboard â†’ 
+  â†’ User Management â†’ View All Users â†’ Change Roles â†’ 
+  â†’ System Health â†’ View Metrics â†’ 
+  â†’ All Teacher Features
+
+================================================================================
+11. FEATURES BREAKDOWN
+================================================================================
+
+AUTHENTICATION FEATURES:
+-----------------------
+âœ… Email/Password authentication
+âœ… User signup with role selection
+âœ… Email verification (Supabase)
+âœ… Password reset via email
+âœ… "Remember Me" functionality (email persistence)
+âœ… Auto-logout after 3 minutes inactivity
+âœ… Session persistence
+âœ… Role-based access control
+âœ… User approval workflow (students require approval)
+
+PAPER REVIEW FEATURES:
+---------------------
+âœ… 13+ subjects supported
+âœ… Multiple paper types (Paper 1/Paper 2)
+âœ… Past papers (2018-2025)
+âœ… Topical questions
+âœ… PDF viewer integration
+âœ… MCQ question interface
+âœ… Theory question interface
+âœ… Answer selection interface
+âœ… Time tracking per attempt
+âœ… Auto-grading for MCQ
+âœ… Results calculation
+âœ… Question-by-question review
+âœ… Expandable explanations
+âœ… Retake option (for practice papers)
+âœ… Database storage of attempts
+
+ENGLISH READING FEATURES:
+------------------------
+âœ… Passage selection
+âœ… Reading comprehension interface
+âœ… Text input for answers
+âœ… Semantic answer matching
+âœ… Examiner-style feedback
+âœ… Score calculation
+âœ… Results display
+âœ… Database storage
+
+TEST SYSTEM FEATURES:
+--------------------
+âœ… Test creation by teachers
+âœ… Question selector from JSON files
+âœ… MCQ question support
+âœ… Theory question support
+âœ… Marking criteria for theory questions
+âœ… Test assignment to classes
+âœ… Test assignment to individual students
+âœ… Scheduled tests (start/end dates)
+âœ… Time limits
+âœ… Auto-grading for MCQ questions
+âœ… Manual grading for theory questions
+âœ… Teacher mark modification before approval
+âœ… Test approval workflow
+âœ… Teacher feedback
+âœ… Student test visibility
+âœ… Test results display
+âœ… Prevents test retakes
+âœ… Test history
+
+CLASS MANAGEMENT FEATURES:
+--------------------------
+âœ… Class creation
+âœ… Board-based subject selection
+âœ… Teacher assignment to classes
+âœ… Student enrollment
+âœ… Subject assignment to classes
+âœ… Class analytics
+âœ… Individual student performance
+âœ… Subject-wise breakdown
+âœ… Color-coded scores
+
+DASHBOARD FEATURES:
+------------------
+âœ… Student dashboard with statistics
+âœ… Teacher dashboard with class stats
+âœ… Admin dashboard with system stats
+âœ… Real-time date/time display
+âœ… Auto-refreshing statistics
+âœ… Study time tracking
+âœ… System usage tracking
+âœ… Recent attempts display
+âœ… Performance metrics
+
+SESSION TRACKING FEATURES:
+-------------------------
+âœ… Session time tracking
+âœ… Study time calculation (from attempts)
+âœ… System usage time (total app time)
+âœ… Time formatting (hours & minutes)
+âœ… Database persistence
+âœ… LocalStorage caching
+
+NOTIFICATION FEATURES:
+---------------------
+âœ… Toast notifications
+âœ… Success messages
+âœ… Error messages
+âœ… Info messages
+âœ… Auto-dismiss
+âœ… Non-intrusive design
+
+================================================================================
+12. TEST SYSTEM (COMPLETE)
+================================================================================
+
+TEST CREATION PROCESS:
+---------------------
+1. Teacher clicks "Create New Test"
+2. Fills in test details:
+   - Title
+   - Description
+   - Subject (code and name)
+   - Time limit (optional)
+   - Start date (optional)
+   - End date (optional)
+   - Publish status
+3. Clicks "Select Questions"
+4. Question Selector opens:
+   - Selects subject
+   - Selects topic
+   - Views available questions
+   - Adds questions to test
+5. Assigns test:
+   - To classes (selects classes)
+   - To individual students (selects students)
+6. Saves test
+7. Publishes test (if ready)
+
+QUESTION TYPES:
+--------------
+1. MCQ Questions:
+   - Question text
+   - Options (A, B, C, D)
+   - Correct answer
+   - Explanation
+   - Marks
+
+2. Theory Questions:
+   - Question text
+   - Model answer
+   - Marking points
+   - Marks
+   - Answer rows (for input field size)
+
+TEST TAKING PROCESS:
+-------------------
+1. Student views "My Tests"
+2. Sees available tests
+3. Clicks "Start Test"
+4. System checks if already attempted (prevents retake)
+5. Test interface loads:
+   - Questions displayed
+   - Timer starts (if time limit set)
+   - Answer input fields
+6. Student answers questions
+7. Clicks "Submit"
+8. Confirmation dialog appears
+9. Test submitted
+10. Attempt saved to database
+11. Auto-grading for MCQ questions
+12. Theory questions await teacher review
+
+TEST APPROVAL PROCESS:
+---------------------
+1. Teacher views "Test Approval"
+2. Sees list of submitted attempts
+3. Reviews each attempt:
+   - Sees student answers
+   - Sees auto-graded MCQ scores
+   - Reviews theory answers
+   - Can modify marks (before approval)
+   - Adds feedback (optional)
+4. Approves or rejects attempt
+5. If approved:
+   - Final marks calculated
+   - Results visible to student
+   - Grades saved to test_question_grades
+6. Student can view results
+
+GRADING SYSTEM:
+--------------
+1. MCQ Questions:
+   - Auto-graded immediately
+   - Score = marks if correct, 0 if incorrect
+   - Stored in auto_grade field
+
+2. Theory Questions:
+   - Initial auto-grade (basic keyword matching)
+   - Teacher reviews answer
+   - Teacher can modify mark
+   - Teacher adds feedback
+   - Final grade stored in teacher_grade field
+   - If teacher_grade is null, auto_grade is used
+
+FINAL MARKS CALCULATION:
+-----------------------
+- Sum of all question grades
+- Uses teacher_grade if available, else auto_grade
+- Stored in test_approvals.final_marks
+- Also stored in test_attempts.teacher_modified_results
+
+TEST ASSIGNMENT TYPES:
+--------------------
+1. Class Assignment:
+   - Test assigned to entire class
+   - All students in class can see test
+   - Individual attempts tracked
+
+2. Individual Assignment:
+   - Test assigned to specific students
+   - Only assigned students can see test
+   - Individual attempts tracked
+
+TEST VISIBILITY:
+---------------
+- Tests must be published (is_published = true)
+- Tests must be assigned to student or student's class
+- Tests must be within date range (if dates set)
+- Student must not have already submitted
+
+================================================================================
+13. CLASS MANAGEMENT SYSTEM
+================================================================================
+
+CLASS CREATION PROCESS:
+----------------------
+1. Teacher/Admin clicks "Create New Class"
+2. Enters class details:
+   - Class name
+   - Description (optional)
+3. Selects board (first step)
+4. Selects subjects (filtered by board)
+5. Assigns teachers:
+   - Selects from available teachers
+   - Can assign multiple teachers
+6. Enrolls students:
+   - Selects from available students
+   - Can enroll multiple students
+7. Saves class
+
+CLASS STRUCTURE:
+--------------
+- One class can have multiple teachers
+- One class can have multiple students
+- One class can have multiple subjects
+- Subjects are board-specific
+- Teachers can be assigned to multiple classes
+- Students can be enrolled in multiple classes
+
+CLASS ANALYTICS:
+--------------
+- Total students in class
+- Total attempts by class students
+- Average score (class-wide)
+- Individual student performance
+- Subject-wise breakdown
+- Color-coded scores:
+  - Green: 80%+
+  - Yellow: 60-79%
+  - Red: <60%
+
+BOARD-SUBJECT RELATIONSHIP:
+--------------------------
+- First select board
+- Then subjects are filtered by board
+- Prevents selecting wrong subjects for board
+- Ensures correct subject-board pairing
+
+================================================================================
+END OF PART 6
+================================================================================
+
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 7: AUTHENTICATION, PAPER REVIEW & TOPICAL SYSTEMS
+================================================================================
+
+14. AUTHENTICATION SYSTEM
+================================================================================
+
+SIGNUP PROCESS:
+-------------
+1. User enters:
+   - Full Name
+   - Email
+   - Password
+   - Confirm Password
+   - Role (Student, Teacher, Admin)
+2. System validates:
+   - Email format
+   - Password match
+   - Password strength
+3. Creates user in Supabase Auth
+4. Creates profile in user_profiles:
+   - Sets role
+   - Sets approval_status:
+     * Students: 'pending'
+     * Teachers/Admins: 'approved' (or requires approval)
+5. Sends email verification (Supabase)
+6. User can login after approval (if student)
+
+LOGIN PROCESS:
+-------------
+1. User enters email and password
+2. System checks "Remember Me":
+   - If checked, saves email to localStorage
+   - Email auto-fills on next visit
+3. Supabase authenticates
+4. Loads user profile from user_profiles
+5. Checks approval_status:
+   - If 'pending': Shows approval message
+   - If 'approved': Proceeds to dashboard
+   - If 'rejected': Shows rejection message
+6. Sets user role in AuthContext
+7. Routes to appropriate dashboard
+
+PASSWORD RESET:
+--------------
+1. User clicks "Forgot Password"
+2. Enters email
+3. Supabase sends reset link
+4. User clicks link in email
+5. Redirected to reset password page
+6. Enters new password
+7. Password updated
+
+SESSION MANAGEMENT:
+-----------------
+- Session persists across page refreshes
+- Auto-loads session on app start
+- Listens for auth state changes
+- Clears session on logout
+- 3-minute inactivity timer
+- Warning at 2.5 minutes
+- Auto-logout at 3 minutes
+
+APPROVAL WORKFLOW:
+-----------------
+1. Student signs up
+2. approval_status set to 'pending'
+3. Admin/Teacher views "User Approval"
+4. Sees pending students
+5. Approves or rejects
+6. If approved:
+   - approval_status = 'approved'
+   - approved_by = admin/teacher ID
+   - approved_at = current timestamp
+7. Student can now login
+
+================================================================================
+15. PAPER REVIEW SYSTEM
+================================================================================
+
+PAPER LOADING:
+-------------
+1. User selects subject
+2. System determines paper type:
+   - Chemistry: Past/Topical selection
+   - Physics: Paper 1/Paper 2 selection
+   - Others: Paper 1/Paper 2 selection
+3. Paper selector displays available papers
+4. User selects paper
+5. System loads:
+   - PDF file (question paper)
+   - Marking scheme (answers)
+   - Paper metadata
+
+PAPER TYPES:
+-----------
+1. Past Papers:
+   - Historical exam papers
+   - 2018-2025 range
+   - Summer and Winter sessions
+   - MCQ format (40 questions)
+
+2. Topical Papers:
+   - Topic-specific questions
+   - JSON file format
+   - MCQ and Theory questions
+   - Organized by topic
+
+ANSWER PROCESSING:
+----------------
+1. User answers questions
+2. Answers stored in state (userAnswers)
+3. On submit:
+   - Answers compared with marking scheme
+   - Correct/incorrect determined
+   - Score calculated
+   - Results object created
+4. Results displayed
+5. Attempt saved to database
+
+RESULT CALCULATION:
+-----------------
+- Correct answers: User answer matches correct answer
+- Incorrect answers: User answer doesn't match
+- Unanswered: No answer provided
+- Percentage: (Correct / Total) * 100
+- Time taken: submitted_at - started_at
+
+RESULT DISPLAY:
+--------------
+- Summary card with totals
+- Question-by-question breakdown
+- Color coding:
+  - Green: Correct
+  - Red: Incorrect
+  - Gray: Unanswered
+- Expandable explanations
+- Model answers (for theory)
+- Marking points (for theory)
+
+================================================================================
+16. TOPICAL QUESTIONS SYSTEM
+================================================================================
+
+TOPICAL QUESTION STRUCTURE:
+--------------------------
+JSON files in public/topical/ directory:
+- Organized by subject and paper type
+- Example: chemistry-5070-p1/
+- Each topic has its own JSON file
+- topics-overview.json lists all topics
+
+JSON FORMAT:
+-----------
+{
+  "topic_name": "Atomic Structure",
+  "questions": [
+    {
+      "question_number": "1.1",
+      "question_text": "What is an atom?",
+      "marks": 4,
+      "question_type": "theory",
+      "model_answer": "An atom is...",
+      "marking_points": "* Definition\n* Examples",
+      "answer_rows": 6
+    }
+  ]
+}
+
+TOPICAL PAPER LOADING:
+---------------------
+1. User selects "Topical Papers"
+2. System loads topics for subject
+3. User selects topic
+4. Questions loaded from JSON
+5. User answers questions
+6. System processes answers
+7. Results displayed
+8. Attempt saved (practice mode)
+
+TOPICAL QUESTION TYPES:
+----------------------
+1. MCQ Questions:
+   - Same format as past papers
+   - Auto-graded
+   - Immediate feedback
+
+2. Theory Questions:
+   - Text input required
+   - Model answer shown after submission
+   - Marking points displayed
+   - Basic auto-grading (keyword matching)
+   - Teacher can review (in test system)
+
+TOPICAL SUBJECTS AVAILABLE:
+-------------------------
+- Chemistry 5070 (Paper 1)
+- Pakistan Studies 2059 (Paper 1)
+- Sindh Board X:
+  - English 402 (Paper 1)
+  - Physics SBPX-501 (Paper 1)
+
+================================================================================
+END OF PART 7
+================================================================================
+
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 8: ENGLISH READING, SESSION TRACKING & UI/UX
+================================================================================
+
+17. ENGLISH READING SYSTEM
+================================================================================
+
+ENGLISH PASSAGE STRUCTURE:
+-------------------------
+Passages stored in public/passages-database.json:
+- Multiple passages available
+- Each passage has:
+  - Title
+  - Passage text
+  - Questions
+  - Correct answers
+  - Marking scheme
+  - Acceptable answers (variations)
+
+PASSAGE SELECTION:
+-----------------
+1. User selects English 1123
+2. English Welcome screen shows available passages
+3. User selects passage
+4. Passage details displayed
+5. User clicks "Start Reading"
+
+READING INTERFACE:
+----------------
+1. Passage displayed at top
+2. Questions listed below
+3. Text input fields for each question
+4. Submit button
+5. Time tracking
+6. Auto-saves answers
+
+ANSWER PROCESSING:
+-----------------
+1. User submits answers
+2. System uses semantic matching:
+   - Compares user answer with correct answer
+   - Uses keyword matching
+   - Considers synonyms
+   - Partial credit possible
+3. Score calculated
+4. Results displayed
+5. Attempt saved to database
+
+SEMANTIC MATCHING ALGORITHM:
+---------------------------
+- Extracts keywords from correct answer
+- Checks if keywords present in user answer
+- Considers synonyms and variations
+- Awards partial marks for partial matches
+- Provides feedback on accuracy
+- 70% keyword match threshold for longer answers
+
+RESULT DISPLAY:
+--------------
+- Score summary
+- Question-by-question breakdown
+- User answer vs correct answer comparison
+- Examiner-style feedback
+- Suggestions for improvement
+
+================================================================================
+18. SESSION TRACKING
+================================================================================
+
+SESSION TRACKING SYSTEM:
+----------------------
+Tracks total time user spends in the application:
+
+- Session start time recorded
+- Updates every 30 seconds
+- Saved to localStorage
+- On logout: Saved to database
+- Displayed in dashboard as "System Usage Time"
+
+STUDY TIME TRACKING:
+------------------
+Calculated from student_attempts:
+
+- Sum of time_taken for all attempts
+- Displayed as "Study Time"
+- Formatted as hours and minutes
+- Separate from system usage time
+
+TIME FORMATTING:
+--------------
+- formatTime(seconds) function
+- Converts seconds to "Xh Ymin" format
+- Examples:
+  - 3600 seconds = "1h"
+  - 3660 seconds = "1h 1min"
+  - 120 seconds = "2min"
+  - 0 seconds = "0min"
+
+LOCALSTORAGE KEYS:
+-----------------
+- SESSION_START_KEY: 'session_start_time'
+- SESSION_TIME_KEY: 'total_session_time'
+- LAST_UPDATE_KEY: 'last_session_update'
+- SESSION_ID_KEY: 'current_session_id'
+
+DATABASE PERSISTENCE:
+--------------------
+- total_session_time saved to user_profiles table
+- Updated on logout
+- Cumulative across all sessions
+- Displayed in dashboard
+
+================================================================================
+19. UI/UX FEATURES
+================================================================================
+
+DESIGN ELEMENTS:
+---------------
+- Color Scheme: 
+  * Primary: Purple gradient (#667eea to #764ba2)
+  * Header: Blue gradient (#2c3e50 to #3498db)
+  * Background: Light gray (#f5f6fa)
+  * Cards: White with subtle shadows
+- Typography: 
+  * Inter font family
+  * System font fallback
+  * Clear hierarchy
+- Layout: 
+  * Modern card-based design
+  * Responsive grid layouts
+  * Flexible containers
+- Animations: 
+  * Smooth transitions
+  * Hover effects
+  * Loading states
+
+USER EXPERIENCE:
+--------------
+- Clean, intuitive interface
+- Clear navigation paths
+- Real-time feedback
+- Auto-saving progress
+- Warning notifications
+- Loading states
+- Error boundaries
+- Toast notifications (non-intrusive)
+
+RESPONSIVE DESIGN:
+-----------------
+- Works on desktop
+- Works on tablet
+- Works on mobile
+- Flexible layouts
+- Touch-friendly buttons
+- Adaptive font sizes
+
+COMPONENT STYLING:
+----------------
+- Component-specific CSS files
+- Consistent button styles
+- Reusable wrapper components
+- Consistent color coding:
+  * Green: Success/Correct
+  * Red: Error/Incorrect
+  * Yellow: Warning/Partial
+  * Gray: Neutral/Unanswered
+  * Blue: Info/Links
+
+ACCESSIBILITY:
+-------------
+- Clear labels
+- Keyboard navigation
+- Screen reader friendly
+- High contrast colors
+- Readable font sizes
+
+================================================================================
+20. SECURITY FEATURES
+================================================================================
+
+AUTHENTICATION SECURITY:
+-----------------------
+1. Supabase Auth:
+   - Secure password hashing
+   - Email verification
+   - Session management
+   - JWT tokens
+   - Auto token refresh
+
+2. Password Requirements:
+   - Minimum length validation
+   - Password confirmation
+   - Secure storage (hashed)
+
+3. Session Security:
+   - Session persistence
+   - Auto-logout on inactivity
+   - Secure token storage
+
+ROW LEVEL SECURITY (RLS):
+------------------------
+All tables have RLS enabled:
+
+1. user_profiles:
+   - Users can view their own profile
+   - Teachers can view assigned students
+   - Admins can view all
+
+2. student_attempts:
+   - Users can view their own attempts
+   - Teachers can view assigned students' attempts
+   - Admins can view all
+
+3. tests:
+   - Teachers can view their own tests
+   - Students can view assigned tests
+   - Admins can view all
+
+4. test_attempts:
+   - Students can view their own attempts
+   - Teachers can view attempts for their tests
+   - Admins can view all
+
+5. classes:
+   - Teachers can view classes they teach
+   - Students can view classes they're enrolled in
+   - Admins can view all
+
+POLICY DESIGN:
+-------------
+- Direct ownership checks (auth.uid() = created_by)
+- No recursive policy calls
+- Prevents infinite recursion
+- Efficient queries
+- Indexed for performance
+
+INPUT VALIDATION:
+---------------
+- Email format validation
+- Password strength check
+- Required field validation
+- Data type validation
+- SQL injection prevention (via Supabase)
+
+ERROR HANDLING:
+-------------
+- Graceful error messages
+- No sensitive data exposure
+- User-friendly error display
+- Technical error logging
+- Error boundary for React errors
+
+================================================================================
+END OF PART 8
+================================================================================
+
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 9: CONFIGURATION, SETUP & FILE ORGANIZATION
+================================================================================
+
+21. CONFIGURATION
+================================================================================
+
+VITE CONFIGURATION:
+-----------------
+File: vite.config.js
+
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    port: 3000,
+    open: true
+  },
+  build: {
+    outDir: 'dist',
+    sourcemap: true
+  }
+})
+
+SUPABASE CONFIGURATION:
+---------------------
+File: src/utils/supabase.js
+
+- URL: https://lhfcnhlkxaaroszfwojk.supabase.co
+- Anon Key: Configured in file
+- Session persistence: Enabled
+- Auto token refresh: Enabled
+- Realtime: Configured (10 events per second)
+
+PACKAGE.JSON SCRIPTS:
+--------------------
+- npm run dev - Start development server
+- npm run build - Build for production
+- npm run preview - Preview production build
+- npm run lint - Run ESLint
+
+ENVIRONMENT VARIABLES:
+--------------------
+- Supabase credentials in supabase.js
+- No .env file currently (can be added)
+- All configuration in code
+
+================================================================================
+22. SETUP INSTRUCTIONS
+================================================================================
+
+PREREQUISITES:
+------------
+- Node.js (v16 or higher)
+- npm or yarn
+- Supabase account
+- Git (optional)
+
+INSTALLATION STEPS:
+-----------------
+1. Navigate to project directory:
+   cd "Excellence Tuition Centre LMS"
+
+2. Install dependencies:
+   npm install
+
+3. Configure Supabase:
+   - Update src/utils/supabase.js with your credentials
+   - Or create .env file with:
+     VITE_SUPABASE_URL=your_url
+     VITE_SUPABASE_ANON_KEY=your_key
+
+4. Run database setup:
+   - Open Supabase SQL Editor
+   - Run database schema SQL (if not already done)
+   - Ensure RLS policies are set
+
+5. Start development server:
+   npm run dev
+
+6. Access application:
+   - Open http://localhost:3000
+   - Or port shown in terminal
+
+DATABASE SETUP:
+--------------
+Required tables (create via Supabase SQL Editor):
+
+1. user_profiles
+2. student_attempts
+3. tests
+4. test_questions
+5. test_assignments
+6. test_attempts
+7. test_question_grades
+8. test_approvals
+9. classes
+10. class_teachers
+11. class_students
+12. class_subjects
+
+All tables need:
+- RLS enabled
+- Appropriate indexes
+- Foreign key constraints
+- Timestamp columns
+
+FIRST USER SETUP:
+---------------
+1. Sign up as Admin
+2. Approve your own account (if needed)
+3. Create classes
+4. Add teachers
+5. Enroll students
+6. Create tests
+
+BUILD FOR PRODUCTION:
+-------------------
+1. Run build command:
+   npm run build
+
+2. Output in dist/ directory
+
+3. Deploy dist/ to hosting:
+   - Vercel
+   - Netlify
+   - AWS S3
+   - Any static hosting
+
+================================================================================
+23. FILE ORGANIZATION
+================================================================================
+
+COMPONENT ORGANIZATION:
+---------------------
+- One component per file
+- Component and CSS in same directory
+- Descriptive file names
+- Consistent naming convention
+
+UTILITY ORGANIZATION:
+-------------------
+- One utility per file
+- Grouped by functionality:
+  * Processors (PDF processing)
+  * Database (saveAttempt, testSystem)
+  * Tracking (sessionTracker, inactivityTracker)
+  * UI (toastManager)
+  * Config (supabase, deviceDetector)
+
+CSS ORGANIZATION:
+---------------
+- Component-specific CSS files
+- Global styles in index.css
+- App-level styles in App.css
+- Reusable styles in component CSS
+
+ASSET ORGANIZATION:
+-----------------
+- PDFs in public/ by subject
+- JSON files in public/topical/
+- Organized by subject and paper type
+- Clear folder structure
+
+CONFIGURATION FILES:
+------------------
+- package.json - Dependencies
+- vite.config.js - Build config
+- index.html - HTML template
+- README.md - Project readme
+- CHANGELOG.md - Version history
+- VERSION.md - Version info
+- DEVELOPMENT_WORKFLOW.md - Dev guide
+
+CODE STRUCTURE:
+--------------
+- Functional components
+- React Hooks for state
+- Context API for global state
+- Custom hooks where needed
+- Utility functions separated
+- Clear separation of concerns
+
+NAMING CONVENTIONS:
+-----------------
+- Components: PascalCase (e.g., PaperReview.jsx)
+- Utilities: camelCase (e.g., saveAttempt.js)
+- CSS: kebab-case (e.g., paper-review.css)
+- Constants: UPPER_SNAKE_CASE
+- Functions: camelCase
+
+================================================================================
+24. FUTURE ENHANCEMENTS
+================================================================================
+
+PLANNED FEATURES:
+---------------
+
+1. EXPORT & REPORTING:
+   - Export test results to CSV
+   - Generate PDF reports
+   - Export class analytics
+   - Student progress reports
+
+2. EMAIL NOTIFICATIONS:
+   - Test assignment notifications
+   - Test approval notifications
+   - Results available notifications
+   - Weekly progress summaries
+
+3. ADVANCED ANALYTICS:
+   - Performance charts and graphs
+   - Trend analysis
+   - Subject-wise performance
+   - Time-based analytics
+   - Comparative analysis
+
+4. FILE UPLOAD:
+   - Upload custom questions
+   - Upload test papers
+   - Upload student work
+   - Image upload for questions
+
+5. COMMUNICATION:
+   - Teacher-student messaging
+   - Announcements system
+   - Feedback system
+   - Discussion forums
+
+6. MOBILE APP:
+   - Native mobile app
+   - Push notifications
+   - Offline support
+   - Mobile-optimized interface
+
+7. ADVANCED TEST FEATURES:
+   - Question banks
+   - Random question selection
+   - Adaptive testing
+   - Question tagging
+   - Question difficulty levels
+
+8. MULTI-LANGUAGE:
+   - Language selection
+   - Translated interface
+   - Multi-language content
+
+9. OFFLINE SUPPORT:
+   - Service workers
+   - Offline question access
+   - Sync when online
+
+10. ADVANCED GRADING:
+    - Rubric-based grading
+    - Peer review
+    - Self-assessment
+    - Automated feedback generation
+
+11. INTEGRATION:
+    - LMS integration
+    - Grade book integration
+    - Calendar integration
+    - Video conferencing
+
+12. ACCESSIBILITY:
+    - Screen reader improvements
+    - Keyboard navigation enhancements
+    - High contrast mode
+    - Font size controls
+
+TECHNICAL IMPROVEMENTS:
+---------------------
+- Performance optimization
+- Code splitting
+- Lazy loading
+- Caching strategies
+- Database query optimization
+- Real-time updates
+- WebSocket integration
+- Progressive Web App (PWA)
+
+================================================================================
+END OF PART 9 - COMPLETE DOCUMENTATION
+================================================================================
+
+SUMMARY:
+--------
+This comprehensive documentation covers:
+- All 24 sections as outlined
+- Complete application overview
+- All components and utilities
+- Full database schema
+- All features and flows
+- Setup and configuration
+- Future enhancements
+
+The documentation is split into 9 parts for easier management:
+- Part 1: Overview, Architecture, Tech Stack
+- Part 2: Project Structure, User Roles
+- Part 3: Subjects, Components (Auth, Dashboard, Paper Review)
+- Part 4: Test System, Class Management Components
+- Part 5: Utility Functions, Database Schema
+- Part 6: Application Flows, Features, Test System, Class Management
+- Part 7: Authentication, Paper Review, Topical Systems
+- Part 8: English Reading, Session Tracking, UI/UX, Security
+- Part 9: Configuration, Setup, File Organization, Future Enhancements
+
+================================================================================
+END OF DOCUMENTATION
+================================================================================
+

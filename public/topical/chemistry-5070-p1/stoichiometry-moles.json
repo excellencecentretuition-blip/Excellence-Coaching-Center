@@ -1,0 +1,308 @@
+{
+  "paperId": "chemistry-5070-topical-p1-stoichiometry-moles",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "Stoichiometry & Mole Concept",
+  "topic": "Stoichiometry & Mole Concept",
+  "totalQuestions": 17,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Which sample contains the greatest number of oxygen atoms?",
+      "options": {
+        "A": "0.2 mol of O₂ gas",
+        "B": "3.2 g of O₂ gas",
+        "C": "6.02 × 10²² molecules of CO₂",
+        "D": "0.1 mol of H₂SO₄"
+      },
+      "correctAnswer": "A",
+      "explanation": "Both 0.2 mol of O₂ and 0.1 mol of H₂SO₄ contain 0.4 mol of oxygen atoms. Option A is the first correct option.",
+      "keyConcept": "Converting moles to number of atoms",
+      "howToSolve": ["Calculate moles of oxygen atoms present in each sample", "Compare the results to determine the largest"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "A compound contains 42.1% sodium, 18.9% phosphorus, and 39.0% oxygen by mass. If its molar mass is 164 g/mol, what is its molecular formula?",
+      "options": {
+        "A": "NaPO₃",
+        "B": "Na₂P₂O₆",
+        "C": "Na₃PO₄",
+        "D": "Na₄P₂O₇"
+      },
+      "correctAnswer": "C",
+      "explanation": "The empirical formula from percentage composition is Na₃PO₄ with mass 164 g/mol, matching the molar mass given.",
+      "keyConcept": "Empirical vs molecular formula",
+      "howToSolve": ["Convert percentages to moles", "Find simplest ratio for empirical formula", "Compare empirical mass with molar mass"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "An unknown hydrocarbon X undergoes complete combustion. 0.1 mol of X produces 8.8 g of CO₂ and 3.6 g of H₂O. What is the molecular formula of X?",
+      "options": {
+        "A": "CH₄",
+        "B": "C₂H₄",
+        "C": "C₂H₆",
+        "D": "C₃H₈"
+      },
+      "correctAnswer": "B",
+      "explanation": "Moles CO₂ = 0.2 mol → 0.2 mol C. Moles H₂O = 0.2 mol → 0.4 mol H. Ratio C:H = 1:2, giving C₂H₄.",
+      "keyConcept": "Combustion analysis",
+      "howToSolve": ["Convert product masses to moles of C and H", "Determine simplest ratio", "Match ratio to molecular formula"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "In the reaction Zn + 2HCl → ZnCl₂ + H₂, what mass of zinc is required to produce 2.0 dm³ of hydrogen gas at room temperature and pressure?",
+      "options": {
+        "A": "1.63 g",
+        "B": "3.25 g",
+        "C": "5.40 g",
+        "D": "6.50 g"
+      },
+      "correctAnswer": "C",
+      "explanation": "Moles H₂ = 2.0 ÷ 24 = 0.0833 mol. Stoichiometry requires 0.0833 mol Zn. Mass = 0.0833 × 65.4 ≈ 5.4 g.",
+      "keyConcept": "Gas volume and molar calculations",
+      "howToSolve": ["Convert gas volume to moles", "Use mole ratio from balanced equation", "Multiply by molar mass to get mass"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "A student reacts 4.6 g of sodium with excess water. What volume of hydrogen gas is produced at room temperature and pressure?",
+      "options": {
+        "A": "1.12 dm³",
+        "B": "2.40 dm³",
+        "C": "4.48 dm³",
+        "D": "22.4 dm³"
+      },
+      "correctAnswer": "B",
+      "explanation": "2Na + 2H₂O → 2NaOH + H₂. Moles Na = 4.6/23 = 0.2 mol. Moles H₂ = 0.1 mol. Volume = 0.1 × 24 = 2.4 dm³.",
+      "keyConcept": "Gas volume from mass",
+      "howToSolve": ["Convert mass of reactant to moles", "Use mole ratio to find moles of gas", "Convert moles of gas to volume"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "10.0 g of marble chips (impure CaCO₃) are reacted with excess hydrochloric acid. The CO₂ produced has volume 2.30 dm³ at room temperature and pressure. Calculate the percentage purity of the CaCO₃ sample.",
+      "options": {
+        "A": "50%",
+        "B": "75%",
+        "C": "92%",
+        "D": "96%"
+      },
+      "correctAnswer": "D",
+      "explanation": "Moles CO₂ = 2.30 ÷ 24 = 0.0958 mol. Mass CaCO₃ = 0.0958 × 100 = 9.58 g. Purity = (9.58/10.0) × 100 ≈ 96%.",
+      "keyConcept": "Percentage purity from gas volume",
+      "howToSolve": ["Convert gas volume to moles", "Relate moles to pure reactant mass", "Compare with initial mass to get purity"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "When 10 g of magnesium ribbon is burned in air, the mass increases by 6.6 g. What percentage of the original metal was pure magnesium?",
+      "options": {
+        "A": "75%",
+        "B": "88%",
+        "C": "92%",
+        "D": "99%"
+      },
+      "correctAnswer": "D",
+      "explanation": "Mass gain = oxygen = 6.6 g. Using MgO ratio (Mg:O ≈ 24:16), mass Mg reacted ≈ 9.9 g. Purity ≈ (9.9/10) × 100 ≈ 99%.",
+      "keyConcept": "Purity from mass change",
+      "howToSolve": ["Use mass gain to determine moles of oxygen", "Relate to moles of magnesium that reacted", "Compare to initial mass"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O. What volume of oxygen (at room temperature and pressure) is needed to burn 0.1 mol of propane completely?",
+      "options": {
+        "A": "2.4 dm³",
+        "B": "4.8 dm³",
+        "C": "12.0 dm³",
+        "D": "24.0 dm³"
+      },
+      "correctAnswer": "C",
+      "explanation": "Mole ratio propane:oxygen = 1:5. For 0.1 mol propane, oxygen needed = 0.5 mol. Volume = 0.5 × 24 = 12 dm³.",
+      "keyConcept": "Gas stoichiometry",
+      "howToSolve": ["Use balanced equation to find mole ratio", "Multiply by moles of reactant", "Convert moles of gas to volume"],
+      "topic": "Stoichiometry",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "2.8 g of nitrogen reacts with 0.6 g of hydrogen to form ammonia. What mass of ammonia is produced?",
+      "options": {
+        "A": "3.2 g",
+        "B": "3.4 g",
+        "C": "6.8 g",
+        "D": "8.0 g"
+      },
+      "correctAnswer": "B",
+      "explanation": "N₂ + 3H₂ → 2NH₃. Moles N₂ = 0.1 mol, H₂ = 0.3 mol. Limiting ratio correct. Moles NH₃ = 0.2 mol. Mass = 0.2 × 17 = 3.4 g.",
+      "keyConcept": "Limiting reagent and yield",
+      "howToSolve": ["Convert reactant masses to moles", "Check stoichiometric ratio to find limiting reagent", "Use mole ratio to find product mass"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "5.00 g of hydrated copper(II) sulfate CuSO₄·xH₂O are heated to give 3.20 g of anhydrous CuSO₄. What is the value of x?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correctAnswer": "C",
+      "explanation": "Mass of water lost = 1.80 g. Moles CuSO₄ = 3.20 ÷ 160 = 0.02 mol. Moles H₂O = 1.80 ÷ 18 = 0.10 mol. Ratio = 5:1.",
+      "keyConcept": "Water of crystallization",
+      "howToSolve": ["Calculate mass of water lost", "Determine moles of anhydrous salt and water", "Find simplest whole number ratio"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "A factory produces 1000 kg of (NH₄)₂SO₄ daily with 90% yield. What is the minimum mass of NH₃ required each day?",
+      "options": {
+        "A": "257 kg",
+        "B": "286 kg",
+        "C": "463 kg",
+        "D": "514 kg"
+      },
+      "correctAnswer": "B",
+      "explanation": "Reaction: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄. Theoretical NH₃ = 257.6 kg. Accounting for 90% yield → 257.6/0.9 ≈ 286 kg.",
+      "keyConcept": "Percentage yield",
+      "howToSolve": ["Find theoretical NH₃ needed using stoichiometry", "Adjust for percentage yield", "Convert to mass"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Fe₂O₃ + 3CO → 2Fe + 3CO₂. If a blast furnace produces 1 tonne of iron, what volume of CO gas at room temperature and pressure is required?",
+      "options": {
+        "A": "240 dm³",
+        "B": "24,000 dm³",
+        "C": "360,000 dm³",
+        "D": "600,000 dm³"
+      },
+      "correctAnswer": "D",
+      "explanation": "1 tonne Fe = 1,000,000 g = 17,857 mol Fe. Moles CO needed = (3/2) × 17,857 ≈ 26,786 mol. Volume ≈ 26,786 × 24 ≈ 642,000 dm³.",
+      "keyConcept": "Large-scale stoichiometry",
+      "howToSolve": ["Convert mass to moles", "Use mole ratio from balanced equation", "Convert moles of gas to volume"],
+      "topic": "Stoichiometry",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "In a hydrated salt experiment, a student accidentally spills some of the anhydrous solid after heating. How does this affect the calculated value of x in CuSO₄·xH₂O?",
+      "options": {
+        "A": "x will be higher than the true value",
+        "B": "x will be lower than the true value",
+        "C": "x will be unaffected",
+        "D": "The effect is unpredictable"
+      },
+      "correctAnswer": "A",
+      "explanation": "Spilling anhydrous solid reduces the recorded mass of CuSO₄, making the water loss appear larger, inflating x.",
+      "keyConcept": "Experimental error analysis",
+      "howToSolve": ["Consider how lost anhydrous solid affects mass difference", "Relate to calculated ratio of water to salt"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "A fuel mixture contains butane (C₄H₁₀) and propane (C₃H₈). When 1.00 mole of the mixture burns completely, it produces 368 g of CO₂. What is the mole ratio of butane to propane?",
+      "options": {
+        "A": "1:1",
+        "B": "2:1",
+        "C": "1:2",
+        "D": "3:1"
+      },
+      "correctAnswer": "A",
+      "explanation": "Let x = mol butane, y = mol propane, x + y = 1. Total CO₂ moles = 368/44 ≈ 8.36 = 4x + 3y. Solving gives x ≈ y ≈ 0.5.",
+      "keyConcept": "Simultaneous equations in stoichiometry",
+      "howToSolve": ["Set up equations for total moles and CO₂ produced", "Solve the simultaneous equations", "Determine ratio x:y"],
+      "topic": "Stoichiometry",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "An antacid tablet containing 0.50 g of CaCO₃ neutralizes what volume of 0.10 mol dm⁻³ hydrochloric acid?",
+      "options": {
+        "A": "50 cm³",
+        "B": "100 cm³",
+        "C": "250 cm³",
+        "D": "500 cm³"
+      },
+      "correctAnswer": "B",
+      "explanation": "CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O. Moles CaCO₃ = 0.50/100 = 0.005 mol. Moles HCl needed = 0.010 mol. Volume = 0.010 ÷ 0.10 = 0.10 dm³ = 100 cm³.",
+      "keyConcept": "Neutralization stoichiometry",
+      "howToSolve": ["Convert mass of carbonate to moles", "Use stoichiometric ratio to find moles of acid", "Convert moles of acid to volume"],
+      "topic": "Stoichiometry",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "In a limiting reactant experiment, 2.5 g of CaCO₃ reacts with 40 cm³ of 1.0 mol dm⁻³ HCl. Identify the limiting reactant.",
+      "options": {
+        "A": "Calcium carbonate",
+        "B": "Hydrochloric acid",
+        "C": "Neither – both in exact stoichiometric ratio",
+        "D": "Insufficient information"
+      },
+      "correctAnswer": "B",
+      "explanation": "Moles CaCO₃ = 2.5/100 = 0.025 mol. Moles HCl = 0.040 × 1.0 = 0.040 mol. Reaction requires 2 mol HCl per mol CaCO₃ → need 0.050 mol HCl, so acid limits.",
+      "keyConcept": "Identifying limiting reactants",
+      "howToSolve": ["Find moles of each reactant", "Use balanced equation ratio", "Determine which reactant is insufficient"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "The exhaust of a car has a flow rate of 1000 dm³ per minute with 2.0% carbon monoxide by volume. What mass of carbon monoxide is processed per hour?",
+      "options": {
+        "A": "36 g",
+        "B": "60 g",
+        "C": "1400 g",
+        "D": "3600 g"
+      },
+      "correctAnswer": "C",
+      "explanation": "Volume of CO = 1000 × 0.02 = 20 dm³ min⁻¹; per hour = 1200 dm³. Moles CO = 1200/24 = 50 mol. Mass = 50 × 28 = 1400 g.",
+      "keyConcept": "Environmental stoichiometry",
+      "howToSolve": ["Find volume flow of pollutant", "Convert volume to moles", "Convert moles to mass"],
+      "topic": "Stoichiometry",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+

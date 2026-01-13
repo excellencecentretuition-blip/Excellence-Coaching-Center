@@ -1,0 +1,27 @@
+.selection-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 180px);
+}
+
+.selection-header {
+  margin-bottom: 15px;
+  padding: 10px 15px;
+  background: #f8fafc;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.selection-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.selection-content.english-welcome-content {
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 20px;
+}
+

@@ -1,0 +1,220 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 4: TEST SYSTEM & CLASS MANAGEMENT COMPONENTS
+================================================================================
+
+TEST SYSTEM COMPONENTS:
+-----------------------
+21. TestCreation.jsx
+    Purpose: Create new tests
+    Features:
+    - Test title input
+    - Test description input
+    - Subject selection
+    - Time limit input (optional)
+    - Start date/end date selection
+    - Publish toggle
+    - Question selector integration
+    - Add questions (MCQ and theory)
+    - Assign to classes or students
+    - Total marks calculation
+    - Save test
+
+22. TestManagement.jsx
+    Purpose: Manage created tests
+    Features:
+    - List of all tests created by teacher
+    - Test status (draft/published)
+    - Edit test
+    - Delete test
+    - View test details
+    - Publish/unpublish test
+
+23. TestApproval.jsx
+    Purpose: Review and approve test attempts
+    Features:
+    - List of submitted test attempts
+    - Student information
+    - Question-by-question review
+    - Auto-graded MCQ scores
+    - Theory question grading interface
+    - Mark modification (before approval)
+    - Teacher feedback input
+    - Approve/reject buttons
+    - Final marks calculation
+
+24. StudentTestList.jsx
+    Purpose: Student view of available tests
+    Features:
+    - Available tests list
+    - Test history (completed tests)
+    - Test details (marks, time limit, dates)
+    - Start test button
+    - View results button (if approved)
+    - "Already Submitted" indicator
+
+25. TestTaking.jsx
+    Purpose: Test taking interface
+    Features:
+    - Test questions display
+    - MCQ question interface
+    - Theory question interface
+    - Answer input
+    - Timer (if time limit set)
+    - Submit button
+    - Confirmation before submission
+    - Prevents retaking
+    - Saves attempt to database
+
+26. TestResults.jsx
+    Purpose: View approved test results
+    Features:
+    - Test summary
+    - Question-by-question review
+    - Marks breakdown
+    - Teacher feedback display
+    - Final score
+    - Percentage calculation
+
+27. QuestionSelector.jsx
+    Purpose: Select questions from JSON files
+    Features:
+    - Subject selection
+    - Topic selection
+    - Question list display
+    - Question preview
+    - Add question to test
+    - Filter by question type
+    - Search functionality
+
+CLASS MANAGEMENT COMPONENTS:
+---------------------------
+28. ClassManagement.jsx
+    Purpose: Create and manage classes
+    Features:
+    - List of all classes
+    - Create new class form
+    - Edit class
+    - Delete class
+    - Board selection (first step)
+    - Subject selection (after board)
+    - Teacher assignment
+    - Student enrollment
+    - Class details view
+
+29. ClassCard.jsx
+    Purpose: Display class information
+    Features:
+    - Class name and description
+    - Board information
+    - Subjects list
+    - Teachers list
+    - Students count
+    - Edit/delete buttons
+    - View analytics button
+
+30. ClassAnalytics.jsx
+    Purpose: Class performance analytics
+    Features:
+    - Class statistics
+    - Individual student performance
+    - Subject-wise breakdown
+    - Color-coded scores
+    - Performance trends
+    - Export options (future)
+
+USER MANAGEMENT COMPONENTS:
+---------------------------
+31. UserApproval.jsx
+    Purpose: Approve/reject user signups
+    Features:
+    - List of pending users
+    - User details (name, email, role)
+    - Approve button
+    - Reject button
+    - Filter by role
+    - Search functionality
+
+32. UserManagement.jsx
+    Purpose: Manage all users
+    Features:
+    - List of all users
+    - User details
+    - Role change
+    - User status
+    - Search and filter
+
+33. UserStats.jsx
+    Purpose: Individual user statistics
+    Features:
+    - User performance metrics
+    - Attempt history
+    - Score trends
+
+UTILITY COMPONENTS:
+------------------
+34. DateTimeDisplay.jsx
+    Purpose: Display current date and time
+    Features:
+    - Real-time clock
+    - Date display
+    - Auto-updates every second
+    - Formatted display
+
+35. ErrorBoundary.jsx
+    Purpose: Catch React errors
+    Features:
+    - Error catching
+    - Error display
+    - Fallback UI
+
+36. SelectionWrapper.jsx
+    Purpose: Reusable wrapper for selection views
+    Features:
+    - Consistent header
+    - Back button
+    - Subject title display
+    - Content area
+
+37. PlaceholderView.jsx
+    Purpose: Placeholder for coming soon features
+    Features:
+    - Title display
+    - Message display
+    - Icon display
+    - Back button
+    - Primary action button (optional)
+
+38. Toast.jsx
+    Purpose: Toast notification component
+    Features:
+    - Success messages
+    - Error messages
+    - Info messages
+    - Auto-dismiss
+    - Animation
+
+39. SystemHealth.jsx
+    Purpose: System health monitoring
+    Features:
+    - Database connection status
+    - API status
+    - System metrics
+
+40. Analytics.jsx
+    Purpose: Analytics display
+    Features:
+    - Charts and graphs (future)
+    - Performance metrics
+    - Trend analysis
+
+41. MathText.jsx
+    Purpose: Math equation rendering
+    Features:
+    - Math notation support
+    - Equation display
+
+================================================================================
+END OF PART 4
+================================================================================
+

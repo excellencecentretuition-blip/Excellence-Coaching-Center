@@ -1,0 +1,406 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 5: UTILITY FUNCTIONS & DATABASE SCHEMA
+================================================================================
+
+8. ALL UTILITY FUNCTIONS
+================================================================================
+
+AUTHENTICATION UTILITIES:
+-------------------------
+Location: src/utils/supabase.js
+- supabase client configuration
+- Supabase URL: https://lhfcnhlkxaaroszfwojk.supabase.co
+- Supabase anon key configuration
+- Client initialization with session persistence
+- testSupabaseConnection() - Test database connection
+- handleSupabaseError() - Enhanced error handling
+
+Location: src/contexts/AuthContext.jsx
+- login(email, password)
+- signup(email, password, fullName, role)
+- logout()
+- resetPassword(email)
+- loadUserProfile(userId)
+
+PDF PROCESSORS:
+--------------
+Each subject has its own processor extending SubjectPDFProcessor:
+
+1. PDFProcessor.js (Chemistry 0620/5070)
+   - getAvailablePapers()
+   - loadPaper(paperId)
+   - getMarkingScheme(paperId)
+   - processAnswers(userAnswers, markingScheme)
+   - Papers: 2018-2025 (Summer & Winter)
+
+2. PhysicsPDFProcessor.js (Physics 5054)
+   - Similar structure to PDFProcessor
+   - Paper 1 (MCQ) support
+   - Paper 2 (Theory) placeholder
+
+3. Physics0625Processor.js (IGCSE Physics)
+   - IGCSE Physics specific processing
+   - Paper 1/Paper 2 structure
+
+4. Economics2281Processor.js (O-Level Economics)
+   - Economics paper processing
+   - Paper 1/Paper 2 structure
+
+5. Economics0455Processor.js (IGCSE Economics)
+   - IGCSE Economics processing
+   - Paper 1/Paper 2 structure
+
+6. Account7707Processor.js (O-Level Accounting)
+   - Accounting paper processing
+   - Paper 1/Paper 2 structure
+
+7. Accounting0452Processor.js (IGCSE Accounting)
+   - IGCSE Accounting processing
+   - Paper 1/Paper 2 structure
+
+8. AddMaths4037Processor.js (Additional Mathematics)
+   - Math paper processing
+   - Paper 1/Paper 2 structure
+
+9. Biology5090Processor.js (O-Level Biology)
+   - Biology paper processing
+   - Paper 1/Paper 2 structure
+
+10. Biology0610Processor.js (IGCSE Biology)
+    - IGCSE Biology processing
+    - Paper 1/Paper 2 structure
+
+11. Computer2210Processor.js (O-Level Computer Science)
+    - Computer Science processing
+    - Paper 1/Paper 2 structure
+    - Summer 2025 papers available
+
+12. Computer0478Processor.js (IGCSE Computer Science)
+    - IGCSE Computer Science processing
+    - Paper 1/Paper 2 structure
+
+13. SubjectPDFProcessor.js (Base class)
+    - Base processor with common functionality
+    - Extended by all subject processors
+    - Common methods for all processors
+
+TOPICAL PROCESSORS:
+-------------------
+14. TopicalPaperProcessor.js
+    - loadTopicalPapers(subjectCode, paperType)
+    - getTopics(subjectCode)
+    - processTopicalAnswers(questions, userAnswers)
+    - Auto-grade theory questions (basic keyword matching)
+    - Supports MCQ and theory questions
+
+ENGLISH UTILITIES:
+-----------------
+15. EnglishMarking.js
+    - markEnglishAnswers(userAnswers, correctAnswers)
+    - Semantic matching algorithm:
+      * Exact match checking
+      * Contains match checking
+      * Keyword-based matching (70% threshold)
+      * Partial credit for keyword matches
+    - Score calculation
+    - Feedback generation
+    - Examiner-style feedback
+
+DATABASE UTILITIES:
+------------------
+16. saveAttempt.js
+    - saveMCQAttempt(attemptData)
+    - saveEnglishAttempt(attemptData)
+    - saveAttempt() (generic)
+    - Saves to student_attempts table
+    - Includes score_details, user_answers, time_taken
+
+17. sessionTracker.js
+    - initSessionTracking()
+    - updateSessionTime()
+    - getTotalSessionTime()
+    - formatTime(seconds) - Formats as "Xh Ymin"
+    - saveSessionTimeToDatabase()
+    - clearSessionTracking()
+    - Updates every 30 seconds
+    - Saves to localStorage
+    - Persists to database on logout
+
+18. inactivityTracker.js
+    - initInactivityTracking(onLogout, minutes)
+    - clearInactivityTracking()
+    - resetInactivity()
+    - Auto-logout after 3 minutes inactivity (default)
+    - Warning notification at 2.5 minutes
+    - Tracks: mouse, keyboard, scroll, touch events
+    - Resets timer on any activity
+
+TEST SYSTEM UTILITIES:
+---------------------
+19. testSystem.js (Comprehensive test system)
+    Functions:
+    - createTest(testData) - Creates test with questions and assignments
+    - getTeacherTests() - Gets all tests created by teacher
+    - getStudentTests() - Gets tests assigned to student
+    - getTestDetails(testId) - Gets full test details with questions
+    - submitTestAttempt(testId, answers, timeTaken) - Submits student attempt
+    - getTestAttemptsForReview(testId) - Gets attempts for teacher review
+    - approveTestAttempt(attemptId, teacherFeedback) - Approves attempt
+    - updateQuestionGrade(attemptId, questionNumber, grade, feedback)
+    - getStudentTestAttempts() - Gets student's test history
+    - hasStudentAttemptedTest(testId) - Checks if student already attempted
+    - Auto-grading for MCQ questions
+    - Basic auto-grading for theory questions (keyword matching)
+
+SESSION UTILITIES:
+-----------------
+20. sessionPreferences.js
+    - getBoardPreference() - Gets saved board from localStorage
+    - saveBoardPreference(boardId) - Saves board preference
+    - clearBoardPreference() - Clears saved preference
+
+21. deviceDetector.js
+    - detectDevice() - Detects device type
+    - detectDeviceInfo() - Gets device information
+    - isMobile() - Checks if mobile device
+    - isTablet() - Checks if tablet
+    - isDesktop() - Checks if desktop
+
+NOTIFICATION UTILITIES:
+---------------------
+22. toastManager.js
+    - toast.success(message) - Success notification
+    - toast.error(message) - Error notification
+    - toast.info(message) - Info notification
+    - initToastContainer() - Initializes toast container
+    - Auto-dismiss after 3 seconds
+    - Non-intrusive design
+    - Animation effects
+
+================================================================================
+9. DATABASE SCHEMA (COMPLETE)
+================================================================================
+
+SUPABASE TABLES:
+---------------
+
+1. auth.users (Supabase managed)
+   - id (UUID, primary key)
+   - email (text)
+   - encrypted_password (text)
+   - email_confirmed_at (timestamp)
+   - created_at (timestamp)
+   - updated_at (timestamp)
+
+2. user_profiles
+   Columns:
+   - id (UUID, primary key, references auth.users)
+   - full_name (varchar 255)
+   - email (varchar 255)
+   - role (varchar 20) - 'student', 'teacher', 'admin'
+   - approval_status (varchar 20) - 'pending', 'approved', 'rejected'
+   - approved_by (UUID, references user_profiles)
+   - approved_at (timestamp)
+   - total_session_time (integer) - seconds
+   - created_at (timestamp)
+   - updated_at (timestamp)
+   
+   Indexes:
+   - idx_user_profiles_role on role
+   - idx_user_profiles_approval on approval_status
+
+3. student_attempts
+   Columns:
+   - id (UUID, primary key)
+   - user_id (UUID, references auth.users)
+   - subject_code (varchar 10)
+   - subject_name (varchar 100)
+   - paper_id (varchar 100)
+   - paper_title (varchar 200)
+   - paper_type (varchar 50) - 'MCQ', 'Theory', 'English'
+   - paper_number (integer)
+   - total_questions (integer)
+   - correct_answers (integer)
+   - incorrect_answers (integer)
+   - unanswered (integer)
+   - percentage (decimal 5,2)
+   - score_details (JSONB)
+   - time_taken (integer) - seconds
+   - started_at (timestamp)
+   - submitted_at (timestamp)
+   - user_answers (JSONB)
+   - mode (varchar 20) - 'practice', 'test'
+   - created_at (timestamp)
+   
+   Indexes:
+   - idx_student_attempts_user_id on user_id
+   - idx_student_attempts_subject on subject_code
+   - idx_student_attempts_submitted on submitted_at DESC
+   - idx_student_attempts_paper_id on paper_id
+
+4. tests
+   Columns:
+   - id (UUID, primary key)
+   - title (varchar 255)
+   - description (text)
+   - subject_code (varchar 10)
+   - subject_name (varchar 100)
+   - created_by (UUID, references auth.users)
+   - time_limit_minutes (integer, nullable)
+   - total_marks (integer)
+   - is_published (boolean, default false)
+   - start_date (timestamp, nullable)
+   - end_date (timestamp, nullable)
+   - created_at (timestamp)
+   - updated_at (timestamp)
+   
+   Indexes:
+   - idx_tests_created_by on created_by
+   - idx_tests_published on is_published
+   - idx_tests_subject on subject_code
+
+5. test_questions
+   Columns:
+   - id (UUID, primary key)
+   - test_id (UUID, references tests)
+   - question_number (integer)
+   - question_type (varchar 20) - 'mcq', 'theory'
+   - question_text (text)
+   - question_image (text, nullable) - URL
+   - marks (integer)
+   - options (JSONB, nullable) - for MCQ
+   - correct_answer (varchar 10, nullable) - for MCQ
+   - explanation (text, nullable)
+   - model_answer (text, nullable) - for theory
+   - marking_points (text, nullable) - for theory
+   - answer_rows (integer, nullable) - for theory input
+   - created_at (timestamp)
+   
+   Indexes:
+   - idx_test_questions_test_id on test_id
+   - idx_test_questions_number on (test_id, question_number)
+
+6. test_assignments
+   Columns:
+   - id (UUID, primary key)
+   - test_id (UUID, references tests)
+   - assigned_to_type (varchar 20) - 'student', 'class'
+   - assigned_to_id (UUID)
+   - assigned_by (UUID, references auth.users)
+   - created_at (timestamp)
+   
+   Indexes:
+   - idx_test_assignments_test_id on test_id
+   - idx_test_assignments_assigned on (assigned_to_type, assigned_to_id)
+
+7. test_attempts
+   Columns:
+   - id (UUID, primary key)
+   - test_id (UUID, references tests)
+   - student_id (UUID, references auth.users)
+   - answers (JSONB)
+   - started_at (timestamp)
+   - submitted_at (timestamp)
+   - time_taken (integer) - seconds
+   - is_approved (boolean, default false)
+   - approved_by (UUID, references auth.users, nullable)
+   - approved_at (timestamp, nullable)
+   - teacher_modified_results (JSONB, nullable)
+   - created_at (timestamp)
+   
+   Indexes:
+   - idx_test_attempts_test_id on test_id
+   - idx_test_attempts_student_id on student_id
+   - idx_test_attempts_submitted on submitted_at DESC
+
+8. test_question_grades
+   Columns:
+   - id (UUID, primary key)
+   - test_attempt_id (UUID, references test_attempts)
+   - question_number (integer)
+   - auto_grade (decimal 5,2) - for MCQ auto-grading
+   - teacher_grade (decimal 5,2, nullable) - teacher override
+   - teacher_feedback (text, nullable)
+   - created_at (timestamp)
+   - updated_at (timestamp)
+   
+   Indexes:
+   - idx_test_question_grades_attempt on test_attempt_id
+   - idx_test_question_grades_question on (test_attempt_id, question_number)
+
+9. test_approvals
+   Columns:
+   - id (UUID, primary key)
+   - test_attempt_id (UUID, references test_attempts)
+   - approved_by (UUID, references auth.users)
+   - approved_at (timestamp)
+   - final_marks (decimal 5,2)
+   - feedback (text, nullable)
+   
+   Indexes:
+   - idx_test_approvals_attempt on test_attempt_id
+
+10. classes
+    Columns:
+    - id (UUID, primary key)
+    - name (varchar 255)
+    - description (text, nullable)
+    - board_id (varchar 50)
+    - created_by (UUID, references auth.users)
+    - created_at (timestamp)
+    - updated_at (timestamp)
+    
+    Indexes:
+    - idx_classes_created_by on created_by
+    - idx_classes_board on board_id
+
+11. class_teachers
+    Columns:
+    - id (UUID, primary key)
+    - class_id (UUID, references classes)
+    - teacher_id (UUID, references auth.users)
+    - created_at (timestamp)
+    
+    Indexes:
+    - idx_class_teachers_class on class_id
+    - idx_class_teachers_teacher on teacher_id
+
+12. class_students
+    Columns:
+    - id (UUID, primary key)
+    - class_id (UUID, references classes)
+    - student_id (UUID, references auth.users)
+    - enrolled_at (timestamp)
+    
+    Indexes:
+    - idx_class_students_class on class_id
+    - idx_class_students_student on student_id
+
+13. class_subjects
+    Columns:
+    - id (UUID, primary key)
+    - class_id (UUID, references classes)
+    - subject_code (varchar 10)
+    - subject_name (varchar 100)
+    - created_at (timestamp)
+    
+    Indexes:
+    - idx_class_subjects_class on class_id
+    - idx_class_subjects_code on subject_code
+
+ROW LEVEL SECURITY (RLS):
+-------------------------
+All tables have RLS enabled with policies:
+- Users can view their own data
+- Teachers can view data for assigned students
+- Admins can view all data
+- Users can insert their own attempts
+- Teachers can insert/update tests they created
+- Direct ownership checks (auth.uid() = created_by) to prevent recursion
+- No recursive policy calls to avoid infinite loops
+
+================================================================================
+END OF PART 5
+================================================================================
+

@@ -1,0 +1,162 @@
+{
+  "paperId": "tenses",
+  "title": "Tenses and Verb Forms",
+  "subjectCode": "402",
+  "subjectName": "English Grammar",
+  "paperType": "MCQ",
+  "topic": "Tenses",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "The train ______ (leave) before we reached the station.",
+      "options": { "a": "left", "b": "had left", "c": "was leaving", "d": "has left" },
+      "correctAnswer": "B",
+      "explanation": "The Past Perfect Tense ('had left') is used for the action that happened first, before another past action ('reached').",
+      "subtopic": "Past Perfect Tense",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Water ______ (boil) at 100°C.",
+      "options": { "a": "is boiling", "b": "boils", "c": "will boil", "d": "boiled" },
+      "correctAnswer": "B",
+      "explanation": "The Simple Present Tense is used to state universal truths and scientific facts.",
+      "subtopic": "Simple Present Tense (Facts)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "They ______ (play) cricket for two hours when the rain started.",
+      "options": { "a": "played", "b": "had been playing", "c": "have been playing", "d": "were playing" },
+      "correctAnswer": "B",
+      "explanation": "The Past Perfect Continuous Tense ('had been playing') is used for an action that was ongoing up to a specific point in the past ('when the rain started').",
+      "subtopic": "Past Perfect Continuous",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Look! The sun ______ (set) beautifully now.",
+      "options": { "a": "sets", "b": "set", "c": "is setting", "d": "has set" },
+      "correctAnswer": "C",
+      "explanation": "The word 'Look!' and 'now' indicate an action happening at the moment of speaking, requiring the Present Continuous Tense.",
+      "subtopic": "Present Continuous Tense (Action now)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "If she studies hard, she ______ (pass) the exam.",
+      "options": { "a": "passed", "b": "will pass", "c": "is passing", "d": "passes" },
+      "correctAnswer": "B",
+      "explanation": "This is a Type 1 Conditional sentence (Real Conditional), which uses Simple Present in the 'if' clause and Simple Future ('will pass') in the main clause.",
+      "subtopic": "Conditional Sentences (Type 1)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "He ______ (live) in this city since 2010.",
+      "options": { "a": "lived", "b": "is living", "c": "has lived", "d": "lives" },
+      "correctAnswer": "C",
+      "explanation": "The phrase 'since 2010' indicates an action that began in the past and continues up to the present, requiring the Present Perfect Tense.",
+      "subtopic": "Present Perfect Tense (Since/For)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "I ______ (finish) my work by the time you arrive tomorrow.",
+      "options": { "a": "finish", "b": "will finish", "c": "will have finished", "d": "am finishing" },
+      "correctAnswer": "C",
+      "explanation": "The Future Perfect Tense ('will have finished') is used for an action that will be completed before a specified time or action in the future.",
+      "subtopic": "Future Perfect Tense",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "She ______ (go) to the market an hour ago.",
+      "options": { "a": "has gone", "b": "went", "c": "had gone", "d": "goes" },
+      "correctAnswer": "B",
+      "explanation": "The phrase 'an hour ago' is a specific past time marker, requiring the Simple Past Tense.",
+      "subtopic": "Simple Past Tense (Time Marker)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "We ______ (wait) for the bus when the accident happened.",
+      "options": { "a": "waited", "b": "had waited", "c": "were waiting", "d": "have waited" },
+      "correctAnswer": "C",
+      "explanation": "The Past Continuous Tense ('were waiting') describes an ongoing background action interrupted by a shorter, specific action in the past ('happened').",
+      "subtopic": "Past Continuous Tense (Interruption)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "If I were a bird, I ______ (fly) in the sky.",
+      "options": { "a": "fly", "b": "would fly", "c": "will fly", "d": "flew" },
+      "correctAnswer": "B",
+      "explanation": "This is a Type 2 Conditional sentence (Unreal/Hypothetical Present), using Simple Past in the 'if' clause and 'would + base verb' in the main clause.",
+      "subtopic": "Conditional Sentences (Type 2)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "By the end of this month, he ______ (save) enough money for the trip.",
+      "options": { "a": "saves", "b": "will save", "c": "will have saved", "d": "has saved" },
+      "correctAnswer": "C",
+      "explanation": "'By the end of this month' is a definite future completion time, requiring the Future Perfect Tense.",
+      "subtopic": "Future Perfect Tense (Completion)",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "They always ______ (eat) dinner at 8 o'clock.",
+      "options": { "a": "are eating", "b": "ate", "c": "eat", "d": "have eaten" },
+      "correctAnswer": "C",
+      "explanation": "The adverb 'always' indicates a habit or routine, requiring the Simple Present Tense.",
+      "subtopic": "Simple Present Tense (Habit)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "I suddenly remembered that I ______ (forget) my key at home.",
+      "options": { "a": "forgot", "b": "forget", "c": "had forgotten", "d": "was forgetting" },
+      "correctAnswer": "C",
+      "explanation": "The action of forgetting happened before the action of remembering, requiring the Past Perfect Tense.",
+      "subtopic": "Past Perfect Tense (Sequence)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "If I had known the answer, I ______ (tell) you.",
+      "options": { "a": "would tell", "b": "will tell", "c": "would have told", "d": "told" },
+      "correctAnswer": "C",
+      "explanation": "This is a Type 3 Conditional sentence (Unreal Past), using Past Perfect ('had known') in the 'if' clause and 'would have + past participle' in the main clause.",
+      "subtopic": "Conditional Sentences (Type 3)",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "She ______ (teach) English since she moved to this city.",
+      "options": { "a": "taught", "b": "teaches", "c": "has taught", "d": "is teaching" },
+      "correctAnswer": "C",
+      "explanation": "'Since' followed by a past event indicates an action that started then and continues or has effect now, requiring the Present Perfect Tense.",
+      "subtopic": "Present Perfect Tense (Since/For)",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+

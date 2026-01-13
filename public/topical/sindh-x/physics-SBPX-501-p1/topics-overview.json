@@ -1,0 +1,21 @@
+{
+  "papers": [
+    {
+      "paperId": "shm-waves",
+      "title": "Simple Harmonic Motion and Waves",
+      "topic": "Simple Harmonic Motion (SHM) and Waves",
+      "filePath": "/topical/sindh-x/physics-SBPX-501-p1/shm-waves.json",
+      "totalQuestions": 15,
+      "description": "SHM basics, pendulum, wave speed, wavelength, period, frequency."
+    },
+    {
+      "paperId": "sound",
+      "title": "Sound and its Characteristics",
+      "topic": "Sound",
+      "filePath": "/topical/sindh-x/physics-SBPX-501-p1/sound.json",
+      "totalQuestions": 15,
+      "description": "Nature of sound, speed in media, intensity, echo, ultrasound, decibels."
+    }
+  ]
+}
+

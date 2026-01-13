@@ -1,0 +1,274 @@
+{
+  "paperId": "chemistry-5070-topical-p1-periodic-table",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "The Periodic Table",
+  "topic": "The Periodic Table",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Elements in the same group of the periodic table have similar:",
+      "options": {
+        "A": "Atomic masses",
+        "B": "Boiling points",
+        "C": "Chemical properties",
+        "D": "Physical states"
+      },
+      "correctAnswer": "C",
+      "explanation": "Elements in the same group possess the same number of valence electrons which dictates similar chemical behaviour.",
+      "keyConcept": "Group trends",
+      "howToSolve": ["Recall what defines a group in the periodic table", "Link valence electrons to chemical reactivity"],
+      "topic": "Periodic trends",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Which element is a transition metal?",
+      "options": {
+        "A": "Sodium (Na)",
+        "B": "Calcium (Ca)",
+        "C": "Iron (Fe)",
+        "D": "Aluminum (Al)"
+      },
+      "correctAnswer": "C",
+      "explanation": "Iron is located in the d-block and exhibits typical transition metal characteristics.",
+      "keyConcept": "Identifying transition metals",
+      "howToSolve": ["Locate each element on the periodic table", "Remember that transition metals lie in the centre (d-block)"],
+      "topic": "Periodic classification",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Why does sodium have a higher density than potassium?",
+      "options": {
+        "A": "Sodium atoms contain more protons",
+        "B": "Potassium atoms are larger and less closely packed",
+        "C": "Sodium is more reactive",
+        "D": "Potassium has more electron shells"
+      },
+      "correctAnswer": "B",
+      "explanation": "Potassium atoms are larger; despite their greater mass they occupy more volume, leading to lower density compared to sodium.",
+      "keyConcept": "Density trends in Group 1",
+      "howToSolve": ["Compare atomic radii down the group", "Recall density = mass/volume and how atomic size affects packing"],
+      "topic": "Group trends",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Moving left to right across a period, elements change from metals to non-metals mainly because:",
+      "options": {
+        "A": "Atomic radius increases",
+        "B": "Electron shells increase",
+        "C": "The tendency to lose electrons decreases",
+        "D": "Melting points decrease"
+      },
+      "correctAnswer": "C",
+      "explanation": "Increasing nuclear charge holds electrons more strongly, so atoms are less inclined to lose electrons and metal character decreases.",
+      "keyConcept": "Metallic character across a period",
+      "howToSolve": ["Consider ionisation energy trends across a period", "Relate electron loss tendency to metallic behaviour"],
+      "topic": "Periodic trends",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Fluorine is more reactive than chlorine because:",
+      "options": {
+        "A": "It has a smaller atomic radius and greater electron affinity",
+        "B": "It has more electron shells",
+        "C": "The F–F bond is stronger",
+        "D": "It has a smaller molecular mass"
+      },
+      "correctAnswer": "A",
+      "explanation": "Fluorine's smaller size gives greater attraction for an extra electron, making it the most reactive halogen.",
+      "keyConcept": "Halogen reactivity",
+      "howToSolve": ["Compare atomic size and electron affinity down the group", "Relate stronger attraction to higher reactivity"],
+      "topic": "Group trends",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Transition metals are often used as catalysts because they:",
+      "options": {
+        "A": "Have high melting points",
+        "B": "Have variable oxidation states",
+        "C": "Are dense and shiny",
+        "D": "Form basic oxides"
+      },
+      "correctAnswer": "B",
+      "explanation": "Variable oxidation states allow transition metals to lend and take electrons easily, facilitating catalytic cycles.",
+      "keyConcept": "Catalytic properties of transition metals",
+      "howToSolve": ["Recall characteristic properties of transition metals", "Identify the one relating directly to catalysis"],
+      "topic": "Transition metals",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Element X has configuration 2,8,18,8,2 and its oxide reacts with both acids and bases. What is X?",
+      "options": {
+        "A": "Calcium",
+        "B": "Zinc",
+        "C": "Tin",
+        "D": "Lead"
+      },
+      "correctAnswer": "B",
+      "explanation": "The configuration corresponds to zinc; zinc oxide is amphoteric and reacts with both acids and bases.",
+      "keyConcept": "Amphoteric oxides",
+      "howToSolve": ["Identify the element from the configuration", "Recall which of the options forms amphoteric oxides"],
+      "topic": "Periodic classification",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Across Period 3, atomic radius decreases because:",
+      "options": {
+        "A": "Nuclear charge increases while shielding stays similar",
+        "B": "Nuclear charge decreases",
+        "C": "Electrons are added to inner shells",
+        "D": "The number of electron shells decreases"
+      },
+      "correctAnswer": "A",
+      "explanation": "More protons attract the electrons more strongly without an appreciable increase in shielding, so the radius shrinks.",
+      "keyConcept": "Atomic size trend across a period",
+      "howToSolve": ["Analyse changes in proton number and shielding", "Relate these to attraction on outer electrons"],
+      "topic": "Periodic trends",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Which property decreases down Group 7 (the halogens)?",
+      "options": {
+        "A": "Atomic radius",
+        "B": "Melting point",
+        "C": "Reactivity",
+        "D": "Boiling point"
+      },
+      "correctAnswer": "C",
+      "explanation": "Halogens become less reactive down the group because it is harder for larger atoms to gain electrons.",
+      "keyConcept": "Halogen trends",
+      "howToSolve": ["Recall how atomic size affects the ability to gain electrons", "Identify which property reduces down the group"],
+      "topic": "Group trends",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Transition metal compounds are often coloured because they:",
+      "options": {
+        "A": "Have incomplete d-orbitals",
+        "B": "Have high density",
+        "C": "Form covalent bonds",
+        "D": "Have low ionisation energy"
+      },
+      "correctAnswer": "A",
+      "explanation": "Partially filled d-orbitals allow d–d electron transitions which absorb visible light, giving colour.",
+      "keyConcept": "Electronic transitions in transition metals",
+      "howToSolve": ["Recall the origin of colour in d-block complexes", "Identify the property responsible"],
+      "topic": "Transition metals",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Chlorine water is added to a colourless potassium bromide solution. What is observed?",
+      "options": {
+        "A": "Solution turns blue",
+        "B": "No visible change",
+        "C": "Solution turns orange-brown",
+        "D": "A white precipitate forms"
+      },
+      "correctAnswer": "C",
+      "explanation": "Chlorine displaces bromine from bromide ions, forming bromine which colours the solution orange-brown.",
+      "keyConcept": "Halogen displacement reactions",
+      "howToSolve": ["Use the reactivity order of halogens", "Predict the product colour when bromine is liberated"],
+      "topic": "Group trends",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Element X forms an oxide that dissolves in water to give a solution of pH 3. Element Y forms an oxide that dissolves to give pH 11. What can be deduced?",
+      "options": {
+        "A": "X and Y are in the same period",
+        "B": "X and Y are in the same group",
+        "C": "X is in Group 1, Y is in Group 7",
+        "D": "X is in Group 7, Y is in Group 1"
+      },
+      "correctAnswer": "D",
+      "explanation": "An acidic oxide (pH 3 solution) indicates a non-metal such as a halogen (Group 7); a basic oxide (pH 11) indicates an alkali metal (Group 1).",
+      "keyConcept": "Nature of oxides",
+      "howToSolve": ["Classify oxides as acidic or basic", "Link acidic oxides to non-metals and basic oxides to metals"],
+      "topic": "Periodic trends",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "An oxide is insoluble in water but dissolves in both acid and alkali. This oxide is:",
+      "options": {
+        "A": "Basic",
+        "B": "Acidic",
+        "C": "Amphoteric",
+        "D": "Neutral"
+      },
+      "correctAnswer": "C",
+      "explanation": "Amphoteric oxides react with both acids and bases to form salts.",
+      "keyConcept": "Classification of oxides",
+      "howToSolve": ["Recall definitions of acidic, basic, amphoteric and neutral oxides", "Match dissolution behaviour to amphoteric properties"],
+      "topic": "Periodic trends",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "An element has proton number 19. Its oxide dissolved in water would give:",
+      "options": {
+        "A": "An acidic solution",
+        "B": "A basic solution",
+        "C": "A neutral solution",
+        "D": "No reaction"
+      },
+      "correctAnswer": "B",
+      "explanation": "Proton number 19 corresponds to potassium, an alkali metal whose oxide produces alkaline solutions.",
+      "keyConcept": "Oxides of Group 1 elements",
+      "howToSolve": ["Identify the element from its proton number", "Recall the nature of its oxide in water"],
+      "topic": "Group trends",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Down Group 1, the reactivity of the elements increases because:",
+      "options": {
+        "A": "Atomic radius decreases",
+        "B": "Ionisation energy increases",
+        "C": "Electron affinity increases",
+        "D": "Ionisation energy decreases"
+      },
+      "correctAnswer": "D",
+      "explanation": "Larger atoms lose their outer electron more easily, so ionisation energy falls and reactivity increases.",
+      "keyConcept": "Reactivity trend in alkali metals",
+      "howToSolve": ["Consider atomic radius and shielding down the group", "Relate these to ease of electron loss"],
+      "topic": "Group trends",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+

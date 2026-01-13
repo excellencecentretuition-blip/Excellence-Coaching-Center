@@ -1,0 +1,345 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 6: APPLICATION FLOWS & FEATURES
+================================================================================
+
+10. APPLICATION FLOWS & ROUTING
+================================================================================
+
+CURRENT VIEW STATES:
+-------------------
+The application uses a state-based routing system with 'currentView' state:
+
+1. 'board' - Board selection (students only)
+2. 'subjects' - Subject selection
+3. 'selector' - Paper selector
+4. 'physics-paper-type' - Physics paper type selection
+5. 'chemistry-paper-type' - Chemistry paper type selection
+6. 'topical-selector' - Topical paper selector
+7. 'topical-placeholder' - Placeholder for unavailable topical papers
+8. 'review' - Paper review interface
+9. 'results' - Results display
+10. 'english-welcome' - English welcome screen
+11. 'english-reading' - English reading interface
+12. 'english-results' - English results display
+13. 'student-tests' - Student test list
+14. 'test-taking' - Test taking interface
+15. 'test-results' - Test results view
+
+STUDENT FLOW:
+------------
+Login → Board Selector → Subject Selector → 
+  → Chemistry: Paper Type Selector → Past/Topical → Paper Selector → 
+  → Physics/Others: Paper Type Selector (1/2) → Paper Selector → 
+  → Paper Review (Answer Questions) → Submit → Results → 
+  → Back to Papers or Retake
+
+OR
+
+Login → Subject Selector → "View My Tests" → 
+  → Test List → Start Test → Test Taking → Submit → 
+  → Wait for Approval → View Results
+
+ENGLISH FLOW:
+-------------
+Login → Subject Selector → Select English 1123 → 
+  → English Welcome → Select Passage → 
+  → English Reading (Answer Questions) → Submit → 
+  → English Results → Try Another or Back
+
+TEACHER FLOW:
+-------------
+Login → Teacher Dashboard → 
+  → Test Management → Create Test → Question Selector → 
+  → Assign to Classes/Students → Publish → 
+  → Test Approval → Review Attempts → Grade → Approve → 
+  → Class Management → Create Class → Assign Teachers/Students → 
+  → User Approval → Approve/Reject Students → 
+  → View Analytics
+
+ADMIN FLOW:
+-----------
+Login → Admin Dashboard → 
+  → User Management → View All Users → Change Roles → 
+  → System Health → View Metrics → 
+  → All Teacher Features
+
+================================================================================
+11. FEATURES BREAKDOWN
+================================================================================
+
+AUTHENTICATION FEATURES:
+-----------------------
+✅ Email/Password authentication
+✅ User signup with role selection
+✅ Email verification (Supabase)
+✅ Password reset via email
+✅ "Remember Me" functionality (email persistence)
+✅ Auto-logout after 3 minutes inactivity
+✅ Session persistence
+✅ Role-based access control
+✅ User approval workflow (students require approval)
+
+PAPER REVIEW FEATURES:
+---------------------
+✅ 13+ subjects supported
+✅ Multiple paper types (Paper 1/Paper 2)
+✅ Past papers (2018-2025)
+✅ Topical questions
+✅ PDF viewer integration
+✅ MCQ question interface
+✅ Theory question interface
+✅ Answer selection interface
+✅ Time tracking per attempt
+✅ Auto-grading for MCQ
+✅ Results calculation
+✅ Question-by-question review
+✅ Expandable explanations
+✅ Retake option (for practice papers)
+✅ Database storage of attempts
+
+ENGLISH READING FEATURES:
+------------------------
+✅ Passage selection
+✅ Reading comprehension interface
+✅ Text input for answers
+✅ Semantic answer matching
+✅ Examiner-style feedback
+✅ Score calculation
+✅ Results display
+✅ Database storage
+
+TEST SYSTEM FEATURES:
+--------------------
+✅ Test creation by teachers
+✅ Question selector from JSON files
+✅ MCQ question support
+✅ Theory question support
+✅ Marking criteria for theory questions
+✅ Test assignment to classes
+✅ Test assignment to individual students
+✅ Scheduled tests (start/end dates)
+✅ Time limits
+✅ Auto-grading for MCQ questions
+✅ Manual grading for theory questions
+✅ Teacher mark modification before approval
+✅ Test approval workflow
+✅ Teacher feedback
+✅ Student test visibility
+✅ Test results display
+✅ Prevents test retakes
+✅ Test history
+
+CLASS MANAGEMENT FEATURES:
+--------------------------
+✅ Class creation
+✅ Board-based subject selection
+✅ Teacher assignment to classes
+✅ Student enrollment
+✅ Subject assignment to classes
+✅ Class analytics
+✅ Individual student performance
+✅ Subject-wise breakdown
+✅ Color-coded scores
+
+DASHBOARD FEATURES:
+------------------
+✅ Student dashboard with statistics
+✅ Teacher dashboard with class stats
+✅ Admin dashboard with system stats
+✅ Real-time date/time display
+✅ Auto-refreshing statistics
+✅ Study time tracking
+✅ System usage tracking
+✅ Recent attempts display
+✅ Performance metrics
+
+SESSION TRACKING FEATURES:
+-------------------------
+✅ Session time tracking
+✅ Study time calculation (from attempts)
+✅ System usage time (total app time)
+✅ Time formatting (hours & minutes)
+✅ Database persistence
+✅ LocalStorage caching
+
+NOTIFICATION FEATURES:
+---------------------
+✅ Toast notifications
+✅ Success messages
+✅ Error messages
+✅ Info messages
+✅ Auto-dismiss
+✅ Non-intrusive design
+
+================================================================================
+12. TEST SYSTEM (COMPLETE)
+================================================================================
+
+TEST CREATION PROCESS:
+---------------------
+1. Teacher clicks "Create New Test"
+2. Fills in test details:
+   - Title
+   - Description
+   - Subject (code and name)
+   - Time limit (optional)
+   - Start date (optional)
+   - End date (optional)
+   - Publish status
+3. Clicks "Select Questions"
+4. Question Selector opens:
+   - Selects subject
+   - Selects topic
+   - Views available questions
+   - Adds questions to test
+5. Assigns test:
+   - To classes (selects classes)
+   - To individual students (selects students)
+6. Saves test
+7. Publishes test (if ready)
+
+QUESTION TYPES:
+--------------
+1. MCQ Questions:
+   - Question text
+   - Options (A, B, C, D)
+   - Correct answer
+   - Explanation
+   - Marks
+
+2. Theory Questions:
+   - Question text
+   - Model answer
+   - Marking points
+   - Marks
+   - Answer rows (for input field size)
+
+TEST TAKING PROCESS:
+-------------------
+1. Student views "My Tests"
+2. Sees available tests
+3. Clicks "Start Test"
+4. System checks if already attempted (prevents retake)
+5. Test interface loads:
+   - Questions displayed
+   - Timer starts (if time limit set)
+   - Answer input fields
+6. Student answers questions
+7. Clicks "Submit"
+8. Confirmation dialog appears
+9. Test submitted
+10. Attempt saved to database
+11. Auto-grading for MCQ questions
+12. Theory questions await teacher review
+
+TEST APPROVAL PROCESS:
+---------------------
+1. Teacher views "Test Approval"
+2. Sees list of submitted attempts
+3. Reviews each attempt:
+   - Sees student answers
+   - Sees auto-graded MCQ scores
+   - Reviews theory answers
+   - Can modify marks (before approval)
+   - Adds feedback (optional)
+4. Approves or rejects attempt
+5. If approved:
+   - Final marks calculated
+   - Results visible to student
+   - Grades saved to test_question_grades
+6. Student can view results
+
+GRADING SYSTEM:
+--------------
+1. MCQ Questions:
+   - Auto-graded immediately
+   - Score = marks if correct, 0 if incorrect
+   - Stored in auto_grade field
+
+2. Theory Questions:
+   - Initial auto-grade (basic keyword matching)
+   - Teacher reviews answer
+   - Teacher can modify mark
+   - Teacher adds feedback
+   - Final grade stored in teacher_grade field
+   - If teacher_grade is null, auto_grade is used
+
+FINAL MARKS CALCULATION:
+-----------------------
+- Sum of all question grades
+- Uses teacher_grade if available, else auto_grade
+- Stored in test_approvals.final_marks
+- Also stored in test_attempts.teacher_modified_results
+
+TEST ASSIGNMENT TYPES:
+--------------------
+1. Class Assignment:
+   - Test assigned to entire class
+   - All students in class can see test
+   - Individual attempts tracked
+
+2. Individual Assignment:
+   - Test assigned to specific students
+   - Only assigned students can see test
+   - Individual attempts tracked
+
+TEST VISIBILITY:
+---------------
+- Tests must be published (is_published = true)
+- Tests must be assigned to student or student's class
+- Tests must be within date range (if dates set)
+- Student must not have already submitted
+
+================================================================================
+13. CLASS MANAGEMENT SYSTEM
+================================================================================
+
+CLASS CREATION PROCESS:
+----------------------
+1. Teacher/Admin clicks "Create New Class"
+2. Enters class details:
+   - Class name
+   - Description (optional)
+3. Selects board (first step)
+4. Selects subjects (filtered by board)
+5. Assigns teachers:
+   - Selects from available teachers
+   - Can assign multiple teachers
+6. Enrolls students:
+   - Selects from available students
+   - Can enroll multiple students
+7. Saves class
+
+CLASS STRUCTURE:
+--------------
+- One class can have multiple teachers
+- One class can have multiple students
+- One class can have multiple subjects
+- Subjects are board-specific
+- Teachers can be assigned to multiple classes
+- Students can be enrolled in multiple classes
+
+CLASS ANALYTICS:
+--------------
+- Total students in class
+- Total attempts by class students
+- Average score (class-wide)
+- Individual student performance
+- Subject-wise breakdown
+- Color-coded scores:
+  - Green: 80%+
+  - Yellow: 60-79%
+  - Red: <60%
+
+BOARD-SUBJECT RELATIONSHIP:
+--------------------------
+- First select board
+- Then subjects are filtered by board
+- Prevents selecting wrong subjects for board
+- Ensures correct subject-board pairing
+
+================================================================================
+END OF PART 6
+================================================================================
+

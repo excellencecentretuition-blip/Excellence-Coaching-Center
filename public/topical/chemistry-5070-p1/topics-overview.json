@@ -1,0 +1,72 @@
+{
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "paperType": "p1",
+  "papers": [
+    {
+      "id": "stoichiometry-moles",
+      "paperId": "chemistry-5070-topical-p1-stoichiometry-moles",
+      "title": "Stoichiometry & Mole Concept",
+      "topic": "Stoichiometry & Mole Concept",
+      "filePath": "/topical/chemistry-5070-p1/stoichiometry-moles.json",
+      "totalQuestions": 17
+    },
+    {
+      "id": "atomic-structure-bonding",
+      "paperId": "chemistry-5070-topical-p1-atomic-structure-bonding",
+      "title": "Atomic Structure & Bonding",
+      "topic": "Atomic Structure & Bonding",
+      "filePath": "/topical/chemistry-5070-p1/atomic-structure-bonding.json",
+      "totalQuestions": 24
+    },
+    {
+      "id": "electrochemistry",
+      "paperId": "chemistry-5070-topical-p1-electrochemistry",
+      "title": "Electrochemistry",
+      "topic": "Electrochemistry",
+      "filePath": "/topical/chemistry-5070-p1/electrochemistry.json",
+      "totalQuestions": 12
+    },
+    {
+      "id": "periodic-table",
+      "paperId": "chemistry-5070-topical-p1-periodic-table",
+      "title": "The Periodic Table",
+      "topic": "The Periodic Table",
+      "filePath": "/topical/chemistry-5070-p1/periodic-table.json",
+      "totalQuestions": 15
+    },
+    {
+      "id": "metals",
+      "paperId": "chemistry-5070-topical-p1-metals",
+      "title": "Metals",
+      "topic": "Metals",
+      "filePath": "/topical/chemistry-5070-p1/metals.json",
+      "totalQuestions": 16
+    },
+    {
+      "id": "organic-chemistry",
+      "paperId": "chemistry-5070-topical-p1-organic-chemistry",
+      "title": "Organic Chemistry",
+      "topic": "Organic Chemistry",
+      "filePath": "/topical/chemistry-5070-p1/organic-chemistry.json",
+      "totalQuestions": 22
+    },
+    {
+      "id": "rates-equilibrium",
+      "paperId": "chemistry-5070-topical-p1-rates-equilibrium",
+      "title": "Rates & Equilibrium",
+      "topic": "Rates & Equilibrium",
+      "filePath": "/topical/chemistry-5070-p1/rates-equilibrium.json",
+      "totalQuestions": 12
+    },
+    {
+      "id": "experimental-techniques",
+      "paperId": "chemistry-5070-topical-p1-experimental-techniques",
+      "title": "Experimental Techniques",
+      "topic": "Experimental Techniques",
+      "filePath": "/topical/chemistry-5070-p1/experimental-techniques.json",
+      "totalQuestions": 14
+    }
+  ]
+}
+

@@ -1,0 +1,291 @@
+{
+  "paperId": "chemistry-5070-topical-p1-metals",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "Metals",
+  "topic": "Metals",
+  "totalQuestions": 16,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "What is the principal ore of aluminium?",
+      "options": {
+        "A": "Al₂O₃",
+        "B": "AlCl₃",
+        "C": "Al₂(SO₄)₃",
+        "D": "AlN"
+      },
+      "correctAnswer": "A",
+      "explanation": "Bauxite, the main aluminium ore, consists largely of aluminium oxide (Al₂O₃).",
+      "keyConcept": "Common metal ores",
+      "howToSolve": ["Recall the composition of bauxite", "Select the formula matching aluminium oxide"],
+      "topic": "Metallurgy",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Why is zinc used in galvanising to protect iron from rusting?",
+      "options": {
+        "A": "Zinc is more reactive and sacrifices itself",
+        "B": "Zinc is less reactive and forms a barrier",
+        "C": "Zinc acts as a catalyst for rusting",
+        "D": "Zinc changes the composition of iron"
+      },
+      "correctAnswer": "A",
+      "explanation": "Zinc lies above iron in the reactivity series and is preferentially oxidised, providing sacrificial protection.",
+      "keyConcept": "Sacrificial protection",
+      "howToSolve": ["Compare zinc and iron in the reactivity series", "Recall how galvanising works"],
+      "topic": "Corrosion prevention",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Alloys are mainly produced to:",
+      "options": {
+        "A": "Reduce the cost of the metal",
+        "B": "Make the metal more shiny",
+        "C": "Improve the properties of the metal",
+        "D": "Increase the reactivity of the metal"
+      },
+      "correctAnswer": "C",
+      "explanation": "Alloying changes structure to enhance properties such as hardness, strength, or corrosion resistance.",
+      "keyConcept": "Purpose of alloying",
+      "howToSolve": ["Recall common reasons for creating alloys", "Choose the option describing property improvement"],
+      "topic": "Materials science",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Metal X forms a protective oxide layer and is extracted by electrolysis after purifying its ore to X₂O₃. What is X?",
+      "options": {
+        "A": "Iron",
+        "B": "Aluminium",
+        "C": "Copper",
+        "D": "Zinc"
+      },
+      "correctAnswer": "B",
+      "explanation": "Aluminium forms an oxide layer and is extracted by electrolysis of purified alumina (Al₂O₃).",
+      "keyConcept": "Extraction of aluminium",
+      "howToSolve": ["Identify which metal uses purified oxide electrolysis", "Recall protective oxide behaviour"],
+      "topic": "Metallurgy",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "In the blast furnace, why is limestone (CaCO₃) added?",
+      "options": {
+        "A": "To act as a reducing agent",
+        "B": "To provide heat through decomposition",
+        "C": "To remove silicon dioxide as slag",
+        "D": "To increase furnace temperature"
+      },
+      "correctAnswer": "C",
+      "explanation": "Limestone decomposes to CaO which reacts with acidic SiO₂ impurities forming calcium silicate slag.",
+      "keyConcept": "Role of flux in blast furnace",
+      "howToSolve": ["Recall the thermal decomposition of CaCO₃", "Identify the purpose of CaO in removing impurities"],
+      "topic": "Metallurgy",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Why is aluminium used for overhead cables despite having lower conductivity than copper?",
+      "options": {
+        "A": "Aluminium is more ductile",
+        "B": "Aluminium has lower density and is cheaper",
+        "C": "Aluminium forms a protective oxide more easily",
+        "D": "Aluminium has a higher melting point"
+      },
+      "correctAnswer": "B",
+      "explanation": "Aluminium is lightweight and less expensive, so the strength-to-weight ratio and cost make it ideal for cables.",
+      "keyConcept": "Selecting metals for applications",
+      "howToSolve": ["Compare properties relevant to overhead cables (mass, cost)", "Choose the dominant economic/structural benefit"],
+      "topic": "Materials science",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Why is recycling aluminium strongly preferred over extracting it from ore?",
+      "options": {
+        "A": "Bauxite is very rare and expensive",
+        "B": "Recycling requires about 95% less energy",
+        "C": "Electrolysis is a simple process",
+        "D": "Recycled aluminium is higher quality"
+      },
+      "correctAnswer": "B",
+      "explanation": "Recycling aluminium consumes only a fraction of the energy needed for primary production, saving cost and resources.",
+      "keyConcept": "Energy savings in recycling",
+      "howToSolve": ["Compare energy requirements of recycling vs extraction", "Select the option emphasising energy efficiency"],
+      "topic": "Sustainability",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Galvanising protects iron by:",
+      "options": {
+        "A": "Forming an alloy that doesn't rust",
+        "B": "Providing both a physical barrier and sacrificial protection",
+        "C": "Making the iron surface more conductive",
+        "D": "Neutralising acidic rain"
+      },
+      "correctAnswer": "B",
+      "explanation": "The zinc coating acts as a barrier and, if scratched, continues to protect by sacrificially corroding.",
+      "keyConcept": "Galvanising mechanism",
+      "howToSolve": ["Remember that galvanising uses zinc", "Identify the dual protective roles of the coating"],
+      "topic": "Corrosion prevention",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "In the thermite reaction Fe₂O₃ + 2Al → 2Fe + Al₂O₃, aluminium acts as a:",
+      "options": {
+        "A": "Oxidising agent",
+        "B": "Reducing agent",
+        "C": "Catalyst",
+        "D": "Flux"
+      },
+      "correctAnswer": "B",
+      "explanation": "Aluminium is oxidised while iron(III) oxide is reduced to iron, so aluminium acts as the reducing agent.",
+      "keyConcept": "Redox roles in extraction reactions",
+      "howToSolve": ["Assign oxidation states to reactants and products", "Determine which species is oxidised or reduced"],
+      "topic": "Metallurgy",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Galvanised iron remains protected even when scratched because:",
+      "options": {
+        "A": "Zinc is more reactive and oxidises preferentially",
+        "B": "Zinc forms an alloy with iron",
+        "C": "Zinc is less dense than iron",
+        "D": "Zinc catalyses the rusting reaction"
+      },
+      "correctAnswer": "A",
+      "explanation": "Zinc continues to corrode sacrificially, preventing iron oxidation even where the coating is damaged.",
+      "keyConcept": "Sacrificial protection",
+      "howToSolve": ["Recall the position of zinc relative to iron", "Apply the principle of preferential oxidation"],
+      "topic": "Corrosion prevention",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which metal can be extracted by electrolysis of its aqueous salt solution?",
+      "options": {
+        "A": "Sodium",
+        "B": "Calcium",
+        "C": "Copper",
+        "D": "Aluminium"
+      },
+      "correctAnswer": "C",
+      "explanation": "Copper, being less reactive, can be deposited from aqueous solutions by electrolysis; highly reactive metals must be extracted from molten salts.",
+      "keyConcept": "Extraction methods and reactivity",
+      "howToSolve": ["Compare metal reactivity", "Recall which metals are obtainable from aqueous solutions"] ,
+      "topic": "Metallurgy",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Why is cryolite added during aluminium extraction?",
+      "options": {
+        "A": "To reduce the melting point of alumina",
+        "B": "To act as a reducing agent",
+        "C": "To prevent oxidation of aluminium",
+        "D": "To increase electrical conductivity"
+      },
+      "correctAnswer": "A",
+      "explanation": "The primary industrial reason is to lower the melting point of alumina, reducing energy consumption.",
+      "keyConcept": "Role of cryolite",
+      "howToSolve": ["Recall the purpose of cryolite in the Hall-Héroult process", "Identify the option that matches"],
+      "topic": "Metallurgy",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "A metal below carbon in the reactivity series can be extracted by:",
+      "options": {
+        "A": "Electrolysis",
+        "B": "Heating with carbon",
+        "C": "Displacement with sodium",
+        "D": "Roasting in air alone"
+      },
+      "correctAnswer": "B",
+      "explanation": "Carbon can reduce oxides of metals less reactive than itself to obtain the metal.",
+      "keyConcept": "Reduction by carbon",
+      "howToSolve": ["Place the metal relative to carbon in the series", "Select carbon reduction if it is lower"] ,
+      "topic": "Metallurgy",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Rusting of iron is:",
+      "options": {
+        "A": "A physical change",
+        "B": "A chemical change forming iron oxide",
+        "C": "Formation of an alloy",
+        "D": "Simple dissolution"
+      },
+      "correctAnswer": "B",
+      "explanation": "Rusting involves chemical reaction of iron with oxygen and water to form hydrated iron(III) oxide.",
+      "keyConcept": "Nature of corrosion",
+      "howToSolve": ["Recall the products of rusting", "Identify that new substances are formed"],
+      "topic": "Corrosion",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Why is the thermite reaction useful for welding railway tracks?",
+      "options": {
+        "A": "It produces slag that fills gaps",
+        "B": "It generates molten iron and very high temperatures",
+        "C": "It uses inexpensive raw materials",
+        "D": "It produces no gaseous by-products"
+      },
+      "correctAnswer": "B",
+      "explanation": "The highly exothermic reaction produces molten iron that can fuse the rails together on site.",
+      "keyConcept": "Applications of redox reactions",
+      "howToSolve": ["Consider the products and heat released in the thermite reaction", "Link these to welding requirements"],
+      "topic": "Metallurgy",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "Anodising aluminium involves:",
+      "options": {
+        "A": "Coating with tin",
+        "B": "Electrolytically thickening the oxide layer",
+        "C": "Alloying with copper",
+        "D": "Galvanising with zinc"
+      },
+      "correctAnswer": "B",
+      "explanation": "Anodising is an electrolytic process that forms a thicker, more protective aluminium oxide layer on the surface.",
+      "keyConcept": "Surface protection methods",
+      "howToSolve": ["Recall the meaning of anodising", "Identify the option describing oxide layer growth"],
+      "topic": "Corrosion prevention",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+

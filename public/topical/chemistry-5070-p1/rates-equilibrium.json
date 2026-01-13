@@ -1,0 +1,223 @@
+{
+  "paperId": "chemistry-5070-topical-p1-rates-equilibrium",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "Rates & Equilibrium",
+  "topic": "Rates & Equilibrium",
+  "totalQuestions": 12,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "For the reaction A + 2B → C, doubling [A] doubles the rate, while doubling [B] quadruples the rate. What is the rate equation?",
+      "options": {
+        "A": "rate = k[A][B]",
+        "B": "rate = k[A]²[B]",
+        "C": "rate = k[A][B]²",
+        "D": "rate = k[A]²[B]²"
+      },
+      "correctAnswer": "C",
+      "explanation": "Rate varies directly with [A] (first order) and with [B] squared (second order), giving rate = k[A][B]².",
+      "keyConcept": "Determining reaction order from rate data",
+      "howToSolve": ["Examine how rate changes with each reactant concentration", "Translate proportionality into exponents in the rate law"],
+      "topic": "Kinetics",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "In the Haber process, using 450 °C instead of 250 °C primarily affects:",
+      "options": {
+        "A": "The equilibrium position",
+        "B": "The activation energy",
+        "C": "The reaction rate",
+        "D": "The catalyst efficiency"
+      },
+      "correctAnswer": "C",
+      "explanation": "Higher temperature mainly increases the kinetic energy of molecules, raising the reaction rate; equilibrium position changes less significantly.",
+      "keyConcept": "Effect of temperature on kinetics",
+      "howToSolve": ["Differentiate between kinetic and thermodynamic effects", "Recall that temperature increases collision frequency and energy"],
+      "topic": "Kinetics",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "For the equilibrium CaCO₃(s) ⇌ CaO(s) + CO₂(g), adding more solid CaCO₃ at equilibrium:",
+      "options": {
+        "A": "Increases CO₂ pressure",
+        "B": "Decreases CO₂ pressure",
+        "C": "Has no effect on CO₂ pressure",
+        "D": "Shifts the equilibrium to the left"
+      },
+      "correctAnswer": "C",
+      "explanation": "Solids do not appear in the equilibrium expression, so adding more solid CaCO₃ does not change the equilibrium gas pressure.",
+      "keyConcept": "Heterogeneous equilibrium",
+      "howToSolve": ["Write the equilibrium expression excluding solids", "Conclude that changing solid amount does not affect gaseous concentration"] ,
+      "topic": "Equilibrium",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "A catalyst increases the rate of a reaction by:",
+      "options": {
+        "A": "Increasing the temperature",
+        "B": "Decreasing the activation energy",
+        "C": "Shifting the equilibrium position",
+        "D": "Increasing collision frequency"
+      },
+      "correctAnswer": "B",
+      "explanation": "Catalysts provide an alternative pathway with lower activation energy, enabling more molecules to react per collision.",
+      "keyConcept": "Catalyst action",
+      "howToSolve": ["Recall the definition of a catalyst", "Identify the effect on activation energy"],
+      "topic": "Kinetics",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "In the Haber process N₂ + 3H₂ ⇌ 2NH₃, increasing pressure:",
+      "options": {
+        "A": "Increases NH₃ yield but decreases rate",
+        "B": "Increases NH₃ yield and increases rate",
+        "C": "Decreases NH₃ yield but increases rate",
+        "D": "Has no effect on yield or rate"
+      },
+      "correctAnswer": "B",
+      "explanation": "Higher pressure favours the side with fewer gas molecules (NH₃) and also increases collision frequency, boosting the rate.",
+      "keyConcept": "Pressure effects on equilibrium and rate",
+      "howToSolve": ["Count gaseous moles on each side", "Relate pressure to collision frequency"],
+      "topic": "Equilibrium",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Decomposition of hydrogen peroxide shows the rate doubles when concentration doubles. This indicates:",
+      "options": {
+        "A": "Zero order behaviour",
+        "B": "First order behaviour",
+        "C": "Second order behaviour",
+        "D": "Equilibrium conditions"
+      },
+      "correctAnswer": "B",
+      "explanation": "Rate ∝ [H₂O₂]¹ if doubling the concentration doubles the rate, characteristic of first-order kinetics.",
+      "keyConcept": "Determining reaction order",
+      "howToSolve": ["Examine proportionality between rate and concentration", "Match the observation to the order definition"],
+      "topic": "Kinetics",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "For the equilibrium A + B ⇌ C + D with Kc = 10, if [A] = 0.1 mol dm⁻³, [B] = 0.2 mol dm⁻³ and [C] = 0.5 mol dm⁻³, what is [D]?",
+      "options": {
+        "A": "0.1 mol dm⁻³",
+        "B": "0.2 mol dm⁻³",
+        "C": "0.4 mol dm⁻³",
+        "D": "0.5 mol dm⁻³"
+      },
+      "correctAnswer": "C",
+      "explanation": "Kc = ([C][D])/([A][B]) = 10, so 0.5 × [D] /(0.1 × 0.2) = 10 → [D] = 0.4 mol dm⁻³.",
+      "keyConcept": "Using equilibrium constants",
+      "howToSolve": ["Substitute concentrations into the expression for Kc", "Solve algebraically for the unknown concentration"],
+      "topic": "Equilibrium",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "In an equilibrium mixture, adding more nitrogen gas causes the amount of ammonia to increase. Saying the equilibrium \"shifts right\" is misleading because:",
+      "options": {
+        "A": "Equilibrium never shifts",
+        "B": "Only the rate increases, not the equilibrium concentration",
+        "C": "More reactant molecules increase successful collisions, forming more product",
+        "D": "Kc changes, not the position"
+      },
+      "correctAnswer": "C",
+      "explanation": "From a molecular perspective, the added N₂ increases collision frequency, temporarily producing more NH₃ until equilibrium is re-established.",
+      "keyConcept": "Collision theory interpretation",
+      "howToSolve": ["Consider what happens immediately after changing concentration", "Relate macroscopic shifts to molecular collisions"],
+      "topic": "Equilibrium",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "For the equilibrium NaCl(s) ⇌ Na⁺(aq) + Cl⁻(aq), adding hydrochloric acid:",
+      "options": {
+        "A": "Increases NaCl solubility",
+        "B": "Decreases NaCl solubility",
+        "C": "Has no effect on solubility",
+        "D": "Precipitates more NaCl"
+      },
+      "correctAnswer": "B",
+      "explanation": "The added Cl⁻ (common ion) shifts equilibrium left, reducing solubility (common ion effect).",
+      "keyConcept": "Common ion effect",
+      "howToSolve": ["Apply Le Chatelier's principle to an equilibrium involving ions", "Recognise that increasing Cl⁻ suppresses dissolution"],
+      "topic": "Equilibrium",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "The solubility of calcium hydroxide decreases with temperature because its dissolution is:",
+      "options": {
+        "A": "Exothermic",
+        "B": "Endothermic",
+        "C": "Unaffected by temperature",
+        "D": "Catalysed by heat"
+      },
+      "correctAnswer": "A",
+      "explanation": "For exothermic dissolution, increasing temperature shifts equilibrium toward the undissolved solid, decreasing solubility.",
+      "keyConcept": "Temperature effects on equilibria",
+      "howToSolve": ["Use Le Chatelier's principle", "Associate decreased solubility with exothermic dissolution"],
+      "topic": "Equilibrium",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "For a reversible reaction, the equilibrium constant K changes with:",
+      "options": {
+        "A": "Concentration changes",
+        "B": "Pressure changes",
+        "C": "Temperature changes",
+        "D": "Catalyst addition"
+      },
+      "correctAnswer": "C",
+      "explanation": "K depends only on temperature; changes in concentration, pressure, or catalyst do not alter its value.",
+      "keyConcept": "Factors affecting K",
+      "howToSolve": ["Recall definition of equilibrium constant", "Identify temperature as the sole variable affecting K"],
+      "topic": "Equilibrium",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "In the Contact process, vanadium(V) oxide acts by:",
+      "options": {
+        "A": "Lowering the activation energy for SO₂ oxidation",
+        "B": "Increasing the equilibrium yield of SO₃",
+        "C": "Absorbing SO₃ to form oleum",
+        "D": "Neutralising acidic impurities"
+      },
+      "correctAnswer": "A",
+      "explanation": "V₂O₅ is a catalyst for SO₂ + O₂ → SO₃, providing an alternative pathway with lower activation energy.",
+      "keyConcept": "Industrial catalysis",
+      "howToSolve": ["Recall the role of catalysts in the Contact process", "Choose the option describing lowered activation energy"],
+      "topic": "Industrial chemistry",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+

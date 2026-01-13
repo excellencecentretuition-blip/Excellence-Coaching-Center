@@ -1,0 +1,60 @@
+{
+  "paperId": "pakistan-studies-2059-p1-haji-shariatullah",
+  "title": "Haji Shariatullah - Theory Questions",
+  "subjectCode": "2059",
+  "subjectName": "Pakistan Studies",
+  "paperType": "p1",
+  "topic": "Haji Shariatullah",
+  "questionType": "theory",
+  "totalQuestions": 3,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "What was the Faraizi Movement?",
+      "marks": 4,
+      "totalMarks": 4,
+      "answerRows": 6,
+      "modelAnswer": "The Faraizi Movement was started by Haji Shariatullah in Bengal in the early 19th century. Its primary aim was to remind Muslims to strictly observe the Faraiz (obligatory duties) of Islam, such as the Five Pillars. It sought to purge un-Islamic Hindu customs and rituals that had become integrated into local Muslim practices. It also declared the subcontinent under British rule as Dar-ul-Harb (Abode of War), meaning Friday congregational prayers could not be held.",
+      "markingPoints": [
+        "Started by Haji Shariatullah in Bengal",
+        "Focused on observing Faraiz (obligatory duties) of Islam",
+        "Condemned un-Islamic/Hindu rituals and customs",
+        "Declared British India Dar-ul-Harb (Abode of War)"
+      ],
+      "topic": "Haji Shariatullah",
+      "subtopic": "Faraizi Movement"
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "What was the significance of Haji Shariatullah declaring India as Dar-ul-Harb?",
+      "marks": 4,
+      "totalMarks": 4,
+      "answerRows": 6,
+      "modelAnswer": "By declaring India Dar-ul-Harb (Abode of War), Haji Shariatullah was stating that the land was no longer under Muslim rule. The main significance was that he decreed that Muslims should not observe Friday and Eid prayers as the necessary conditions for holding these (Muslim sovereignty) were not met. This declaration served as a political and religious statement of opposition to the British presence and helped fuel the peasant resistance against the British and Hindu landlords.",
+      "markingPoints": [
+        "Stated that India was no longer under Muslim rule",
+        "Stated that Friday and Eid prayers were no longer obligatory/valid",
+        "This was an act of religious/political protest against British rule",
+        "Galvanised the Muslim peasantry to resist oppression"
+      ],
+      "topic": "Haji Shariatullah",
+      "subtopic": "Dar-ul-Harb Declaration"
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Explain why Haji Shariatullah started the Faraizi Movement.",
+      "marks": 7,
+      "totalMarks": 7,
+      "answerRows": 10,
+      "modelAnswer": "Haji Shariatullah started the Faraizi Movement primarily due to the religious and socio-economic decline of Muslims in Bengal. Firstly, he was alarmed that many Muslims were neglecting the Faraiz (obligatory duties) of Islam and instead observing un-Islamic Hindu customs and rituals, such as those related to births and deaths. Secondly, the Muslim peasantry were facing severe socio-economic oppression from Hindu landlords (zamindars) and British indigo planters. The Faraizi movement was intended to instil a sense of religious pride and discipline, giving the peasants the moral courage to resist this exploitation. Thirdly, he sought to unite the scattered and disorganized Muslim population of Bengal into a cohesive group, thereby strengthening their identity against the domination of foreign rulers and local elites.",
+      "markingPoints": [
+        "Religious Purity: To remind Muslims to observe the Faraiz (obligatory duties) and abandon un-Islamic/Hindu customs",
+        "Socio-Economic Oppression: To give the oppressed Muslim peasants the moral courage to resist the injustices of Hindu landlords and British planters",
+        "Unity and Identity: To unite the Muslims of Bengal and strengthen their religious identity against local and foreign domination"
+      ],
+      "topic": "Haji Shariatullah",
+      "subtopic": "Reasons for Faraizi Movement"
+    }
+  ]
+}
+

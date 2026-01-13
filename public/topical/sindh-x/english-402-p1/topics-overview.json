@@ -1,0 +1,29 @@
+{
+  "papers": [
+    {
+      "paperId": "voice-narration",
+      "title": "Voice and Narration Mastery",
+      "topic": "Voice and Narration",
+      "filePath": "/topical/sindh-x/english-402-p1/voice-narration.json",
+      "totalQuestions": 15,
+      "description": "Practice MCQs covering active/passive voice transformations and direct/indirect narration."
+    },
+    {
+      "paperId": "tenses",
+      "title": "Tenses and Verb Forms",
+      "topic": "Tenses",
+      "filePath": "/topical/sindh-x/english-402-p1/tenses.json",
+      "totalQuestions": 15,
+      "description": "15-question drill on simple, perfect, continuous, and conditional tense usage."
+    },
+    {
+      "paperId": "parts-of-speech",
+      "title": "Parts of Speech & Usage",
+      "topic": "Parts of Speech",
+      "filePath": "/topical/sindh-x/english-402-p1/parts-of-speech.json",
+      "totalQuestions": 15,
+      "description": "Identify and apply conjunctions, prepositions, adverbs, and fixed expressions."
+    }
+  ]
+}
+

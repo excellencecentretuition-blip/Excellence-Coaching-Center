@@ -1,0 +1,427 @@
+{
+  "paperId": "chemistry-5070-topical-p1-atomic-structure-bonding",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "Atomic Structure & Bonding",
+  "topic": "Atomic Structure & Bonding",
+  "totalQuestions": 24,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Element X has electronic configuration 2,8,2 and element Y has configuration 2,7. What type of bond is most likely to form between X and Y?",
+      "options": {
+        "A": "Ionic",
+        "B": "Metallic",
+        "C": "Simple covalent",
+        "D": "Giant covalent"
+      },
+      "correctAnswer": "A",
+      "explanation": "X is a metal (similar to magnesium) and Y is a non-metal (similar to chlorine); together they form an ionic compound.",
+      "keyConcept": "Predicting bond type from electron configuration",
+      "howToSolve": ["Identify whether each element is a metal or non-metal from its valence electrons", "Recall that metal–non-metal combinations give ionic bonding"],
+      "topic": "Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Which pair of elements is most likely to form a covalent compound?",
+      "options": {
+        "A": "Sodium and fluorine",
+        "B": "Magnesium and oxygen",
+        "C": "Aluminum and chlorine",
+        "D": "Silicon and sulfur"
+      },
+      "correctAnswer": "D",
+      "explanation": "Silicon and sulfur are both non-metals so they tend to share electrons and form covalent bonds.",
+      "keyConcept": "Covalent bonding between non-metals",
+      "howToSolve": ["Classify each element as a metal or non-metal", "Remember that covalent bonding predominates between non-metals"],
+      "topic": "Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Elements P (proton number 12) and Q (proton number 17) react to form PQ₂. What is the bonding in PQ₂?",
+      "options": {
+        "A": "Ionic, containing P²⁺ and Q⁻ ions",
+        "B": "Covalent with a linear molecule",
+        "C": "Metallic",
+        "D": "Ionic, containing P²⁺ and Q₂²⁻ ions"
+      },
+      "correctAnswer": "A",
+      "explanation": "P is magnesium and Q is chlorine. MgCl₂ consists of Mg²⁺ and Cl⁻ ions held by ionic bonds.",
+      "keyConcept": "Deducing formulae from proton numbers",
+      "howToSolve": ["Identify elements from their proton numbers", "Determine the ions each forms and balance charges"],
+      "topic": "Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "The electron configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² corresponds to an element located in which group and period?",
+      "options": {
+        "A": "Group 2, Period 3",
+        "B": "Group 2, Period 4",
+        "C": "Group 4, Period 2",
+        "D": "Group 6, Period 4"
+      },
+      "correctAnswer": "B",
+      "explanation": "The outer shell is 4s², so there are two valence electrons (Group 2) and four occupied shells (Period 4).",
+      "keyConcept": "Relating configurations to periodic position",
+      "howToSolve": ["Look for the highest principal quantum number to identify the period", "Count valence electrons to identify the group"],
+      "topic": "Atomic structure",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Element X forms the ion X³⁺ which has the same electronic configuration as neon. What is the proton number of X?",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13"
+      },
+      "correctAnswer": "D",
+      "explanation": "An X³⁺ ion has 10 electrons. The neutral atom therefore has 13 electrons and 13 protons.",
+      "keyConcept": "Working backwards from ion configurations",
+      "howToSolve": ["Write out the electron count of the ion", "Add the positive charge to find the electron count of the atom"],
+      "topic": "Atomic structure",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Which two atoms will have the most similar chemical properties?",
+      "options": {
+        "A": "2,8,1 and 2,8,7",
+        "B": "2,6 and 2,8,6",
+        "C": "2,1 and 2,8,1",
+        "D": "2,8 and 2,8,8"
+      },
+      "correctAnswer": "C",
+      "explanation": "Both atoms have one valence electron and therefore lie in Group 1 with similar chemical behaviour.",
+      "keyConcept": "Valence electrons determine group properties",
+      "howToSolve": ["Compare the number of outer-shell electrons", "Recognise that atoms with the same valence electron count belong to the same group"],
+      "topic": "Periodic trends",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Substance X is brittle, has a high melting point, conducts electricity when molten, and its aqueous solution conducts electricity. What structure does X have?",
+      "options": {
+        "A": "Giant metallic",
+        "B": "Giant covalent",
+        "C": "Simple molecular",
+        "D": "Giant ionic"
+      },
+      "correctAnswer": "D",
+      "explanation": "Those properties are typical of an ionic lattice: strong ionic bonds, brittle crystals, and conductivity when ions are mobile.",
+      "keyConcept": "Linking properties to structure",
+      "howToSolve": ["List the observed properties", "Match them to the known behaviour of ionic, metallic, and covalent structures"],
+      "topic": "Bonding",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Why does silicon dioxide have a high melting point whereas carbon dioxide is a gas at room temperature?",
+      "options": {
+        "A": "SiO₂ is ionic whereas CO₂ is covalent",
+        "B": "SiO₂ is giant covalent whereas CO₂ is simple molecular",
+        "C": "SiO₂ has metallic bonding whereas CO₂ is covalent",
+        "D": "SiO₂ is simple molecular whereas CO₂ is giant covalent"
+      },
+      "correctAnswer": "B",
+      "explanation": "SiO₂ has an extensive covalent network requiring much energy to break; CO₂ consists of small molecules with weak intermolecular forces.",
+      "keyConcept": "Giant versus simple covalent structures",
+      "howToSolve": ["Identify the structure present in each compound", "Relate structure to thermal stability"],
+      "topic": "Structure and bonding",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Iodine has a higher melting point than chlorine because:",
+      "options": {
+        "A": "Iodine atoms are larger",
+        "B": "Iodine molecules are larger, giving stronger intermolecular forces",
+        "C": "Iodine has stronger covalent bonds",
+        "D": "Chlorine is more reactive"
+      },
+      "correctAnswer": "B",
+      "explanation": "Both elements form diatomic molecules, but iodine's larger electron cloud leads to stronger London dispersion forces, increasing the melting point.",
+      "keyConcept": "Intermolecular forces and molecular size",
+      "howToSolve": ["Recognise both substances are molecular", "Recall that larger molecules have stronger dispersion forces"],
+      "topic": "Intermolecular forces",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Metallic bonding accounts for which pair of properties?",
+      "options": {
+        "A": "Malleability and thermal conductivity",
+        "B": "Brittleness and electrical insulation",
+        "C": "Low melting point and volatility",
+        "D": "Solubility in water"
+      },
+      "correctAnswer": "A",
+      "explanation": "Delocalised electrons transfer heat efficiently and allow layers of metal ions to slide, giving malleability.",
+      "keyConcept": "Metallic bond model",
+      "howToSolve": ["Recall that metals contain a sea of delocalised electrons", "Relate this to their characteristic properties"],
+      "topic": "Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Why do ionic compounds conduct electricity when molten but not when solid?",
+      "options": {
+        "A": "Ions are free to move when molten",
+        "B": "Electrons become delocalised when molten",
+        "C": "Bonds break completely when molten",
+        "D": "Molecules separate when molten"
+      },
+      "correctAnswer": "A",
+      "explanation": "In the solid lattice the ions are fixed; in the molten state they are mobile and can carry charge.",
+      "keyConcept": "Electrical conduction in ionic compounds",
+      "howToSolve": ["Consider the mobility of charge carriers", "Remember that ions are locked in place in the solid"],
+      "topic": "Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Compare the bonding within an ammonia molecule to the forces between ammonia molecules.",
+      "options": {
+        "A": "Both are covalent",
+        "B": "Within molecules are covalent; between molecules are hydrogen bonds",
+        "C": "Within molecules are ionic; between molecules are covalent",
+        "D": "Within molecules are metallic; between molecules are ionic"
+      },
+      "correctAnswer": "B",
+      "explanation": "Each NH₃ molecule has covalent N–H bonds, and hydrogen bonding occurs between molecules due to the polar N–H bond.",
+      "keyConcept": "Intermolecular versus intramolecular forces",
+      "howToSolve": ["Identify the bonding type inside the molecule", "Recognise hydrogen bonding between polar molecules"],
+      "topic": "Structure and bonding",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "A substance has a high melting point, dissolves in water, and its solution conducts electricity. What structure is most likely?",
+      "options": {
+        "A": "Metallic",
+        "B": "Giant covalent",
+        "C": "Ionic",
+        "D": "Simple molecular"
+      },
+      "correctAnswer": "C",
+      "explanation": "An ionic crystal fits these properties: strong lattice giving a high melting point and mobile ions in solution for conduction.",
+      "keyConcept": "Diagnosing structure from properties",
+      "howToSolve": ["Compare the observed properties with known structure-property patterns", "Rule out metals (conduct as solids) and simple molecules (low melting points)"],
+      "topic": "Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Why does atomic radius decrease across a period from left to right?",
+      "options": {
+        "A": "Nuclear charge increases while shielding remains almost constant",
+        "B": "Nuclear charge decreases",
+        "C": "More electron shells are added",
+        "D": "Electrons are added to inner shells"
+      },
+      "correctAnswer": "A",
+      "explanation": "As protons are added, the attraction on the valence electrons increases and no new shells are added, so the radius shrinks.",
+      "keyConcept": "Periodic trend in atomic size",
+      "howToSolve": ["Consider both nuclear charge and shielding", "Relate increased attraction to smaller radius"],
+      "topic": "Periodic trends",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Element X lies in Period 3 and forms an oxide with a giant covalent structure. Which element is X?",
+      "options": {
+        "A": "Sodium",
+        "B": "Magnesium",
+        "C": "Silicon",
+        "D": "Chlorine"
+      },
+      "correctAnswer": "C",
+      "explanation": "Silicon forms silicon dioxide (SiO₂), a giant covalent lattice.",
+      "keyConcept": "Structures of Period 3 oxides",
+      "howToSolve": ["Recall how each Period 3 element's oxide is structured", "Match giant covalent behaviour to silicon"],
+      "topic": "Structure and bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "A compound melts at 680 °C, conducts electricity when molten, is insoluble in organic solvents, but dissolves in water. What type of compound is this?",
+      "options": {
+        "A": "Metal",
+        "B": "Ionic",
+        "C": "Simple covalent",
+        "D": "Giant covalent"
+      },
+      "correctAnswer": "B",
+      "explanation": "These properties align with ionic compounds: strong lattice, conductivity when ions are mobile, and water solubility.",
+      "keyConcept": "Identifying compound type from properties",
+      "howToSolve": ["Compare melting point, solubility and conductivity with known substance classes", "Eliminate inconsistent options (metals conduct as solids, molecular solids melt at low temperature)"] ,
+      "topic": "Structure and bonding",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Atoms P (2,8,1) and Q (2,6) react together. What is the formula and bonding of the product?",
+      "options": {
+        "A": "P₂Q, ionic",
+        "B": "P₂Q, covalent",
+        "C": "PQ₂, ionic",
+        "D": "P₂Q, metallic"
+      },
+      "correctAnswer": "A",
+      "explanation": "P behaves like sodium (forming P⁺) and Q like oxygen (forming Q²⁻). The formula balancing charges is P₂Q with ionic bonding.",
+      "keyConcept": "Deriving ionic formulae from valence electrons",
+      "howToSolve": ["Assign charges based on valence electrons", "Combine ions in ratios that give overall neutrality"],
+      "topic": "Bonding",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Graphite consists of carbon atoms each bonded to three others in layers. Which statement best predicts its properties?",
+      "options": {
+        "A": "High hardness and poor electrical conductivity",
+        "B": "Low melting point and good electrical conductivity",
+        "C": "Slipperiness and good electrical conductivity",
+        "D": "Brittleness and poor thermal conductivity"
+      },
+      "correctAnswer": "C",
+      "explanation": "Layers can slide over one another so graphite is slippery, and delocalised electrons within the layers allow conduction.",
+      "keyConcept": "Structure–property relationships",
+      "howToSolve": ["Recall graphite's layered structure with delocalised electrons", "Link structure features to macroscopic behaviour"],
+      "topic": "Structure and bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Most covalent compounds have low melting points, yet silicon dioxide has an extremely high melting point. Why?",
+      "options": {
+        "A": "SiO₂ is ionic",
+        "B": "SiO₂ is simple molecular",
+        "C": "SiO₂ has a giant covalent lattice",
+        "D": "SiO₂ is metallic"
+      },
+      "correctAnswer": "C",
+      "explanation": "Silicon dioxide forms a three-dimensional covalent network requiring large amounts of energy to break.",
+      "keyConcept": "Exceptions among covalent substances",
+      "howToSolve": ["Recognise SiO₂ as a network covalent solid", "Link extended bonding to high melting point"],
+      "topic": "Structure and bonding",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Across Period 3 of the periodic table, the predominant bonding changes from:",
+      "options": {
+        "A": "Metallic to giant covalent to simple molecular",
+        "B": "Ionic to covalent to metallic",
+        "C": "Simple molecular to giant covalent to metallic",
+        "D": "Covalent to metallic to ionic"
+      },
+      "correctAnswer": "A",
+      "explanation": "Sodium, magnesium and aluminum are metallic; silicon is giant covalent; phosphorus, sulfur, chlorine and argon are simple molecular.",
+      "keyConcept": "Bonding trends across a period",
+      "howToSolve": ["Recall the bonding type for each Period 3 element", "Arrange them from left to right to see the trend"],
+      "topic": "Periodic trends",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Down Group 1, metallic bonding becomes weaker primarily because:",
+      "options": {
+        "A": "Atomic radius decreases",
+        "B": "More delocalised electrons are present",
+        "C": "Nuclear charge decreases",
+        "D": "Atomic radius increases so the attraction to delocalised electrons is weaker"
+      },
+      "correctAnswer": "D",
+      "explanation": "Larger atoms have valence electrons further from the nucleus, so the attraction holding the lattice together decreases.",
+      "keyConcept": "Group trends in metallic bonding",
+      "howToSolve": ["Analyse how atomic size changes down the group", "Relate electron cloud spread to bond strength"],
+      "topic": "Periodic trends",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "An aqueous sodium chloride solution conducts electricity whereas a sugar solution does not. This demonstrates that:",
+      "options": {
+        "A": "NaCl has a giant covalent structure",
+        "B": "NaCl contains mobile ions when dissolved",
+        "C": "Sugar molecules are larger",
+        "D": "Sugar has a higher melting point"
+      },
+      "correctAnswer": "B",
+      "explanation": "Ionic compounds dissociate into ions in solution which carry charge; covalent sugar molecules do not produce ions.",
+      "keyConcept": "Electrical conductivity in solutions",
+      "howToSolve": ["Identify whether solute provides mobile ions", "Recall that covalent molecules remain intact in solution"],
+      "topic": "Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 23,
+      "questionText": "A solid that can be hammered into different shapes without breaking most likely exhibits:",
+      "options": {
+        "A": "Ionic bonding",
+        "B": "Covalent bonding",
+        "C": "Metallic bonding",
+        "D": "Hydrogen bonding"
+      },
+      "correctAnswer": "C",
+      "explanation": "Malleability is characteristic of metals where layers of ions can slide while the delocalised electrons maintain bonding.",
+      "keyConcept": "Physical properties of metals",
+      "howToSolve": ["Recall the defining mechanical properties of metals", "Link malleability to metallic bonding"],
+      "topic": "Bonding",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 24,
+      "questionText": "Element X has electronic configuration 2,8,6. Which statement best describes its behaviour?",
+      "options": {
+        "A": "It forms X²⁻ ions and reacts with metals to give ionic compounds",
+        "B": "It forms X²⁺ ions and is a good electrical conductor",
+        "C": "It forms unreactive monatomic gases",
+        "D": "It forms alloys with transition metals"
+      },
+      "correctAnswer": "A",
+      "explanation": "A 2,8,6 configuration corresponds to a Group 16 non-metal such as sulfur, which tends to gain two electrons to form S²⁻ and reacts with metals to produce ionic salts.",
+      "keyConcept": "Predicting properties from group number",
+      "howToSolve": ["Use the electron configuration to identify the periodic group", "Recall typical ion charges and reactions for that group"],
+      "topic": "Periodic trends",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+

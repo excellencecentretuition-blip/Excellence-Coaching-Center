@@ -1,0 +1,314 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 9: CONFIGURATION, SETUP & FILE ORGANIZATION
+================================================================================
+
+21. CONFIGURATION
+================================================================================
+
+VITE CONFIGURATION:
+-----------------
+File: vite.config.js
+
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    port: 3000,
+    open: true
+  },
+  build: {
+    outDir: 'dist',
+    sourcemap: true
+  }
+})
+
+SUPABASE CONFIGURATION:
+---------------------
+File: src/utils/supabase.js
+
+- URL: https://lhfcnhlkxaaroszfwojk.supabase.co
+- Anon Key: Configured in file
+- Session persistence: Enabled
+- Auto token refresh: Enabled
+- Realtime: Configured (10 events per second)
+
+PACKAGE.JSON SCRIPTS:
+--------------------
+- npm run dev - Start development server
+- npm run build - Build for production
+- npm run preview - Preview production build
+- npm run lint - Run ESLint
+
+ENVIRONMENT VARIABLES:
+--------------------
+- Supabase credentials in supabase.js
+- No .env file currently (can be added)
+- All configuration in code
+
+================================================================================
+22. SETUP INSTRUCTIONS
+================================================================================
+
+PREREQUISITES:
+------------
+- Node.js (v16 or higher)
+- npm or yarn
+- Supabase account
+- Git (optional)
+
+INSTALLATION STEPS:
+-----------------
+1. Navigate to project directory:
+   cd "Excellence Tuition Centre LMS"
+
+2. Install dependencies:
+   npm install
+
+3. Configure Supabase:
+   - Update src/utils/supabase.js with your credentials
+   - Or create .env file with:
+     VITE_SUPABASE_URL=your_url
+     VITE_SUPABASE_ANON_KEY=your_key
+
+4. Run database setup:
+   - Open Supabase SQL Editor
+   - Run database schema SQL (if not already done)
+   - Ensure RLS policies are set
+
+5. Start development server:
+   npm run dev
+
+6. Access application:
+   - Open http://localhost:3000
+   - Or port shown in terminal
+
+DATABASE SETUP:
+--------------
+Required tables (create via Supabase SQL Editor):
+
+1. user_profiles
+2. student_attempts
+3. tests
+4. test_questions
+5. test_assignments
+6. test_attempts
+7. test_question_grades
+8. test_approvals
+9. classes
+10. class_teachers
+11. class_students
+12. class_subjects
+
+All tables need:
+- RLS enabled
+- Appropriate indexes
+- Foreign key constraints
+- Timestamp columns
+
+FIRST USER SETUP:
+---------------
+1. Sign up as Admin
+2. Approve your own account (if needed)
+3. Create classes
+4. Add teachers
+5. Enroll students
+6. Create tests
+
+BUILD FOR PRODUCTION:
+-------------------
+1. Run build command:
+   npm run build
+
+2. Output in dist/ directory
+
+3. Deploy dist/ to hosting:
+   - Vercel
+   - Netlify
+   - AWS S3
+   - Any static hosting
+
+================================================================================
+23. FILE ORGANIZATION
+================================================================================
+
+COMPONENT ORGANIZATION:
+---------------------
+- One component per file
+- Component and CSS in same directory
+- Descriptive file names
+- Consistent naming convention
+
+UTILITY ORGANIZATION:
+-------------------
+- One utility per file
+- Grouped by functionality:
+  * Processors (PDF processing)
+  * Database (saveAttempt, testSystem)
+  * Tracking (sessionTracker, inactivityTracker)
+  * UI (toastManager)
+  * Config (supabase, deviceDetector)
+
+CSS ORGANIZATION:
+---------------
+- Component-specific CSS files
+- Global styles in index.css
+- App-level styles in App.css
+- Reusable styles in component CSS
+
+ASSET ORGANIZATION:
+-----------------
+- PDFs in public/ by subject
+- JSON files in public/topical/
+- Organized by subject and paper type
+- Clear folder structure
+
+CONFIGURATION FILES:
+------------------
+- package.json - Dependencies
+- vite.config.js - Build config
+- index.html - HTML template
+- README.md - Project readme
+- CHANGELOG.md - Version history
+- VERSION.md - Version info
+- DEVELOPMENT_WORKFLOW.md - Dev guide
+
+CODE STRUCTURE:
+--------------
+- Functional components
+- React Hooks for state
+- Context API for global state
+- Custom hooks where needed
+- Utility functions separated
+- Clear separation of concerns
+
+NAMING CONVENTIONS:
+-----------------
+- Components: PascalCase (e.g., PaperReview.jsx)
+- Utilities: camelCase (e.g., saveAttempt.js)
+- CSS: kebab-case (e.g., paper-review.css)
+- Constants: UPPER_SNAKE_CASE
+- Functions: camelCase
+
+================================================================================
+24. FUTURE ENHANCEMENTS
+================================================================================
+
+PLANNED FEATURES:
+---------------
+
+1. EXPORT & REPORTING:
+   - Export test results to CSV
+   - Generate PDF reports
+   - Export class analytics
+   - Student progress reports
+
+2. EMAIL NOTIFICATIONS:
+   - Test assignment notifications
+   - Test approval notifications
+   - Results available notifications
+   - Weekly progress summaries
+
+3. ADVANCED ANALYTICS:
+   - Performance charts and graphs
+   - Trend analysis
+   - Subject-wise performance
+   - Time-based analytics
+   - Comparative analysis
+
+4. FILE UPLOAD:
+   - Upload custom questions
+   - Upload test papers
+   - Upload student work
+   - Image upload for questions
+
+5. COMMUNICATION:
+   - Teacher-student messaging
+   - Announcements system
+   - Feedback system
+   - Discussion forums
+
+6. MOBILE APP:
+   - Native mobile app
+   - Push notifications
+   - Offline support
+   - Mobile-optimized interface
+
+7. ADVANCED TEST FEATURES:
+   - Question banks
+   - Random question selection
+   - Adaptive testing
+   - Question tagging
+   - Question difficulty levels
+
+8. MULTI-LANGUAGE:
+   - Language selection
+   - Translated interface
+   - Multi-language content
+
+9. OFFLINE SUPPORT:
+   - Service workers
+   - Offline question access
+   - Sync when online
+
+10. ADVANCED GRADING:
+    - Rubric-based grading
+    - Peer review
+    - Self-assessment
+    - Automated feedback generation
+
+11. INTEGRATION:
+    - LMS integration
+    - Grade book integration
+    - Calendar integration
+    - Video conferencing
+
+12. ACCESSIBILITY:
+    - Screen reader improvements
+    - Keyboard navigation enhancements
+    - High contrast mode
+    - Font size controls
+
+TECHNICAL IMPROVEMENTS:
+---------------------
+- Performance optimization
+- Code splitting
+- Lazy loading
+- Caching strategies
+- Database query optimization
+- Real-time updates
+- WebSocket integration
+- Progressive Web App (PWA)
+
+================================================================================
+END OF PART 9 - COMPLETE DOCUMENTATION
+================================================================================
+
+SUMMARY:
+--------
+This comprehensive documentation covers:
+- All 24 sections as outlined
+- Complete application overview
+- All components and utilities
+- Full database schema
+- All features and flows
+- Setup and configuration
+- Future enhancements
+
+The documentation is split into 9 parts for easier management:
+- Part 1: Overview, Architecture, Tech Stack
+- Part 2: Project Structure, User Roles
+- Part 3: Subjects, Components (Auth, Dashboard, Paper Review)
+- Part 4: Test System, Class Management Components
+- Part 5: Utility Functions, Database Schema
+- Part 6: Application Flows, Features, Test System, Class Management
+- Part 7: Authentication, Paper Review, Topical Systems
+- Part 8: English Reading, Session Tracking, UI/UX, Security
+- Part 9: Configuration, Setup, File Organization, Future Enhancements
+
+================================================================================
+END OF DOCUMENTATION
+================================================================================
+

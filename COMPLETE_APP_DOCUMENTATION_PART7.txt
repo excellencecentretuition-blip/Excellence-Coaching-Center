@@ -1,0 +1,207 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 7: AUTHENTICATION, PAPER REVIEW & TOPICAL SYSTEMS
+================================================================================
+
+14. AUTHENTICATION SYSTEM
+================================================================================
+
+SIGNUP PROCESS:
+-------------
+1. User enters:
+   - Full Name
+   - Email
+   - Password
+   - Confirm Password
+   - Role (Student, Teacher, Admin)
+2. System validates:
+   - Email format
+   - Password match
+   - Password strength
+3. Creates user in Supabase Auth
+4. Creates profile in user_profiles:
+   - Sets role
+   - Sets approval_status:
+     * Students: 'pending'
+     * Teachers/Admins: 'approved' (or requires approval)
+5. Sends email verification (Supabase)
+6. User can login after approval (if student)
+
+LOGIN PROCESS:
+-------------
+1. User enters email and password
+2. System checks "Remember Me":
+   - If checked, saves email to localStorage
+   - Email auto-fills on next visit
+3. Supabase authenticates
+4. Loads user profile from user_profiles
+5. Checks approval_status:
+   - If 'pending': Shows approval message
+   - If 'approved': Proceeds to dashboard
+   - If 'rejected': Shows rejection message
+6. Sets user role in AuthContext
+7. Routes to appropriate dashboard
+
+PASSWORD RESET:
+--------------
+1. User clicks "Forgot Password"
+2. Enters email
+3. Supabase sends reset link
+4. User clicks link in email
+5. Redirected to reset password page
+6. Enters new password
+7. Password updated
+
+SESSION MANAGEMENT:
+-----------------
+- Session persists across page refreshes
+- Auto-loads session on app start
+- Listens for auth state changes
+- Clears session on logout
+- 3-minute inactivity timer
+- Warning at 2.5 minutes
+- Auto-logout at 3 minutes
+
+APPROVAL WORKFLOW:
+-----------------
+1. Student signs up
+2. approval_status set to 'pending'
+3. Admin/Teacher views "User Approval"
+4. Sees pending students
+5. Approves or rejects
+6. If approved:
+   - approval_status = 'approved'
+   - approved_by = admin/teacher ID
+   - approved_at = current timestamp
+7. Student can now login
+
+================================================================================
+15. PAPER REVIEW SYSTEM
+================================================================================
+
+PAPER LOADING:
+-------------
+1. User selects subject
+2. System determines paper type:
+   - Chemistry: Past/Topical selection
+   - Physics: Paper 1/Paper 2 selection
+   - Others: Paper 1/Paper 2 selection
+3. Paper selector displays available papers
+4. User selects paper
+5. System loads:
+   - PDF file (question paper)
+   - Marking scheme (answers)
+   - Paper metadata
+
+PAPER TYPES:
+-----------
+1. Past Papers:
+   - Historical exam papers
+   - 2018-2025 range
+   - Summer and Winter sessions
+   - MCQ format (40 questions)
+
+2. Topical Papers:
+   - Topic-specific questions
+   - JSON file format
+   - MCQ and Theory questions
+   - Organized by topic
+
+ANSWER PROCESSING:
+----------------
+1. User answers questions
+2. Answers stored in state (userAnswers)
+3. On submit:
+   - Answers compared with marking scheme
+   - Correct/incorrect determined
+   - Score calculated
+   - Results object created
+4. Results displayed
+5. Attempt saved to database
+
+RESULT CALCULATION:
+-----------------
+- Correct answers: User answer matches correct answer
+- Incorrect answers: User answer doesn't match
+- Unanswered: No answer provided
+- Percentage: (Correct / Total) * 100
+- Time taken: submitted_at - started_at
+
+RESULT DISPLAY:
+--------------
+- Summary card with totals
+- Question-by-question breakdown
+- Color coding:
+  - Green: Correct
+  - Red: Incorrect
+  - Gray: Unanswered
+- Expandable explanations
+- Model answers (for theory)
+- Marking points (for theory)
+
+================================================================================
+16. TOPICAL QUESTIONS SYSTEM
+================================================================================
+
+TOPICAL QUESTION STRUCTURE:
+--------------------------
+JSON files in public/topical/ directory:
+- Organized by subject and paper type
+- Example: chemistry-5070-p1/
+- Each topic has its own JSON file
+- topics-overview.json lists all topics
+
+JSON FORMAT:
+-----------
+{
+  "topic_name": "Atomic Structure",
+  "questions": [
+    {
+      "question_number": "1.1",
+      "question_text": "What is an atom?",
+      "marks": 4,
+      "question_type": "theory",
+      "model_answer": "An atom is...",
+      "marking_points": "* Definition\n* Examples",
+      "answer_rows": 6
+    }
+  ]
+}
+
+TOPICAL PAPER LOADING:
+---------------------
+1. User selects "Topical Papers"
+2. System loads topics for subject
+3. User selects topic
+4. Questions loaded from JSON
+5. User answers questions
+6. System processes answers
+7. Results displayed
+8. Attempt saved (practice mode)
+
+TOPICAL QUESTION TYPES:
+----------------------
+1. MCQ Questions:
+   - Same format as past papers
+   - Auto-graded
+   - Immediate feedback
+
+2. Theory Questions:
+   - Text input required
+   - Model answer shown after submission
+   - Marking points displayed
+   - Basic auto-grading (keyword matching)
+   - Teacher can review (in test system)
+
+TOPICAL SUBJECTS AVAILABLE:
+-------------------------
+- Chemistry 5070 (Paper 1)
+- Pakistan Studies 2059 (Paper 1)
+- Sindh Board X:
+  - English 402 (Paper 1)
+  - Physics SBPX-501 (Paper 1)
+
+================================================================================
+END OF PART 7
+================================================================================
+

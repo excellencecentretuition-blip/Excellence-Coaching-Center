@@ -1,0 +1,75 @@
+{
+  "paperId": "pakistan-studies-2059-p1-shah-waliullah",
+  "title": "Shah Waliullah - Theory Questions",
+  "subjectCode": "2059",
+  "subjectName": "Pakistan Studies",
+  "paperType": "p1",
+  "topic": "Shah Waliullah",
+  "questionType": "theory",
+  "totalQuestions": 4,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Describe the religious work of Shah Waliullah.",
+      "marks": 4,
+      "totalMarks": 4,
+      "answerRows": 6,
+      "modelAnswer": "Shah Waliullah's religious work focused on reform and accessibility. He translated the Holy Qur'an into Persian, the language of the educated elite, making its message directly available to the public. He wrote 51 books, including the famous Hujjatullah al-Baligha, aimed at reconciling different schools of Islamic thought. He promoted the concept of Ijtihad (independent reasoning) and urged Muslims to reject Taqlid (blind following) and superstitious practices.",
+      "markingPoints": [
+        "Translated the Qur'an into Persian",
+        "Wrote 51 books (e.g., Hujjatullah al-Baligha)",
+        "Promoted Ijtihad and discouraged Taqlid",
+        "Worked to reconcile differences between Sunni and Shia sects"
+      ],
+      "topic": "Shah Waliullah",
+      "subtopic": "Religious Work"
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "What was the purpose of Shah Waliullah's translation of the Holy Qur'an into Persian?",
+      "marks": 4,
+      "totalMarks": 4,
+      "answerRows": 6,
+      "modelAnswer": "The translation aimed to combat religious ignorance among Muslims whose Arabic was weak. By translating it into Persian (the court language), he made the fundamental message of Islam accessible to the educated class, which in turn could lead the masses. It helped them move away from superstitious practices and blind following (Taqlid) of imams. This effort was crucial for reforming Muslim society and promoting the pure faith.",
+      "markingPoints": [
+        "To make the Qur'an accessible to the educated Muslim class",
+        "To combat religious ignorance and misinterpretation",
+        "To encourage Muslims to move away from superstitious practices",
+        "To promote direct understanding of the core message of Islam"
+      ],
+      "topic": "Shah Waliullah",
+      "subtopic": "Qur'an Translation"
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Explain why Shah Waliullah wished to revive Islam in the subcontinent.",
+      "marks": 7,
+      "totalMarks": 7,
+      "answerRows": 10,
+      "modelAnswer": "Shah Waliullah wished to revive Islam for three main reasons. Firstly, he was deeply concerned by the prevalent religious ignorance and the fact that most Muslims could not understand the Qur'an or Hadith, leading to superstition and the absorption of Hindu customs. Secondly, the Muslim community was severely weakened by sectarian differences (Sunni vs. Shia). He felt this disunity was crippling and wanted to promote harmony by focusing on the core, fundamental teachings of Islam. Thirdly, the political decay of the Mughal Empire and the rise of non-Muslim powers like the Marathas posed an existential threat to Muslim political survival. He believed that a spiritual revival was essential for any political comeback.",
+      "markingPoints": [
+        "Religious Ignorance/Superstition: Muslims were straying from true Islam due to lack of understanding of the Qur'an and adoption of non-Islamic customs",
+        "Sectarianism/Disunity: The community was divided (Sunni/Shia), and he sought to unite them by focusing on core beliefs",
+        "Political Decline: The collapse of the Mughal Empire and the threat from non-Muslim powers (Marathas) necessitated a spiritual revival as a prelude to political resurgence"
+      ],
+      "topic": "Shah Waliullah",
+      "subtopic": "Revival of Islam"
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Explain the importance of Shah Waliullah's work for the revival of Islam in the subcontinent.",
+      "marks": 7,
+      "totalMarks": 7,
+      "answerRows": 10,
+      "modelAnswer": "Shah Waliullah's work was foundational to the subsequent revival of Islam. Firstly, his translation of the Qur'an was critical because it gave the educated Muslim elite direct access to the Holy Book, allowing them to understand true Islamic principles and move away from blind following. Secondly, his tireless efforts to reconcile Sunnis and Shias by focusing on core Islamic principles provided the Muslim community with a greater sense of unity and cohesion at a time of political weakness. Thirdly, his political appeals and persuasion of Ahmad Shah Abdali to defeat the Marathas at the Third Battle of Panipat (1761) temporarily checked the rise of Hindu power and provided Muslims with a period of respite, which was vital for their long-term survival and eventual political awakening.",
+      "markingPoints": [
+        "Qur'an Accessibility: Translation into Persian made it accessible and promoted direct understanding, leading to religious purity",
+        "Political Intervention: Successfully persuaded Ahmad Shah Abdali to defeat the Marathas (Battle of Panipat, 1761), preventing non-Muslim domination",
+        "Unity and Cohesion: His attempts to reconcile sects (Sunni/Shia) and promote harmony strengthened the Muslim community"
+      ],
+      "topic": "Shah Waliullah",
+      "subtopic": "Importance of Work"
+    }
+  ]
+}
+

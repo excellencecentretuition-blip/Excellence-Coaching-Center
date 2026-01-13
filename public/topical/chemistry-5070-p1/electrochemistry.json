@@ -1,0 +1,223 @@
+{
+  "paperId": "chemistry-5070-topical-p1-electrochemistry",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "Electrochemistry",
+  "topic": "Electrochemistry",
+  "totalQuestions": 12,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Molten lead(II) bromide is electrolysed using graphite electrodes. What are the products at the electrodes?",
+      "options": {
+        "A": "Anode: Pb, Cathode: Br₂",
+        "B": "Anode: Br₂, Cathode: Pb",
+        "C": "Anode: O₂, Cathode: H₂",
+        "D": "Anode: Pb, Cathode: H₂"
+      },
+      "correctAnswer": "B",
+      "explanation": "In the molten state Pb²⁺ ions are reduced at the cathode to lead metal, while Br⁻ ions are oxidised at the anode to bromine.",
+      "keyConcept": "Electrolysis of molten salts",
+      "howToSolve": ["Identify cations and anions present", "Remember reduction occurs at the cathode and oxidation at the anode"],
+      "topic": "Electrolysis",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Concentrated aqueous sodium chloride is electrolysed. Which ions are discharged?",
+      "options": {
+        "A": "Anode: OH⁻, Cathode: H⁺",
+        "B": "Anode: Cl⁻, Cathode: Na⁺",
+        "C": "Anode: Cl⁻, Cathode: H⁺",
+        "D": "Anode: SO₄²⁻, Cathode: Cu²⁺"
+      },
+      "correctAnswer": "C",
+      "explanation": "At high chloride concentration Cl⁻ is oxidised to Cl₂ at the anode; at the cathode hydrogen ions are reduced to H₂ instead of sodium ions.",
+      "keyConcept": "Selective discharge of ions",
+      "howToSolve": ["Consider ion concentrations and the reactivity series", "Decide which species are easier to oxidise/reduce"],
+      "topic": "Electrolysis",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "In the extraction of aluminium, why is cryolite added to the molten alumina?",
+      "options": {
+        "A": "It acts as a reducing agent",
+        "B": "It lowers the melting point of alumina",
+        "C": "It prevents oxidation of aluminium",
+        "D": "It increases electrical conductivity only"
+      },
+      "correctAnswer": "B",
+      "explanation": "Cryolite reduces the operating temperature from about 2000 °C to 950 °C, making the process more economical.",
+      "keyConcept": "Industrial electrolysis conditions",
+      "howToSolve": ["Recall the role of cryolite in the Hall-Héroult process", "Identify the option describing melting point reduction"],
+      "topic": "Metallurgy",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Why is aluminium extracted by electrolysis whereas iron is extracted by carbon reduction?",
+      "options": {
+        "A": "Al₂O₃ is more stable",
+        "B": "Aluminium is more reactive than carbon",
+        "C": "Iron has a higher melting point",
+        "D": "Carbon is cheaper"
+      },
+      "correctAnswer": "B",
+      "explanation": "Aluminium lies above carbon in the reactivity series so carbon cannot reduce its oxide; electrolysis is required.",
+      "keyConcept": "Reactivity series and extraction methods",
+      "howToSolve": ["Place aluminium and carbon in the reactivity series", "Recall that more reactive metals require electrolysis"],
+      "topic": "Metallurgy",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Dilute sulfuric acid is electrolysed using platinum electrodes. Why is oxygen produced at the anode?",
+      "options": {
+        "A": "Sulfate ions are more concentrated",
+        "B": "Water molecules are preferentially oxidised",
+        "C": "Sulfate ions require less energy to oxidise",
+        "D": "Platinum catalyses oxygen formation"
+      },
+      "correctAnswer": "B",
+      "explanation": "In dilute solutions water (or hydroxide) is oxidised more readily than sulfate to produce oxygen gas.",
+      "keyConcept": "Competition at the anode in aqueous electrolysis",
+      "howToSolve": ["List the anions present", "Use electrochemical series to decide which is oxidised"],
+      "topic": "Electrolysis",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "A spoon is to be electroplated with silver. Which arrangement is correct?",
+      "options": {
+        "A": "Spoon anode, silver cathode, silver nitrate solution",
+        "B": "Spoon cathode, silver anode, silver nitrate solution",
+        "C": "Spoon anode, silver cathode, sodium chloride solution",
+        "D": "Spoon cathode, silver anode, copper(II) sulfate solution"
+      },
+      "correctAnswer": "B",
+      "explanation": "The object to be plated is the cathode so silver ions deposit onto it; the silver anode replenishes Ag⁺ ions in solution.",
+      "keyConcept": "Electroplating principles",
+      "howToSolve": ["Remember that deposition occurs at the cathode", "Choose an electrolyte containing the plating metal"],
+      "topic": "Electrolysis",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "During electroplating, why does the mass of the cathode increase while the anode mass decreases?",
+      "options": {
+        "A": "Metal ions are reduced at the cathode and deposited as metal",
+        "B": "Metal atoms are oxidised at the cathode and enter solution",
+        "C": "Water decomposes at both electrodes",
+        "D": "The electrolyte becomes more concentrated"
+      },
+      "correctAnswer": "A",
+      "explanation": "Cations in the electrolyte gain electrons at the cathode to form solid metal, while metal atoms at the anode lose electrons to replace them.",
+      "keyConcept": "Redox changes during electroplating",
+      "howToSolve": ["Write half-equations for deposition at the cathode and dissolution at the anode", "Relate mass change to electron transfer"],
+      "topic": "Electrolysis",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "Metal X forms a protective oxide and is above carbon in the reactivity series. How must X be extracted?",
+      "options": {
+        "A": "Reduction by carbon",
+        "B": "Electrolysis of the molten compound",
+        "C": "Displacement using a more reactive metal",
+        "D": "Heating alone"
+      },
+      "correctAnswer": "B",
+      "explanation": "Metals above carbon cannot be reduced by carbon, so electrolysis is required to obtain the metal.",
+      "keyConcept": "Extraction methods and reactivity",
+      "howToSolve": ["Locate the metal relative to carbon in the reactivity series", "Select the appropriate extraction method"],
+      "topic": "Metallurgy",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Which metal can be extracted by heating its oxide with carbon?",
+      "options": {
+        "A": "Potassium",
+        "B": "Sodium",
+        "C": "Aluminium",
+        "D": "Iron"
+      },
+      "correctAnswer": "D",
+      "explanation": "Metals below carbon, such as iron, can have their oxides reduced by carbon in a blast furnace.",
+      "keyConcept": "Reactivity series applications",
+      "howToSolve": ["Recall the order of metals in the series", "Identify those below carbon that can be reduced using carbon"],
+      "topic": "Metallurgy",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Copper(II) sulfate solution is electrolysed using copper electrodes instead of inert electrodes. What happens?",
+      "options": {
+        "A": "Oxygen is produced at the anode",
+        "B": "The blue colour intensifies",
+        "C": "Copper is deposited at the cathode and dissolves at the anode",
+        "D": "Sulfur is produced at the anode"
+      },
+      "correctAnswer": "C",
+      "explanation": "With copper electrodes the anode dissolves to Cu²⁺ while Cu²⁺ ions are reduced at the cathode, so the solution concentration remains roughly constant.",
+      "keyConcept": "Effect of electrode material",
+      "howToSolve": ["Consider whether the electrode metal is involved in redox reactions", "Write half-equations to see what happens at each electrode"],
+      "topic": "Electrolysis",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Concentrated sodium chloride solution produces chlorine gas, whereas dilute solution produces oxygen. Why?",
+      "options": {
+        "A": "Chloride ions are harder to oxidise when dilute",
+        "B": "Hydroxide ions outnumber chloride ions in the dilute solution",
+        "C": "Sodium ions interfere with discharge in dilute solution",
+        "D": "Water is more easily oxidised when dilution occurs"
+      },
+      "correctAnswer": "D",
+      "explanation": "At low chloride concentration water (hydroxide) competes successfully at the anode and is oxidised to oxygen; at high concentration chloride is discharged.",
+      "keyConcept": "Concentration effects on electrolysis",
+      "howToSolve": ["Compare concentrations of competing anions", "Apply the electrochemical series considering concentration"],
+      "topic": "Electrolysis",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "Recycling aluminium is preferred over extracting it from ore because:",
+      "options": {
+        "A": "Bauxite ore is rare",
+        "B": "Recycling uses about 5% of the energy required for extraction",
+        "C": "Recycled aluminium is stronger",
+        "D": "Electrolysis produces toxic gases"
+      },
+      "correctAnswer": "B",
+      "explanation": "The major advantage of recycling aluminium is the huge energy saving compared with producing aluminium by electrolysis of alumina.",
+      "keyConcept": "Energy considerations in recycling",
+      "howToSolve": ["Compare energy input for primary extraction and recycling", "Select the option that highlights the energy saving"],
+      "topic": "Sustainability",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+

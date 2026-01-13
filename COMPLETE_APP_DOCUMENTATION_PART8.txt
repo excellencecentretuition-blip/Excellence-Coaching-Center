@@ -1,0 +1,257 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 8: ENGLISH READING, SESSION TRACKING & UI/UX
+================================================================================
+
+17. ENGLISH READING SYSTEM
+================================================================================
+
+ENGLISH PASSAGE STRUCTURE:
+-------------------------
+Passages stored in public/passages-database.json:
+- Multiple passages available
+- Each passage has:
+  - Title
+  - Passage text
+  - Questions
+  - Correct answers
+  - Marking scheme
+  - Acceptable answers (variations)
+
+PASSAGE SELECTION:
+-----------------
+1. User selects English 1123
+2. English Welcome screen shows available passages
+3. User selects passage
+4. Passage details displayed
+5. User clicks "Start Reading"
+
+READING INTERFACE:
+----------------
+1. Passage displayed at top
+2. Questions listed below
+3. Text input fields for each question
+4. Submit button
+5. Time tracking
+6. Auto-saves answers
+
+ANSWER PROCESSING:
+-----------------
+1. User submits answers
+2. System uses semantic matching:
+   - Compares user answer with correct answer
+   - Uses keyword matching
+   - Considers synonyms
+   - Partial credit possible
+3. Score calculated
+4. Results displayed
+5. Attempt saved to database
+
+SEMANTIC MATCHING ALGORITHM:
+---------------------------
+- Extracts keywords from correct answer
+- Checks if keywords present in user answer
+- Considers synonyms and variations
+- Awards partial marks for partial matches
+- Provides feedback on accuracy
+- 70% keyword match threshold for longer answers
+
+RESULT DISPLAY:
+--------------
+- Score summary
+- Question-by-question breakdown
+- User answer vs correct answer comparison
+- Examiner-style feedback
+- Suggestions for improvement
+
+================================================================================
+18. SESSION TRACKING
+================================================================================
+
+SESSION TRACKING SYSTEM:
+----------------------
+Tracks total time user spends in the application:
+
+- Session start time recorded
+- Updates every 30 seconds
+- Saved to localStorage
+- On logout: Saved to database
+- Displayed in dashboard as "System Usage Time"
+
+STUDY TIME TRACKING:
+------------------
+Calculated from student_attempts:
+
+- Sum of time_taken for all attempts
+- Displayed as "Study Time"
+- Formatted as hours and minutes
+- Separate from system usage time
+
+TIME FORMATTING:
+--------------
+- formatTime(seconds) function
+- Converts seconds to "Xh Ymin" format
+- Examples:
+  - 3600 seconds = "1h"
+  - 3660 seconds = "1h 1min"
+  - 120 seconds = "2min"
+  - 0 seconds = "0min"
+
+LOCALSTORAGE KEYS:
+-----------------
+- SESSION_START_KEY: 'session_start_time'
+- SESSION_TIME_KEY: 'total_session_time'
+- LAST_UPDATE_KEY: 'last_session_update'
+- SESSION_ID_KEY: 'current_session_id'
+
+DATABASE PERSISTENCE:
+--------------------
+- total_session_time saved to user_profiles table
+- Updated on logout
+- Cumulative across all sessions
+- Displayed in dashboard
+
+================================================================================
+19. UI/UX FEATURES
+================================================================================
+
+DESIGN ELEMENTS:
+---------------
+- Color Scheme: 
+  * Primary: Purple gradient (#667eea to #764ba2)
+  * Header: Blue gradient (#2c3e50 to #3498db)
+  * Background: Light gray (#f5f6fa)
+  * Cards: White with subtle shadows
+- Typography: 
+  * Inter font family
+  * System font fallback
+  * Clear hierarchy
+- Layout: 
+  * Modern card-based design
+  * Responsive grid layouts
+  * Flexible containers
+- Animations: 
+  * Smooth transitions
+  * Hover effects
+  * Loading states
+
+USER EXPERIENCE:
+--------------
+- Clean, intuitive interface
+- Clear navigation paths
+- Real-time feedback
+- Auto-saving progress
+- Warning notifications
+- Loading states
+- Error boundaries
+- Toast notifications (non-intrusive)
+
+RESPONSIVE DESIGN:
+-----------------
+- Works on desktop
+- Works on tablet
+- Works on mobile
+- Flexible layouts
+- Touch-friendly buttons
+- Adaptive font sizes
+
+COMPONENT STYLING:
+----------------
+- Component-specific CSS files
+- Consistent button styles
+- Reusable wrapper components
+- Consistent color coding:
+  * Green: Success/Correct
+  * Red: Error/Incorrect
+  * Yellow: Warning/Partial
+  * Gray: Neutral/Unanswered
+  * Blue: Info/Links
+
+ACCESSIBILITY:
+-------------
+- Clear labels
+- Keyboard navigation
+- Screen reader friendly
+- High contrast colors
+- Readable font sizes
+
+================================================================================
+20. SECURITY FEATURES
+================================================================================
+
+AUTHENTICATION SECURITY:
+-----------------------
+1. Supabase Auth:
+   - Secure password hashing
+   - Email verification
+   - Session management
+   - JWT tokens
+   - Auto token refresh
+
+2. Password Requirements:
+   - Minimum length validation
+   - Password confirmation
+   - Secure storage (hashed)
+
+3. Session Security:
+   - Session persistence
+   - Auto-logout on inactivity
+   - Secure token storage
+
+ROW LEVEL SECURITY (RLS):
+------------------------
+All tables have RLS enabled:
+
+1. user_profiles:
+   - Users can view their own profile
+   - Teachers can view assigned students
+   - Admins can view all
+
+2. student_attempts:
+   - Users can view their own attempts
+   - Teachers can view assigned students' attempts
+   - Admins can view all
+
+3. tests:
+   - Teachers can view their own tests
+   - Students can view assigned tests
+   - Admins can view all
+
+4. test_attempts:
+   - Students can view their own attempts
+   - Teachers can view attempts for their tests
+   - Admins can view all
+
+5. classes:
+   - Teachers can view classes they teach
+   - Students can view classes they're enrolled in
+   - Admins can view all
+
+POLICY DESIGN:
+-------------
+- Direct ownership checks (auth.uid() = created_by)
+- No recursive policy calls
+- Prevents infinite recursion
+- Efficient queries
+- Indexed for performance
+
+INPUT VALIDATION:
+---------------
+- Email format validation
+- Password strength check
+- Required field validation
+- Data type validation
+- SQL injection prevention (via Supabase)
+
+ERROR HANDLING:
+-------------
+- Graceful error messages
+- No sensitive data exposure
+- User-friendly error display
+- Technical error logging
+- Error boundary for React errors
+
+================================================================================
+END OF PART 8
+================================================================================
+

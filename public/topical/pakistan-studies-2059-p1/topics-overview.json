@@ -1,0 +1,64 @@
+{
+  "subjectCode": "2059",
+  "subjectName": "Pakistan Studies",
+  "paperType": "p1",
+  "board": "cambridge-o-level",
+  "description": "Cambridge O-Level Pakistan Studies Paper 1 - Theory Questions",
+  "papers": [
+    {
+      "id": "pakistan-studies-2059-p1-shah-waliullah",
+      "paperId": "pakistan-studies-2059-p1-shah-waliullah",
+      "title": "Shah Waliullah",
+      "topic": "Shah Waliullah",
+      "description": "Theory questions on Shah Waliullah and his religious reforms",
+      "totalQuestions": 4,
+      "filePath": "/topical/pakistan-studies-2059-p1/shah-waliullah.json"
+    },
+    {
+      "id": "pakistan-studies-2059-p1-sayyid-ahmad-shaheed-barelvi",
+      "paperId": "pakistan-studies-2059-p1-sayyid-ahmad-shaheed-barelvi",
+      "title": "Sayyid Ahmad Shaheed Barelvi",
+      "topic": "Sayyid Ahmad Shaheed Barelvi",
+      "description": "Theory questions on Sayyid Ahmad Shaheed Barelvi and the Jihad Movement",
+      "totalQuestions": 3,
+      "filePath": "/topical/pakistan-studies-2059-p1/sayyid-ahmad-shaheed-barelvi.json"
+    },
+    {
+      "id": "pakistan-studies-2059-p1-haji-shariatullah",
+      "paperId": "pakistan-studies-2059-p1-haji-shariatullah",
+      "title": "Haji Shariatullah",
+      "topic": "Haji Shariatullah",
+      "description": "Theory questions on Haji Shariatullah and the Faraizi Movement",
+      "totalQuestions": 3,
+      "filePath": "/topical/pakistan-studies-2059-p1/haji-shariatullah.json"
+    },
+    {
+      "id": "pakistan-studies-2059-p1-history-of-pakistan",
+      "paperId": "pakistan-studies-2059-p1-history-of-pakistan",
+      "title": "History of Pakistan",
+      "topic": "History of Pakistan",
+      "description": "Theory questions on the history of Pakistan",
+      "totalQuestions": 5,
+      "filePath": "/topical/pakistan-studies-2059-p1/history-of-pakistan.json"
+    },
+    {
+      "id": "pakistan-studies-2059-p1-geography-of-pakistan",
+      "paperId": "pakistan-studies-2059-p1-geography-of-pakistan",
+      "title": "Geography of Pakistan",
+      "topic": "Geography of Pakistan",
+      "description": "Theory questions on the geography of Pakistan",
+      "totalQuestions": 5,
+      "filePath": "/topical/pakistan-studies-2059-p1/geography-of-pakistan.json"
+    },
+    {
+      "id": "pakistan-studies-2059-p1-decline-of-mughal-empire",
+      "paperId": "pakistan-studies-2059-p1-decline-of-mughal-empire",
+      "title": "Decline of the Mughal Empire and Rise of the British",
+      "topic": "Decline of the Mughal Empire and Rise of the British",
+      "description": "Theory questions on the decline of the Mughal Empire and the rise of British power in the subcontinent (18th–19th Centuries)",
+      "totalQuestions": 10,
+      "filePath": "/topical/pakistan-studies-2059-p1/decline-of-mughal-empire.json"
+    }
+  ]
+}
+

@@ -1,0 +1,267 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 2: PROJECT STRUCTURE & USER ROLES
+================================================================================
+
+4. PROJECT STRUCTURE
+================================================================================
+
+Excellence Tuition Centre LMS/
+├── public/
+│   ├── Chemistry MCQ PP/              # Chemistry past papers (PDFs)
+│   │   ├── 0620_s25_qp_11.pdf        # IGCSE papers
+│   │   ├── 5070_s25_qp_11.pdf        # O-Level papers
+│   │   └── [2018-2025 papers]
+│   ├── Physics MCQ PP/                # Physics past papers
+│   ├── Physics 0625 MCQ PP/          # IGCSE Physics papers
+│   ├── Computer 2210 MCQ PP/         # Computer Science papers
+│   ├── Computer 0478 MCQ PP/         # IGCSE Computer Science
+│   ├── Biology 0610 MCQ PP/          # IGCSE Biology
+│   ├── Biology 5090 MCQ PP/          # O-Level Biology
+│   ├── Economics 0455 MCQ PP/        # IGCSE Economics
+│   ├── Economics 2281 MCQ PP/        # O-Level Economics
+│   ├── Accounting 0452 MCQ PP/       # IGCSE Accounting
+│   ├── Accounting 7707 MCQ PP/        # O-Level Accounting
+│   ├── Add-Maths 4037 MCQ PP/         # O-Level Additional Mathematics
+│   ├── passages-database.json         # English reading passages
+│   └── topical/                       # Topical question JSON files
+│       ├── chemistry-5070-p1/         # Chemistry topical questions
+│       ├── pakistan-studies-2059-p1/ # Pakistan Studies questions
+│       └── sindh-x/                   # Sindh Board questions
+│
+├── src/
+│   ├── components/                    # React components (45+ files)
+│   │   ├── AdminDashboard.jsx        # Admin dashboard
+│   │   ├── AdminDashboard.css
+│   │   ├── Analytics.jsx             # Analytics component
+│   │   ├── Analytics.css
+│   │   ├── BoardSelector.jsx         # Board selection
+│   │   ├── BoardSelector.css
+│   │   ├── ChemistryPaperTypeSelector.jsx  # Chemistry paper type
+│   │   ├── ChemistryPaperTypeSelector.css
+│   │   ├── ClassAnalytics.jsx       # Class performance analytics
+│   │   ├── ClassAnalytics.css
+│   │   ├── ClassCard.jsx             # Class card display
+│   │   ├── ClassManagement.jsx       # Class management
+│   │   ├── ClassManagement.css
+│   │   ├── DateTimeDisplay.jsx       # Date/time display
+│   │   ├── EnglishReading.jsx        # English reading interface
+│   │   ├── EnglishReading.css
+│   │   ├── EnglishResults.jsx        # English results
+│   │   ├── EnglishResults.css
+│   │   ├── EnglishWelcome.jsx        # English welcome screen
+│   │   ├── EnglishWelcome.css
+│   │   ├── ErrorBoundary.jsx         # Error boundary
+│   │   ├── Login.jsx                 # Login component
+│   │   ├── Login.css
+│   │   ├── MathText.jsx             # Math text rendering
+│   │   ├── PaperReview.jsx          # Paper review interface
+│   │   ├── PaperReview.css
+│   │   ├── PaperSelector.jsx         # Paper selection
+│   │   ├── PaperSelector.css
+│   │   ├── PastPaperReview.jsx      # Past paper review
+│   │   ├── PhysicsPaperTypeSelector.jsx  # Physics paper type
+│   │   ├── PhysicsPaperTypeSelector.css
+│   │   ├── PlaceholderView.jsx       # Placeholder component
+│   │   ├── PlaceholderView.css
+│   │   ├── QuestionSelector.jsx     # Question selector for tests
+│   │   ├── QuestionSelector.css
+│   │   ├── ResetPassword.jsx        # Password reset
+│   │   ├── Results.jsx               # Results display
+│   │   ├── Results.css
+│   │   ├── SelectionWrapper.jsx      # Reusable selection wrapper
+│   │   ├── SelectionWrapper.css
+│   │   ├── Signup.jsx                # Registration
+│   │   ├── StudentTestList.jsx      # Student test list
+│   │   ├── StudentTestList.css
+│   │   ├── SubjectSelector.jsx      # Subject selection
+│   │   ├── SubjectSelector.css
+│   │   ├── SystemHealth.jsx         # System health check
+│   │   ├── SystemHealth.css
+│   │   ├── TeacherDashboard.jsx     # Teacher dashboard
+│   │   ├── TeacherDashboard.css
+│   │   ├── TestApproval.jsx         # Test approval interface
+│   │   ├── TestApproval.css
+│   │   ├── TestCreation.jsx         # Test creation form
+│   │   ├── TestCreation.css
+│   │   ├── TestManagement.jsx       # Test management
+│   │   ├── TestManagement.css
+│   │   ├── TestResults.jsx          # Test results view
+│   │   ├── TestResults.css
+│   │   ├── TestTaking.jsx           # Test taking interface
+│   │   ├── TestTaking.css
+│   │   ├── TheoryQuestionReview.jsx # Theory question review
+│   │   ├── Toast.jsx                # Toast notification
+│   │   ├── Toast.css
+│   │   ├── TopicalPaperReview.jsx   # Topical paper review
+│   │   ├── TopicalPaperSelector.jsx # Topical paper selector
+│   │   ├── UserApproval.jsx         # User approval interface
+│   │   ├── UserApproval.css
+│   │   ├── UserManagement.jsx       # User management
+│   │   ├── UserManagement.css
+│   │   ├── UserStats.jsx            # User statistics
+│   │   └── UserStats.css
+│   │
+│   ├── contexts/
+│   │   └── AuthContext.jsx          # Authentication context provider
+│   │
+│   ├── utils/                        # Utility functions (25+ files)
+│   │   ├── Account7707Processor.js # O-Level Accounting processor
+│   │   ├── Accounting0452Processor.js  # IGCSE Accounting processor
+│   │   ├── AddMaths4037Processor.js # Additional Maths processor
+│   │   ├── Biology0610Processor.js # IGCSE Biology processor
+│   │   ├── Biology5090Processor.js # O-Level Biology processor
+│   │   ├── Computer0478Processor.js # IGCSE Computer Science processor
+│   │   ├── Computer2210Processor.js # O-Level Computer Science processor
+│   │   ├── deviceDetector.js        # Device detection utility
+│   │   ├── Economics0455Processor.js  # IGCSE Economics processor
+│   │   ├── Economics2281Processor.js  # O-Level Economics processor
+│   │   ├── EnglishMarking.js        # English marking logic
+│   │   ├── inactivityTracker.js     # Inactivity tracking
+│   │   ├── PDFProcessor.js          # Chemistry processor (base)
+│   │   ├── Physics0625Processor.js # IGCSE Physics processor
+│   │   ├── PhysicsPDFProcessor.js   # O-Level Physics processor
+│   │   ├── saveAttempt.js           # Database save utilities
+│   │   ├── sessionPreferences.js   # Session preferences
+│   │   ├── sessionTracker.js         # Session time tracking
+│   │   ├── SubjectPDFProcessor.js   # Base processor class
+│   │   ├── supabase.js               # Supabase client configuration
+│   │   ├── testSystem.js             # Test system utilities
+│   │   ├── toastManager.js           # Toast notification manager
+│   │   └── TopicalPaperProcessor.js # Topical paper processor
+│   │
+│   ├── App.jsx                      # Main application component (1033 lines)
+│   ├── App.css                      # Main application styles
+│   ├── index.css                    # Global styles
+│   └── main.jsx                     # React entry point
+│
+├── package.json                     # Dependencies and scripts
+├── vite.config.js                   # Vite configuration
+├── index.html                        # HTML template
+├── README.md                         # Project readme
+├── CHANGELOG.md                      # Version history
+├── VERSION.md                        # Version information
+└── DEVELOPMENT_WORKFLOW.md          # Development workflow guide
+
+================================================================================
+5. USER ROLES & PERMISSIONS
+================================================================================
+
+ROLE 1: STUDENT 👨‍🎓
+-------------------
+Default Role - Assigned if no role specified during signup
+
+FEATURES:
+---------
+✅ Access to all past papers (MCQ format)
+✅ Access to topical questions (theory and MCQ)
+✅ English reading comprehension exercises
+✅ View personal results and scores
+✅ Personal dashboard with statistics:
+   - Total Attempts (count)
+   - Average Score (percentage)
+   - Completed Papers (unique count)
+   - Study Time (hours & minutes from attempts)
+   - System Usage Time (hours & minutes total app time)
+✅ Real-time date and time display
+✅ Subject selection by board
+✅ View assigned tests
+✅ Take tests (MCQ and theory)
+✅ View approved test results
+✅ Cannot retake submitted tests
+✅ View test history
+
+DASHBOARD VIEW:
+- Board Selector (if student)
+- Subject Selector with statistics cards
+- "View My Tests" button
+- Test list (available and completed)
+
+RESTRICTIONS:
+- Cannot create tests
+- Cannot approve tests
+- Cannot manage users
+- Cannot manage classes
+- Cannot see other students' results
+- Cannot retake submitted tests
+
+ROLE 2: TEACHER 👨‍🏫
+-------------------
+Can be selected during signup, requires admin approval
+
+FEATURES:
+---------
+✅ All student features (can take papers for practice)
+✅ View all students' attempts
+✅ Class-wide statistics:
+   - Total Students (assigned to teacher)
+   - Total Attempts (all assigned students)
+   - Average Score (class-wide)
+   - Active Students (last 7 days)
+✅ Recent Attempts list (with student names)
+✅ All Students list (assigned students)
+✅ Auto-refreshing dashboard (every 10 seconds)
+✅ Create and manage tests
+✅ Select questions from existing JSON files
+✅ Assign tests to classes or individual students
+✅ Review and grade test attempts
+✅ Modify marks before approval
+✅ Approve/reject test attempts
+✅ Create and manage classes
+✅ Assign students to classes
+✅ Assign subjects to classes
+✅ View class analytics
+✅ View individual student performance
+✅ User approval (approve student signups)
+
+DASHBOARD VIEW:
+- Teacher Dashboard with statistics
+- Test Management section
+- Class Management section
+- User Approval section
+- Test Approval section
+
+RESTRICTIONS:
+- Cannot manage other teachers
+- Cannot change user roles
+- Cannot access admin features
+- Can only see students assigned to them
+
+ROLE 3: ADMIN 👨‍💼
+------------------
+Can be selected during signup, typically first user is admin
+
+FEATURES:
+---------
+✅ All teacher features
+✅ System-wide analytics:
+   - Total Users (all users)
+   - Total Students/Teachers/Admins (counts)
+   - Total Attempts (platform-wide)
+   - Average Score (platform-wide)
+✅ User Management:
+   - View all users with roles
+   - See user details (name, email, role)
+   - Change user roles
+   - Approve/reject user signups
+   - Manage user accounts
+✅ Recent Activity monitoring
+✅ Platform statistics
+✅ System health monitoring
+✅ Access to all classes
+✅ Access to all tests
+✅ Access to all student data
+
+DASHBOARD VIEW:
+- Admin Dashboard with system statistics
+- User Management section
+- System Health section
+- All teacher features
+
+RESTRICTIONS:
+- None (full system access)
+
+================================================================================
+END OF PART 2
+================================================================================
+

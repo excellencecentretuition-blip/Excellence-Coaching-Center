@@ -1,0 +1,365 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  min-height: 100vh;
+  background: #f5f6fa;
+  overflow-y: auto;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.app-header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  font-weight: 300;
+}
+
+.app-header p {
+  font-size: 1.2em;
+  opacity: 0.9;
+}
+
+.app-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background: white;
+  min-height: calc(100vh - 140px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.results-view {
+  padding: 30px;
+}
+
+.results-header-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.results-header-main h2 {
+  color: #2c3e50;
+  font-size: 1.8em;
+}
+
+.results-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.results-paper-section, .results-answers-section {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  border: 2px solid #e9ecef;
+}
+
+.topical-results-view {
+  padding: 30px;
+}
+
+.topical-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.topical-results-header h2 {
+  color: #2c3e50;
+  font-size: 1.8em;
+}
+
+.topical-results-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.topical-results-layout {
+  display: block;
+}
+
+/* Header Button Styles */
+.header-button {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.header-button:hover {
+  background: white;
+  color: #667eea;
+}
+
+/* Theory Answer Box Styles */
+.theory-user-answer-box {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f7fafc;
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+}
+
+.theory-model-answer-box {
+  padding: 15px;
+  background: #f0fff4;
+  border-radius: 8px;
+  border: 2px solid #9ae6b4;
+}
+
+.theory-user-answer-box h4,
+.theory-model-answer-box h4 {
+  margin: 0 0 10px 0;
+}
+
+.theory-user-answer-box h4 {
+  color: #2d3748;
+}
+
+.theory-model-answer-box h4 {
+  color: #22543d;
+}
+
+.theory-user-answer-box p {
+  margin: 0;
+  white-space: pre-wrap;
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+.theory-model-answer-box p {
+  margin: 0 0 15px 0;
+  white-space: pre-wrap;
+  color: #2f855a;
+  line-height: 1.6;
+}
+
+.topical-results-questions {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  border: 2px solid #e9ecef;
+}
+
+.topical-question-card.results {
+  border-width: 2px;
+  position: relative;
+}
+
+.topical-question-card.results.correct {
+  border-color: #48bb78;
+}
+
+.topical-question-card.results.incorrect {
+  border-color: #f56565;
+}
+
+.topical-question-card.results.unanswered {
+  border-color: #a0aec0;
+}
+
+.topical-result-status {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.topical-options.results-mode {
+  margin-top: 12px;
+}
+
+.topical-option.result {
+  border-width: 2px;
+  position: relative;
+}
+
+.topical-option.result.correct {
+  border-color: #48bb78;
+  background: rgba(72, 187, 120, 0.12);
+}
+
+.topical-option.result.selected {
+  border-color: #f56565;
+  background: rgba(245, 101, 101, 0.12);
+}
+
+.topical-option-badge {
+  margin-left: auto;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.topical-option-badge.correct {
+  background: #48bb78;
+  color: white;
+}
+
+.topical-option-badge.incorrect {
+  background: #f56565;
+  color: white;
+}
+
+.topical-explanation {
+  margin-top: 15px;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  color: #000;
+}
+
+.topical-explanation h4 {
+  margin-bottom: 8px;
+  color: #2d3748;
+}
+
+.topical-explanation p {
+  color: #000;
+}
+
+.topical-summary-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f7fafc;
+}
+
+.summary-item {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.summary-item.correct {
+  color: #2f855a;
+}
+
+.summary-item.incorrect {
+  color: #c53030;
+}
+
+.summary-item.unanswered {
+  color: #4a5568;
+}
+
+.summary-item.score {
+  color: #2b6cb0;
+}
+
+@media (max-width: 1024px) {
+  .topical-summary-bar {
+    justify-content: space-between;
+  }
+}
+
+.results-paper-section h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-size: 1.3em;
+}
+
+.pdf-viewer-results {
+  width: 100%;
+  height: 600px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.pdf-viewer-results iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.btn {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+.btn:disabled {
+  background: #bdc3c7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);
+}
+
+@media (max-width: 1024px) {
+  .results-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .App {
+    padding: 0 12px 30px;
+  }
+
+  .app-container {
+    box-shadow: none;
+    background: transparent;
+    min-height: auto;
+    padding-bottom: 30px;
+    width: 100%;
+    margin: 0;
+  }
+
+  .app-header h1 {
+    font-size: 2em;
+  }
+  
+  .app-header p {
+    font-size: 1em;
+  }
+}

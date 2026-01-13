@@ -1,0 +1,393 @@
+{
+  "paperId": "chemistry-5070-topical-p1-organic-chemistry",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "Organic Chemistry",
+  "topic": "Organic Chemistry",
+  "totalQuestions": 22,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Which compound is an alkane?",
+      "options": {
+        "A": "C₂H₄",
+        "B": "C₃H₆",
+        "C": "C₄H₈",
+        "D": "C₅H₁₂"
+      },
+      "correctAnswer": "D",
+      "explanation": "Alkanes follow the general formula CₙH₂ₙ₊₂. C₅H₁₂ fits this pattern, whereas the others are unsaturated.",
+      "keyConcept": "Recognising homologous series",
+      "howToSolve": ["Compare molecular formulae with the alkane general formula", "Identify the saturated hydrocarbon"],
+      "topic": "Hydrocarbons",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Ethene can be converted to ethanol by which process?",
+      "options": {
+        "A": "Fermentation",
+        "B": "Hydration with steam",
+        "C": "Combustion",
+        "D": "Polymerisation"
+      },
+      "correctAnswer": "B",
+      "explanation": "Adding steam to ethene in the presence of a catalyst (hydration) produces ethanol.",
+      "keyConcept": "Addition reactions of alkenes",
+      "howToSolve": ["Recall major reactions of ethene", "Select the one forming alcohols"],
+      "topic": "Organic reactions",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "The monomer for poly(propene) is:",
+      "options": {
+        "A": "Ethene",
+        "B": "Propene",
+        "C": "Ethanol",
+        "D": "Propane"
+      },
+      "correctAnswer": "B",
+      "explanation": "Addition polymers are named after their monomers: poly(propene) is made from propene molecules.",
+      "keyConcept": "Addition polymerisation",
+      "howToSolve": ["Recall that the polymer name indicates the monomer", "Identify the alkene that polymerises"],
+      "topic": "Polymers",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Which reagent turns from orange to green when ethanol is warmed with it?",
+      "options": {
+        "A": "Limewater",
+        "B": "Acidified potassium dichromate(VI)",
+        "C": "Bromine water",
+        "D": "Universal indicator"
+      },
+      "correctAnswer": "B",
+      "explanation": "Acidified potassium dichromate(VI) oxidises ethanol to ethanoic acid with a colour change from orange to green.",
+      "keyConcept": "Tests for alcohols",
+      "howToSolve": ["Recall oxidation test reagents for primary alcohols", "Identify the characteristic colour change"],
+      "topic": "Organic analysis",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Complete combustion of a hydrocarbon produces:",
+      "options": {
+        "A": "Carbon and hydrogen",
+        "B": "Carbon monoxide and water",
+        "C": "Carbon dioxide and hydrogen",
+        "D": "Carbon dioxide and water"
+      },
+      "correctAnswer": "D",
+      "explanation": "Complete combustion of hydrocarbons yields CO₂ and H₂O.",
+      "keyConcept": "Combustion products",
+      "howToSolve": ["Remember products of complete combustion", "Reject incomplete combustion options"],
+      "topic": "Hydrocarbons",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "A compound decolourises bromine water and releases CO₂ when added to sodium carbonate solution. It contains:",
+      "options": {
+        "A": "C=C and -OH",
+        "B": "C=C and -COOH",
+        "C": "C–C and -CHO",
+        "D": "C≡C and -OH"
+      },
+      "correctAnswer": "B",
+      "explanation": "Decolourising bromine indicates a C=C bond; CO₂ with carbonate indicates a carboxylic acid group.",
+      "keyConcept": "Functional group tests",
+      "howToSolve": ["Match each test to the functional group it detects", "Select the option containing both features"],
+      "topic": "Organic analysis",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "Which test distinguishes propanal from propanoic acid?",
+      "options": {
+        "A": "Bromine water",
+        "B": "Sodium carbonate solution",
+        "C": "Acidified potassium dichromate(VI)",
+        "D": "Tollens' reagent"
+      },
+      "correctAnswer": "D",
+      "explanation": "Tollens' reagent gives a silver mirror with aldehydes (like propanal) but not with carboxylic acids.",
+      "keyConcept": "Differentiating aldehydes and acids",
+      "howToSolve": ["Recall classic tests for aldehydes", "Choose the reagent specific to aldehydes"],
+      "topic": "Organic analysis",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "A polymer containing the linkage -CO-NH- is best described as:",
+      "options": {
+        "A": "An ester linkage",
+        "B": "A peptide linkage",
+        "C": "A glycosidic linkage",
+        "D": "An ether linkage"
+      },
+      "correctAnswer": "B",
+      "explanation": "The -CO-NH- linkage is characteristic of peptide bonds found in proteins.",
+      "keyConcept": "Polymer linkages",
+      "howToSolve": ["Recognise structural units in condensation polymers", "Match the linkage to the correct polymer type"],
+      "topic": "Polymers",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Which pair of compounds belongs to the same homologous series?",
+      "options": {
+        "A": "CH₃CH₂CH₃ and CH₃CH₂CH₂OH",
+        "B": "CH₃CH₂OH and CH₃COOH",
+        "C": "CH₃CH₂CH₃ and CH₃CH₂CH₂CH₃",
+        "D": "CH₂=CH₂ and CH₃CH₂CHO"
+      },
+      "correctAnswer": "C",
+      "explanation": "Both compounds are alkanes differing by a CH₂ unit, fitting the same homologous series.",
+      "keyConcept": "Homologous series definition",
+      "howToSolve": ["Check for same functional group and general formula", "Identify members differing by CH₂"],
+      "topic": "Hydrocarbons",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Bromine water is used to test for:",
+      "options": {
+        "A": "Alcohol groups",
+        "B": "Carboxylic groups",
+        "C": "Carbon–carbon double bonds",
+        "D": "Ester linkages"
+      },
+      "correctAnswer": "C",
+      "explanation": "Bromine water is decolourised by addition across a carbon–carbon double bond, detecting unsaturation.",
+      "keyConcept": "Tests for unsaturation",
+      "howToSolve": ["Recall the qualitative test for alkenes", "Select the functional group that reacts with bromine water"],
+      "topic": "Organic analysis",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Halogenation of alkanes typically requires:",
+      "options": {
+        "A": "UV light",
+        "B": "High pressure",
+        "C": "Acid catalyst",
+        "D": "High temperature only"
+      },
+      "correctAnswer": "A",
+      "explanation": "Free-radical halogenation of alkanes is initiated by UV light.",
+      "keyConcept": "Conditions for alkane reactions",
+      "howToSolve": ["Recall that UV light generates radicals in halogenation", "Choose the correct condition"],
+      "topic": "Hydrocarbons",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "A compound A (C₄H₈) decolourises bromine water. Hydration gives B (C₄H₁₀O) which resists oxidation. Heating B with phosphoric acid produces C (C₄H₈) that can polymerise. Identify A, B, and C.",
+      "options": {
+        "A": "A = but-1-ene, B = butan-1-ol, C = but-2-ene",
+        "B": "A = but-2-ene, B = butan-2-ol, C = but-1-ene",
+        "C": "A = but-1-ene, B = butan-2-ol, C = but-2-ene",
+        "D": "A = but-2-ene, B = butan-1-ol, C = but-1-ene"
+      },
+      "correctAnswer": "B",
+      "explanation": "Hydration of but-2-ene gives secondary butan-2-ol, which is resistant to oxidation; dehydration regenerates but-1-ene.",
+      "keyConcept": "Reaction sequences of alkenes and alcohols",
+      "howToSolve": ["Track carbon skeleton and functional group changes", "Check which alcohol resists oxidation (secondary)"],
+      "topic": "Organic synthesis",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "Ethanol is oxidised to ethanoic acid using:",
+      "options": {
+        "A": "Acidified potassium dichromate(VI) under reflux",
+        "B": "Acidified potassium dichromate(VI) with distillation",
+        "C": "Bromine water at room temperature",
+        "D": "Sodium hydroxide with heating"
+      },
+      "correctAnswer": "A",
+      "explanation": "Full oxidation to the acid requires heating under reflux with an oxidising agent such as acidified dichromate.",
+      "keyConcept": "Oxidation conditions for alcohols",
+      "howToSolve": ["Differentiate between partial and complete oxidation conditions", "Select reflux with strong oxidant for carboxylic acid formation"],
+      "topic": "Organic reactions",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Which polymer is formed by addition polymerisation?",
+      "options": {
+        "A": "Nylon",
+        "B": "Polyester",
+        "C": "Poly(ethene)",
+        "D": "Protein"
+      },
+      "correctAnswer": "C",
+      "explanation": "Poly(ethene) is produced by addition polymerisation of ethene monomers; the others are condensation polymers.",
+      "keyConcept": "Types of polymerisation",
+      "howToSolve": ["Identify whether monomer has double bonds (addition) or two functional groups (condensation)", "Select the addition polymer"],
+      "topic": "Polymers",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "Which test confirms the presence of an alkene functional group?",
+      "options": {
+        "A": "Turns blue litmus red",
+        "B": "Produces CO₂ with carbonate",
+        "C": "Decolourises bromine water",
+        "D": "Forms a silver mirror with Tollens' reagent"
+      },
+      "correctAnswer": "C",
+      "explanation": "Alkenes rapidly decolourise bromine water via addition, a standard qualitative test for unsaturation.",
+      "keyConcept": "Qualitative tests for alkenes",
+      "howToSolve": ["Recall characteristic tests for C=C", "Select bromine water"],
+      "topic": "Organic analysis",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 16,
+      "questionText": "What is the general formula for alcohols?",
+      "options": {
+        "A": "CₙH₂ₙ",
+        "B": "CₙH₂ₙ₊₂",
+        "C": "CₙH₂ₙ₊₁OH",
+        "D": "CₙH₂ₙO₂"
+      },
+      "correctAnswer": "C",
+      "explanation": "Alcohols have the functional group –OH attached to an alkyl chain of formula CₙH₂ₙ₊₁.",
+      "keyConcept": "General formulae of homologous series",
+      "howToSolve": ["Recall the pattern for alcohols", "Select the option containing -OH"],
+      "topic": "Hydrocarbons",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 17,
+      "questionText": "Cracking long-chain hydrocarbons produces:",
+      "options": {
+        "A": "Only alkanes",
+        "B": "Only alkenes",
+        "C": "Shorter chain alkanes and alkenes",
+        "D": "Only hydrogen gas"
+      },
+      "correctAnswer": "C",
+      "explanation": "Cracking yields a mixture of shorter alkanes and alkenes to increase the supply of useful fuels and feedstocks.",
+      "keyConcept": "Cracking products",
+      "howToSolve": ["Understand the purpose of cracking", "Select the option mentioning both alkanes and alkenes"],
+      "topic": "Hydrocarbons",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 18,
+      "questionText": "Ester formation (esterification) requires:",
+      "options": {
+        "A": "An alcohol and an alkene",
+        "B": "An alcohol and a carboxylic acid",
+        "C": "An alkane and an alcohol",
+        "D": "An alkene and water"
+      },
+      "correctAnswer": "B",
+      "explanation": "Esters form via condensation of an alcohol with a carboxylic acid in the presence of an acid catalyst.",
+      "keyConcept": "Esterification reaction",
+      "howToSolve": ["Recall the functional groups combining to form esters", "Select the pairing that matches"],
+      "topic": "Organic reactions",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 19,
+      "questionText": "Which equation represents fermentation?",
+      "options": {
+        "A": "C₂H₄ + H₂O → C₂H₅OH",
+        "B": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+        "C": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
+        "D": "CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O"
+      },
+      "correctAnswer": "B",
+      "explanation": "Fermentation of glucose by yeast produces ethanol and carbon dioxide as shown in option B.",
+      "keyConcept": "Biological production of ethanol",
+      "howToSolve": ["Identify the reaction involving glucose forming ethanol and CO₂", "Recognise fermentation stoichiometry"],
+      "topic": "Organic reactions",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 20,
+      "questionText": "Polymerisation of ethene monomers forms:",
+      "options": {
+        "A": "Poly(propene)",
+        "B": "Poly(chloroethene)",
+        "C": "Poly(ethene)",
+        "D": "Nylon"
+      },
+      "correctAnswer": "C",
+      "explanation": "Ethene molecules add together to form poly(ethene).",
+      "keyConcept": "Naming polymers",
+      "howToSolve": ["Match the monomer name to the polymer", "Recognise that ethene forms poly(ethene)"],
+      "topic": "Polymers",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 21,
+      "questionText": "Which compound is a secondary alcohol?",
+      "options": {
+        "A": "CH₃CH₂OH",
+        "B": "CH₃CH(OH)CH₃",
+        "C": "(CH₃)₃COH",
+        "D": "CH₂=CHCH₂OH"
+      },
+      "correctAnswer": "B",
+      "explanation": "In CH₃CH(OH)CH₃ the carbon bearing the OH is attached to two other carbon atoms, making it secondary.",
+      "keyConcept": "Classifying alcohols",
+      "howToSolve": ["Count the number of carbon groups attached to the carbon bearing the hydroxyl", "Identify whether it is primary, secondary or tertiary"],
+      "topic": "Hydrocarbons",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 22,
+      "questionText": "Complete combustion of 0.1 mol of a hydrocarbon produces 0.3 mol CO₂ and 0.3 mol H₂O. What is the formula of the hydrocarbon?",
+      "options": {
+        "A": "CH₄",
+        "B": "C₂H₄",
+        "C": "C₂H₆",
+        "D": "C₃H₆"
+      },
+      "correctAnswer": "D",
+      "explanation": "0.3 mol CO₂ corresponds to 0.3 mol carbon; 0.3 mol H₂O corresponds to 0.6 mol H atoms. The C:H ratio is 1:2, giving C₃H₆ when scaled to 0.1 mol of hydrocarbon.",
+      "keyConcept": "Combustion analysis",
+      "howToSolve": ["Convert product amounts to moles of C and H", "Determine the simplest ratio and match to a hydrocarbon"],
+      "topic": "Organic analysis",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+

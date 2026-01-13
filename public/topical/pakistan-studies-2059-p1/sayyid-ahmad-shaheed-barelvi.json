@@ -1,0 +1,61 @@
+{
+  "paperId": "pakistan-studies-2059-p1-sayyid-ahmad-shaheed-barelvi",
+  "title": "Sayyid Ahmad Shaheed Barelvi - Theory Questions",
+  "subjectCode": "2059",
+  "subjectName": "Pakistan Studies",
+  "paperType": "p1",
+  "topic": "Sayyid Ahmad Shaheed Barelvi",
+  "questionType": "theory",
+  "totalQuestions": 3,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "What was the aim of the Jihad Movement?",
+      "marks": 4,
+      "totalMarks": 4,
+      "answerRows": 6,
+      "modelAnswer": "The main aim of the Jihad Movement was religious and political reform. Religiously, it sought to purify Islamic practices by removing un-Islamic customs (bid'ah) that had crept into the Muslim community. Politically, the aim was to resist the brutal oppression of the Sikhs in the Punjab and frontier regions. Ultimately, Sayyid Ahmad intended to establish an Islamic state based strictly on the principles of the Qur'an and Sunnah.",
+      "markingPoints": [
+        "To purify Islamic practices (remove bid'ah)",
+        "To resist the oppression/cruelty of the Sikh rulers",
+        "To establish an Islamic state based on Sharia law",
+        "To revive the spirit of Islam/Jihad among Muslims"
+      ],
+      "topic": "Sayyid Ahmad Shaheed Barelvi",
+      "subtopic": "Jihad Movement"
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Describe what happened at the Battle of Balakot in 1831.",
+      "marks": 4,
+      "totalMarks": 4,
+      "answerRows": 6,
+      "modelAnswer": "The Battle of Balakot took place in 1831 between the Mujahideen (Jihad Movement) forces led by Sayyid Ahmad Barelvi and the Sikh forces of Ranjit Singh. The Mujahideen forces suffered from betrayal by local Pathan chiefs, who passed information to the Sikhs. The Sikhs launched a surprise attack and the Mujahideen were heavily outnumbered and defeated. Both Sayyid Ahmad Barelvi and his chief follower, Shah Ismail, were martyred in the battle.",
+      "markingPoints": [
+        "Took place in 1831 between Mujahideen and Sikhs",
+        "Mujahideen were betrayed by local Pathan chiefs",
+        "The Mujahideen forces were heavily defeated",
+        "Sayyid Ahmad Barelvi and Shah Ismail were martyred"
+      ],
+      "topic": "Sayyid Ahmad Shaheed Barelvi",
+      "subtopic": "Battle of Balakot"
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "Explain the reasons for the failure of the Jihad Movement.",
+      "marks": 7,
+      "totalMarks": 7,
+      "answerRows": 10,
+      "modelAnswer": "The Jihad Movement failed due to a combination of internal and external factors. Firstly, the lack of financial and military resources meant the Mujahideen were poorly equipped compared to the Sikh army. Secondly, there was a crucial lack of local support and active betrayal by local Pathan chiefs, such as Yar Muhammad Khan, who were suspicious of the Mujahideen's reformist zeal and eventually informed the Sikhs of their movements. Thirdly, there was growing mistrust and indiscipline within the Mujahideen ranks due to disputes over tactics and leadership. Finally, the Sikh military strength under Ranjit Singh was formidable, leading to the decisive defeat at Balakot in 1831.",
+      "markingPoints": [
+        "Lack of Resources: Poor financial and military capacity compared to the Sikh army",
+        "Lack of Local Support/Betrayal: Local Pathan chiefs were suspicious of the movement and actively betrayed them (e.g., Yar Muhammad Khan)",
+        "Internal Disunity: Mistrust and disputes among the Mujahideen forces due to cultural differences or leadership issues",
+        "Sikh Military Strength: The Sikhs were too powerful and well-organised under Ranjit Singh"
+      ],
+      "topic": "Sayyid Ahmad Shaheed Barelvi",
+      "subtopic": "Failure of Jihad Movement"
+    }
+  ]
+}
+

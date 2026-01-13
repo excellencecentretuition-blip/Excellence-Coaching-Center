@@ -1,0 +1,170 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    Version 1.0.0 - Comprehensive Guide
+    Generated: January 2025
+================================================================================
+
+TABLE OF CONTENTS
+==================
+1. APPLICATION OVERVIEW
+2. SYSTEM ARCHITECTURE
+3. TECHNOLOGY STACK
+4. PROJECT STRUCTURE
+5. USER ROLES & PERMISSIONS
+6. ALL SUPPORTED SUBJECTS
+7. ALL COMPONENTS (DETAILED)
+8. ALL UTILITY FUNCTIONS
+9. DATABASE SCHEMA (COMPLETE)
+10. APPLICATION FLOWS & ROUTING
+11. FEATURES BREAKDOWN
+12. TEST SYSTEM (COMPLETE)
+13. CLASS MANAGEMENT SYSTEM
+14. AUTHENTICATION SYSTEM
+15. PAPER REVIEW SYSTEM
+16. TOPICAL QUESTIONS SYSTEM
+17. ENGLISH READING SYSTEM
+18. SESSION TRACKING
+19. UI/UX FEATURES
+20. SECURITY FEATURES
+21. CONFIGURATION
+22. SETUP INSTRUCTIONS
+23. FILE ORGANIZATION
+24. FUTURE ENHANCEMENTS
+
+================================================================================
+1. APPLICATION OVERVIEW
+================================================================================
+
+WHAT IS THIS APPLICATION?
+--------------------------
+Excellence Tuition Centre LMS is a comprehensive Learning Management System 
+designed specifically for Cambridge O-Level, IGCSE, and other board exam 
+preparation. It provides a complete platform for students to practice past 
+papers, take tests, and track their progress, while enabling teachers and 
+administrators to manage classes, create tests, and monitor student 
+performance.
+
+CORE PURPOSE:
+- Provide students with access to past papers and topical questions
+- Enable teachers to create and manage tests
+- Track student progress and performance
+- Support multiple examination boards and subjects
+- Offer role-based access control (Student, Teacher, Admin)
+- Provide real-time analytics and reporting
+
+VERSION INFORMATION:
+- Current Version: 1.0.0 (Stable Release)
+- Technology: React 18.2.0, Vite 5.2.0, Supabase
+- Database: PostgreSQL (via Supabase)
+- Build Tool: Vite
+- Package Manager: npm
+
+================================================================================
+2. SYSTEM ARCHITECTURE
+================================================================================
+
+ARCHITECTURE OVERVIEW:
+---------------------
+The application follows a modern single-page application (SPA) architecture:
+
+┌─────────────────────────────────────────────────────────────┐
+│                      CLIENT SIDE (React)                     │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  ┌──────────────┐    ┌──────────────┐    ┌──────────────┐ │
+│  │   App.jsx    │───▶│  Components  │───▶│    Utils     │ │
+│  │  (Router)    │    │  (UI Views)  │    │  (Functions) │ │
+│  └──────────────┘    └──────────────┘    └──────────────┘ │
+│         │                   │                   │          │
+│         └───────────────────┼───────────────────┘          │
+│                             │                               │
+│                    ┌─────────▼─────────┐                    │
+│                    │  AuthContext      │                    │
+│                    │  (State Mgmt)     │                    │
+│                    └─────────┬─────────┘                    │
+│                              │                               │
+└──────────────────────────────┼───────────────────────────────┘
+                               │
+                               ▼
+┌─────────────────────────────────────────────────────────────┐
+│                    SUPABASE BACKEND                         │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  ┌──────────────┐    ┌──────────────┐    ┌──────────────┐ │
+│  │   Auth       │    │  PostgreSQL  │    │  Storage     │ │
+│  │ (Login/Sign) │    │   Database   │    │   (PDFs)     │ │
+│  └──────────────┘    └──────────────┘    └──────────────┘ │
+│                                                             │
+│  Tables:                                                    │
+│  • auth.users          • user_profiles                     │
+│  • student_attempts     • tests                            │
+│  • test_questions      • test_attempts                     │
+│  • test_assignments    • test_approvals                    │
+│  • test_question_grades • classes                          │
+│  • class_teachers      • class_students                   │
+│  • class_subjects                                         │
+└─────────────────────────────────────────────────────────────┘
+
+DATA FLOW:
+----------
+1. User Authentication:
+   User → Login/Signup → Supabase Auth → AuthContext → Load Profile → Set Role
+
+2. Paper Taking:
+   Select Subject → Select Paper → Load PDF → Answer Questions → 
+   Submit → Calculate Results → Save to DB → Show Results
+
+3. Test System:
+   Teacher Creates Test → Assigns to Class/Student → Student Takes Test → 
+   Auto-Grade MCQ → Teacher Reviews Theory → Approve → Student Sees Results
+
+4. Session Tracking:
+   User Logs In → initSessionTracking() → Update Every 30s → 
+   Save to localStorage → On Logout: Save to Database
+
+================================================================================
+3. TECHNOLOGY STACK
+================================================================================
+
+FRONTEND:
+---------
+- React.js 18.2.0 - Component-based UI library
+- Vite 5.2.0 - Build tool and development server
+- React Context API - Global state management
+- React Hooks (useState, useEffect, useRef, useMemo, useCallback)
+- CSS3 - Styling with component-specific CSS files
+
+BACKEND:
+--------
+- Supabase - Backend-as-a-Service
+  - Authentication: Email/Password with email verification
+  - Database: PostgreSQL with Row Level Security (RLS)
+  - Real-time subscriptions (for future features)
+  - Storage: File storage for PDFs (future)
+
+DATABASE:
+---------
+- PostgreSQL (via Supabase)
+- Row Level Security (RLS) policies for data access control
+- JSONB columns for flexible data storage
+- UUID primary keys
+- Timestamp tracking (created_at, updated_at)
+
+DEPENDENCIES:
+-------------
+Production:
+- react: ^18.2.0
+- react-dom: ^18.2.0
+- @supabase/supabase-js: ^2.78.0
+
+Development:
+- vite: ^5.2.0
+- @vitejs/plugin-react: ^4.2.1
+- eslint: ^8.57.0
+- @types/react: ^18.2.66
+- @types/react-dom: ^18.2.22
+
+================================================================================
+END OF PART 1
+================================================================================
+

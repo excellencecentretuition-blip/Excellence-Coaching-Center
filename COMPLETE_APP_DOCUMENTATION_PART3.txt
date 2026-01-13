@@ -1,0 +1,316 @@
+================================================================================
+    EXCELLENCE TUITION CENTRE LMS - COMPLETE APPLICATION DOCUMENTATION
+    PART 3: SUBJECTS & COMPONENTS
+================================================================================
+
+6. ALL SUPPORTED SUBJECTS
+================================================================================
+
+CAMBRIDGE O-LEVEL SUBJECTS:
+----------------------------
+1. English 1123
+   - Special interface with reading comprehension
+   - Semantic matching for answers
+   - Passage-based questions
+   - Papers: Available in passages-database.json
+
+2. Chemistry 5070
+   - MCQ Papers (40 questions)
+   - Papers: 2018-2025 (Summer & Winter)
+   - Topical questions available
+   - Paper types: Past Papers, Topical Papers
+
+3. Physics 5054
+   - Paper 1 (MCQ) - 40 questions
+   - Paper 2 (Theory) - Placeholder
+   - Papers: 2018-2025 (Summer & Winter)
+
+4. Economics 2281
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+5. Accounting 7707
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+6. Add-Maths 4037
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+7. Biology 5090
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+8. Computer Science 2210
+   - Paper 1/Paper 2 structure
+   - Papers: Summer 2025 available
+   - MCQ format
+
+CAMBRIDGE IGCSE SUBJECTS:
+--------------------------
+9. Accounting 0452
+   - Paper 1/Paper 2 structure
+   - MCQ format
+
+10. Biology 0610
+    - Paper 1/Paper 2 structure
+    - MCQ format
+
+11. Economics 0455
+    - Paper 1/Paper 2 structure
+    - MCQ format
+
+12. Physics 0625
+    - Paper 1/Paper 2 structure
+    - MCQ format
+
+13. Computer Science 0478
+    - Paper 1/Paper 2 structure
+    - MCQ format
+
+OTHER BOARDS:
+-------------
+14. Pakistan Studies 2059 (O-Level)
+    - Paper 1 (Theory questions)
+    - Topical questions available
+    - Topics: Shah Waliullah, Haji Shariatullah, Sayyid Ahmad Shaheed Barelvi
+
+15. Sindh Board X
+    - English 402 (Paper 1)
+    - Physics SBPX-501 (Paper 1)
+    - Topical questions available
+
+BOARD STRUCTURE:
+----------------
+- Cambridge O-Level
+- Cambridge IGCSE
+- Cambridge A-Level (placeholder)
+- Sindh Board IX
+- Sindh Board X
+- Sindh Board XI
+- AKUEB IX
+- AKUEB X
+- AKUEB XI
+- AKUEB XII
+
+================================================================================
+7. ALL COMPONENTS (DETAILED)
+================================================================================
+
+AUTHENTICATION COMPONENTS:
+--------------------------
+1. Login.jsx
+   Purpose: User authentication
+   Features:
+   - Email/password login
+   - "Remember Me" functionality (saves email to localStorage)
+   - Link to signup
+   - Link to password reset
+   - Error handling
+   - Loading states
+
+2. Signup.jsx
+   Purpose: New user registration
+   Features:
+   - Full name input
+   - Email input
+   - Password input
+   - Confirm password
+   - Role selection (Student, Teacher, Admin)
+   - Email validation
+   - Password strength check
+   - Creates user in Supabase Auth
+   - Creates profile in user_profiles table
+   - Sets approval_status to 'pending' for students
+
+3. ResetPassword.jsx
+   Purpose: Password reset functionality
+   Features:
+   - Email input
+   - Sends reset link via Supabase
+   - Confirmation message
+
+4. AuthContext.jsx (Context)
+   Purpose: Global authentication state
+   Features:
+   - User session management
+   - Role loading
+   - Profile loading
+   - Login/logout functions
+   - Signup function
+   - Password reset function
+   - Auto-loads session on app start
+   - Listens for auth state changes
+
+DASHBOARD COMPONENTS:
+---------------------
+5. SubjectSelector.jsx
+   Purpose: Subject selection for students
+   Features:
+   - Dropdown menu for subjects (filtered by board)
+   - Dashboard statistics display:
+     * Total Attempts
+     * Average Score
+     * Completed Papers
+     * Study Time (hrs & min)
+     * System Usage Time (hrs & min)
+   - Auto-refreshing stats (every 5 seconds)
+   - "View My Tests" button
+   - Board display
+   - Back to board selector
+
+6. TeacherDashboard.jsx
+   Purpose: Teacher analytics dashboard
+   Features:
+   - Class statistics:
+     * Total Students (assigned)
+     * Total Attempts
+     * Average Score
+     * Active Students (last 7 days)
+   - Recent Attempts list (with student names)
+   - All Students list
+   - Auto-refreshing (every 10 seconds)
+   - Links to Test Management
+   - Links to Class Management
+   - Links to User Approval
+
+7. AdminDashboard.jsx
+   Purpose: System administration
+   Features:
+   - Platform-wide statistics:
+     * Total Users
+     * Total Students/Teachers/Admins
+     * Total Attempts
+     * Average Score
+   - User Management link
+   - System Health link
+   - Recent Activity monitoring
+   - All admin features access
+
+8. BoardSelector.jsx
+   Purpose: Board selection (for students)
+   Features:
+   - List of available boards
+   - Board icons and descriptions
+   - Saves board preference to localStorage
+   - Navigates to subject selector
+
+PAPER REVIEW COMPONENTS:
+------------------------
+9. PaperSelector.jsx
+   Purpose: Paper selection interface
+   Features:
+   - Lists available papers for selected subject
+   - Paper type filtering (Paper 1/Paper 2)
+   - Year and session display
+   - Paper selection
+   - Back navigation
+
+10. PaperReview.jsx
+    Purpose: MCQ paper interface
+    Features:
+    - PDF viewer (question paper) - left panel
+    - Answer sheet (40 questions) - right panel
+    - Resizable panels (drag to resize)
+    - Radio button selection for each question
+    - Question navigation
+    - Submit button
+    - Clear answers button
+    - Time tracking (start time recorded)
+    - Auto-saves answers (localStorage)
+
+11. Results.jsx
+    Purpose: Display results after submission
+    Features:
+    - Score summary:
+      * Correct answers count
+      * Incorrect answers count
+      * Unanswered count
+      * Percentage score
+    - Question-by-question review
+    - Expandable explanations
+    - Color-coded results (green=correct, red=incorrect, gray=unanswered)
+    - Retake option
+    - Back to papers option
+    - Saves attempt to database
+
+12. PhysicsPaperTypeSelector.jsx
+    Purpose: Paper type selection for Physics
+    Features:
+    - Paper 1 (MCQ) option
+    - Paper 2 (Theory) option - placeholder
+    - Back navigation
+
+13. ChemistryPaperTypeSelector.jsx
+    Purpose: Paper type selection for Chemistry
+    Features:
+    - Past Papers option
+    - Topical Papers option
+    - Paper 1/Paper 2/Paper 4 selection
+    - Back navigation
+
+14. TopicalPaperSelector.jsx
+    Purpose: Topical paper selection
+    Features:
+    - Lists available topical papers
+    - Topic-based organization
+    - Paper selection
+    - Back navigation
+
+15. TopicalPaperReview.jsx
+    Purpose: Topical paper review interface
+    Features:
+    - Displays topical questions
+    - MCQ question handling
+    - Theory question handling
+    - Answer input
+    - Submit functionality
+
+16. TheoryQuestionReview.jsx
+    Purpose: Theory question review interface
+    Features:
+    - Text input for theory answers
+    - Question number and marks display
+    - Model answer display (after submission)
+    - Marking points display
+    - Teacher feedback display (if available)
+
+17. PastPaperReview.jsx
+    Purpose: Past paper review (legacy)
+    Features:
+    - Similar to PaperReview but for past papers
+
+ENGLISH COMPONENTS:
+-------------------
+18. EnglishWelcome.jsx
+    Purpose: English subject welcome screen
+    Features:
+    - Passage selection
+    - Passage descriptions
+    - Start reading button
+    - Back navigation
+
+19. EnglishReading.jsx
+    Purpose: English reading comprehension interface
+    Features:
+    - Passage display
+    - Question display
+    - Answer input (text fields)
+    - Submit button
+    - Time tracking
+    - Auto-saves answers
+
+20. EnglishResults.jsx
+    Purpose: English results display
+    Features:
+    - Score summary
+    - Question-by-question review
+    - User answers vs correct answers
+    - Semantic matching results
+    - Examiner-style feedback
+    - Saves attempt to database
+
+================================================================================
+END OF PART 3
+================================================================================
+

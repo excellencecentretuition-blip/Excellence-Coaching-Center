@@ -1,0 +1,162 @@
+{
+  "paperId": "parts-of-speech",
+  "title": "Parts of Speech & Usage",
+  "subjectCode": "402",
+  "subjectName": "English Grammar",
+  "paperType": "MCQ",
+  "topic": "Parts of Speech",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "He is sitting ______ the desk.",
+      "options": { "a": "on", "b": "at", "c": "in", "d": "to" },
+      "correctAnswer": "B",
+      "explanation": "'At' is the correct preposition to describe being present at a specific working location, such as a desk.",
+      "subtopic": "Prepositions of Place",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "They ran quickly ______ caught the bus.",
+      "options": { "a": "but", "b": "so", "c": "for", "d": "or" },
+      "correctAnswer": "B",
+      "explanation": "'So' is a coordinating conjunction that indicates a result or consequence (running quickly resulted in catching the bus).",
+      "subtopic": "Coordinating Conjunctions (Result)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "The meeting was cancelled ______ the rain.",
+      "options": { "a": "because", "b": "since", "c": "due to", "d": "although" },
+      "correctAnswer": "C",
+      "explanation": "'Due to' is a compound preposition (or prepositional phrase) used before a noun (the rain) to show cause.",
+      "subtopic": "Compound Prepositions",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Identify the word that functions as an Adverb in the sentence: 'The old man walked very slowly.'",
+      "options": { "a": "old", "b": "walked", "c": "very", "d": "man" },
+      "correctAnswer": "C",
+      "explanation": "'Very' is an adverb of degree; it modifies the adverb 'slowly'.",
+      "subtopic": "Adverbs of Degree",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "She is not only intelligent ______ also hardworking.",
+      "options": { "a": "but", "b": "and", "c": "or", "d": "but also" },
+      "correctAnswer": "D",
+      "explanation": "'Not only... but also' is a correlative conjunction used to join two equally important elements.",
+      "subtopic": "Correlative Conjunctions",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "We waited for him ______ 9 o'clock.",
+      "options": { "a": "since", "b": "from", "c": "until", "d": "at" },
+      "correctAnswer": "C",
+      "explanation": "'Until' is the correct preposition to mean 'up to the time of'.",
+      "subtopic": "Prepositions of Time",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "______ he was ill, he attended the class.",
+      "options": { "a": "Because", "b": "Though", "c": "Since", "d": "As" },
+      "correctAnswer": "B",
+      "explanation": "'Though' is a subordinating conjunction introducing a clause that expresses a contrast or concession.",
+      "subtopic": "Subordinating Conjunctions (Concession)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "He is junior ______ me in the office.",
+      "options": { "a": "than", "b": "to", "c": "from", "d": "with" },
+      "correctAnswer": "B",
+      "explanation": "Adjectives ending in '-ior' (junior, senior, inferior, etc.) are always followed by the preposition 'to', not 'than'.",
+      "subtopic": "Fixed Prepositional Phrases",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Which sentence contains a conjunction that links two independent clauses?",
+      "options": { "a": "He left because he was tired.", "b": "He left, but he came back quickly.", "c": "He left after he finished his work.", "d": "He left the office quickly." },
+      "correctAnswer": "B",
+      "explanation": "'But' is a coordinating conjunction, and the sentence has two independent clauses separated by a comma: 'He left' and 'he came back quickly.'",
+      "subtopic": "Coordinating Conjunctions (Compound Sentence)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "The word 'fast' in 'He runs fast' is an example of a/an:",
+      "options": { "a": "Adjective", "b": "Noun", "c": "Adverb", "d": "Conjunction" },
+      "correctAnswer": "C",
+      "explanation": "Here, 'fast' modifies the verb 'runs', telling how he runs, thus functioning as an adverb. It is one of the few adverbs that does not end in '-ly'.",
+      "subtopic": "Adverb Identification",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "I am looking forward ______ meeting you.",
+      "options": { "a": "to", "b": "for", "c": "at", "d": "with" },
+      "correctAnswer": "A",
+      "explanation": "'Looking forward to' is a fixed phrasal verb/expression where 'to' is a preposition, followed by a gerund ('meeting').",
+      "subtopic": "Fixed Phrasal Verbs/Prepositions",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "The building is taller ______ the tower.",
+      "options": { "a": "than", "b": "then", "c": "to", "d": "as" },
+      "correctAnswer": "A",
+      "explanation": "'Than' is used to introduce the second element in a comparison of inequality.",
+      "subtopic": "Comparison (Adjectives/Adverbs)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "The lights went out ______ we were watching a movie.",
+      "options": { "a": "after", "b": "while", "c": "as soon as", "d": "unless" },
+      "correctAnswer": "B",
+      "explanation": "'While' is a subordinating conjunction indicating that one action (lights going out) happened during the period of another ongoing action (watching a movie).",
+      "subtopic": "Subordinating Conjunctions (Time)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "He insisted ______ paying the bill himself.",
+      "options": { "a": "in", "b": "on", "c": "with", "d": "at" },
+      "correctAnswer": "B",
+      "explanation": "'Insist' is commonly followed by the preposition 'on'.",
+      "subtopic": "Fixed Prepositional Phrases",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "She is poor, ______ honest.",
+      "options": { "a": "and", "b": "or", "c": "but", "d": "so" },
+      "correctAnswer": "C",
+      "explanation": "'But' is a coordinating conjunction used to join two contrasting ideas.",
+      "subtopic": "Coordinating Conjunctions (Contrast)",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}
+

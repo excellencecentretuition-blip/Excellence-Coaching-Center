@@ -1,0 +1,108 @@
+{
+  "paperId": "pakistan-studies-2059-p1-history-of-pakistan",
+  "title": "History of Pakistan - Theory Questions",
+  "subjectCode": "2059",
+  "subjectName": "Pakistan Studies",
+  "paperType": "p1",
+  "topic": "History of Pakistan",
+  "questionType": "theory",
+  "totalQuestions": 5,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Explain the role of the All India Muslim League in the creation of Pakistan. (10 marks)",
+      "marks": 10,
+      "totalMarks": 10,
+      "answerRows": 8,
+      "modelAnswer": "The All India Muslim League played a crucial role in the creation of Pakistan. Founded in 1906, it became the main political party representing Muslim interests in British India. Under the leadership of Muhammad Ali Jinnah, the League demanded a separate homeland for Muslims through the Lahore Resolution of 1940. The League mobilized Muslim support across India, participated in elections, and negotiated with the British government and the Indian National Congress. Its persistent efforts and political strategy eventually led to the partition of India and the creation of Pakistan in 1947.",
+      "markingPoints": [
+        "Mention the founding of the Muslim League in 1906",
+        "Explain its role as the representative of Muslim interests",
+        "Describe the leadership of Muhammad Ali Jinnah",
+        "Explain the Lahore Resolution of 1940",
+        "Describe the mobilization of Muslim support",
+        "Explain the negotiations with British and Congress",
+        "Link to the eventual creation of Pakistan in 1947"
+      ],
+      "topic": "History of Pakistan",
+      "subtopic": "Muslim League and Independence Movement"
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "Describe the main features of the Government of India Act 1935 and explain its impact on the Pakistan Movement. (10 marks)",
+      "marks": 10,
+      "totalMarks": 10,
+      "answerRows": 8,
+      "modelAnswer": "The Government of India Act 1935 introduced provincial autonomy and a federal structure for India. It provided for elected provincial governments with limited powers, while defense and foreign affairs remained with the British. The Act also introduced separate electorates for Muslims. This Act had significant impact on the Pakistan Movement as it allowed Muslims to gain political experience in provinces where they were in majority, particularly in Punjab, Bengal, and Sindh. However, the Act's federal provisions were never fully implemented, which strengthened the demand for a separate Muslim state.",
+      "markingPoints": [
+        "Describe provincial autonomy",
+        "Explain the federal structure",
+        "Mention separate electorates",
+        "Explain how it gave Muslims political experience",
+        "Describe its impact on Muslim-majority provinces",
+        "Explain why federal provisions were not implemented",
+        "Link to strengthening demand for Pakistan"
+      ],
+      "topic": "History of Pakistan",
+      "subtopic": "Constitutional Developments"
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "What were the main causes of the War of Independence 1857? (10 marks)",
+      "marks": 10,
+      "totalMarks": 10,
+      "answerRows": 8,
+      "modelAnswer": "The War of Independence of 1857 was caused by several factors. Economic grievances included the introduction of new land revenue systems that hurt peasants and zamindars. Religious concerns arose from the introduction of new rifles with cartridges greased with animal fat, which offended both Hindu and Muslim soldiers. Political factors included the Doctrine of Lapse which annexed princely states. Social factors included the spread of Western education and Christian missionaries. The immediate trigger was the mutiny of Indian soldiers (sepoys) in Meerut, which spread across northern India.",
+      "markingPoints": [
+        "Economic grievances (land revenue)",
+        "Religious concerns (cartridge issue)",
+        "Political factors (Doctrine of Lapse)",
+        "Social factors (Western education, missionaries)",
+        "Role of sepoys",
+        "Spread of the mutiny",
+        "Geographical extent"
+      ],
+      "topic": "History of Pakistan",
+      "subtopic": "War of Independence 1857"
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Explain the importance of the Khilafat Movement in the Pakistan Movement. (10 marks)",
+      "marks": 10,
+      "totalMarks": 10,
+      "answerRows": 8,
+      "modelAnswer": "The Khilafat Movement (1919-1924) was important for the Pakistan Movement in several ways. It brought together Muslims from different regions of India to work for a common cause - protecting the Ottoman Caliphate. The movement created political awareness among Muslims and demonstrated their ability to organize mass movements. It also led to cooperation between the Khilafat leaders and the Indian National Congress, though this cooperation later broke down. The failure of the movement and the abolition of the Caliphate disillusioned many Muslims and made them realize that they needed to focus on their own political rights in India, which eventually contributed to the demand for Pakistan.",
+      "markingPoints": [
+        "Explain the purpose of the Khilafat Movement",
+        "Describe Muslim unity across regions",
+        "Explain political awareness creation",
+        "Describe cooperation with Congress",
+        "Explain the failure and its impact",
+        "Link to realization of need for separate political identity",
+        "Connection to Pakistan Movement"
+      ],
+      "topic": "History of Pakistan",
+      "subtopic": "Khilafat Movement"
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "Describe the main features of Pakistan's foreign policy during the early years (1947-1960). (10 marks)",
+      "marks": 10,
+      "totalMarks": 10,
+      "answerRows": 8,
+      "modelAnswer": "Pakistan's foreign policy during 1947-1960 was characterized by several key features. Pakistan joined the Commonwealth and maintained close ties with Britain. It developed strong relations with the United States, joining SEATO and CENTO as part of the Cold War alliance system. Pakistan also maintained Islamic solidarity, being a founding member of the Organization of Islamic Cooperation. Relations with India were strained due to the Kashmir dispute. Pakistan also developed relations with China and maintained a policy of non-alignment with some Western leanings. The policy was largely defensive, focusing on security concerns and economic development.",
+      "markingPoints": [
+        "Commonwealth membership",
+        "US relations and alliances (SEATO, CENTO)",
+        "Islamic solidarity",
+        "Kashmir dispute with India",
+        "Relations with China",
+        "Non-alignment with Western leanings",
+        "Focus on security and development"
+      ],
+      "topic": "History of Pakistan",
+      "subtopic": "Foreign Policy"
+    }
+  ]
+}
+

@@ -1,0 +1,237 @@
+{
+  "paperId": "sound",
+  "title": "Sound and its Characteristics",
+  "subjectCode": "SBPX-501",
+  "subjectName": "Physics",
+  "paperType": "MCQ",
+  "topic": "Sound",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "Sound waves are categorized as which type of wave, based on their propagation method?",
+      "options": {
+        "a": "Transverse, non-mechanical",
+        "b": "Longitudinal, electromagnetic",
+        "c": "Transverse, mechanical",
+        "d": "Longitudinal, mechanical"
+      },
+      "correctAnswer": "D",
+      "explanation": "Sound waves require a medium (mechanical) and involve the particles oscillating parallel to the direction of wave travel (longitudinal).",
+      "subtopic": "Nature of Sound Waves (Theory)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "In which medium does sound generally travel the fastest at room temperature?",
+      "options": {
+        "a": "Vacuum",
+        "b": "Air",
+        "c": "Water",
+        "d": "Steel"
+      },
+      "correctAnswer": "D",
+      "explanation": "Sound travels fastest in solids (like steel) because their particles are held tightly together, allowing vibrations to be transmitted most efficiently.",
+      "subtopic": "Speed of Sound in Media (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "The characteristic of sound that allows a distinction between two sounds of the same frequency and amplitude is called:",
+      "options": {
+        "a": "Loudness",
+        "b": "Pitch",
+        "c": "Timbre (Quality)",
+        "d": "Intensity"
+      },
+      "correctAnswer": "C",
+      "explanation": "Timbre or Quality (related to the waveform) is what distinguishes sounds made by different musical instruments, even when they play the same note (frequency) at the same volume (loudness/amplitude).",
+      "subtopic": "Quality/Timbre (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "The human ear can generally detect sound frequencies ranging from:",
+      "options": {
+        "a": "$0 \\text{ Hz}$ to $2000 \\text{ Hz}$",
+        "b": "$20 \\text{ Hz}$ to $20,000 \\text{ Hz}$",
+        "c": "$200 \\text{ Hz}$ to $200,000 \\text{ Hz}$",
+        "d": "$20 \\text{ Hz}$ to $2000 \\text{ Hz}$"
+      },
+      "correctAnswer": "B",
+      "explanation": "The audible range for healthy human hearing is typically from $20 \\text{ Hz}$ (infrasound boundary) to $20,000 \\text{ Hz}$ (ultrasound boundary).",
+      "subtopic": "Frequency Range (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "If a sound source emits $1.0 \\times 10^{-8} \\text{ W}$ of power uniformly over an area of $0.01 \\text{ m}^2$, what is the sound intensity ($I$)?",
+      "options": {
+        "a": "$1.0 \\times 10^{-10} \\text{ W/m}^2$",
+        "b": "$1.0 \\times 10^{-6} \\text{ W/m}^2$",
+        "c": "$1.0 \\times 10^{-8} \\text{ W/m}^2$",
+        "d": "$1.0 \\times 10^{-4} \\text{ W/m}^2$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Intensity $I = \\text{Power} / \\text{Area}$. $I = (1.0 \\times 10^{-8} \\text{ W}) / (1.0 \\times 10^{-2} \\text{ m}^2) = 1.0 \\times 10^{-6} \\text{ W/m}^2$.",
+      "subtopic": "Sound Intensity Calculation (Numerical)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "The characteristic of sound determined primarily by its frequency is:",
+      "options": {
+        "a": "Loudness",
+        "b": "Intensity",
+        "c": "Pitch",
+        "d": "Quality"
+      },
+      "correctAnswer": "C",
+      "explanation": "Pitch is the perception of how high or low a sound is, and it is directly related to the frequency of the sound wave.",
+      "subtopic": "Pitch/Frequency (Theory)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "The reflection of sound from a surface that returns to the listener shortly after the original sound is called an:",
+      "options": {
+        "a": "Refraction",
+        "b": "Diffraction",
+        "c": "Echo",
+        "d": "Reverberation"
+      },
+      "correctAnswer": "C",
+      "explanation": "An echo is a distinct sound produced by the reflection of sound waves from a rigid boundary.",
+      "subtopic": "Reflection of Sound/Echo (Theory)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "If the speed of sound in air is $340 \\text{ m/s}$ and a person hears an echo $2.0 \\text{ seconds}$ after shouting, how far away is the reflecting surface?",
+      "options": {
+        "a": "$170 \\text{ m}$",
+        "b": "$340 \\text{ m}$",
+        "c": "$680 \\text{ m}$",
+        "d": "$480 \\text{ m}$"
+      },
+      "correctAnswer": "B",
+      "explanation": "The sound travels to the wall and back, covering $2d$. Distance $d = (v \\times t) / 2$. $d = (340 \\text{ m/s} \\times 2.0 \\text{ s}) / 2 = 340 \\text{ m}$.",
+      "subtopic": "Echo Distance Calculation (Numerical)",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "The loudness of sound is a subjective measure that depends on the intensity of sound and the sensitivity of the ear, and is measured in which unit?",
+      "options": {
+        "a": "Hertz (Hz)",
+        "b": "Watt per square meter (W/m$^2$)",
+        "c": "Decibel (dB)",
+        "d": "Joule (J)"
+      },
+      "correctAnswer": "C",
+      "explanation": "The intensity level or loudness is commonly measured in the unit Bel or its commonly used sub-unit, the Decibel (dB).",
+      "subtopic": "Loudness Unit (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "The speed of sound in air increases with an increase in:",
+      "options": {
+        "a": "Pressure (at constant temperature)",
+        "b": "Density",
+        "c": "Frequency",
+        "d": "Temperature"
+      },
+      "correctAnswer": "D",
+      "explanation": "The speed of sound in gases is approximately proportional to the square root of the absolute temperature ($v \\propto \\sqrt{T}$). Higher temperature means faster particle movement and transmission of vibrations.",
+      "subtopic": "Speed of Sound and Temperature (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "Which sound waves are used in medical imaging (Sonography) to detect internal body structures?",
+      "options": {
+        "a": "Infrasound",
+        "b": "Audible sound",
+        "c": "Ultrasound",
+        "d": "Shock waves"
+      },
+      "correctAnswer": "C",
+      "explanation": "Ultrasound refers to sound waves with frequencies above the human hearing limit ($>20,000 \\text{ Hz}$), which can be used to generate images via reflection.",
+      "subtopic": "Application of Ultrasound (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "If the intensity of sound ($I$) is $10^{-6} \\text{ W/m}^2$, and the threshold intensity ($I_0$) is $10^{-12} \\text{ W/m}^2$, what is the Intensity Level ($\\beta$) in Decibels (dB)? (Formula: $\\beta = 10 \\log (I/I_0)$)",
+      "options": {
+        "a": "$60 \\text{ dB}$",
+        "b": "$6 \\text{ dB}$",
+        "c": "$120 \\text{ dB}$",
+        "d": "$600 \\text{ dB}$"
+      },
+      "correctAnswer": "A",
+      "explanation": "$\\beta = 10 \\log (10^{-6} / 10^{-12}) = 10 \\log (10^{6}) = 10 \\times 6 = 60 \\text{ dB}$.",
+      "subtopic": "Intensity Level Calculation (Numerical/Formula)",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "The difference between musical sound and noise is primarily due to:",
+      "options": {
+        "a": "Frequency of the sound source.",
+        "b": "Amplitude of the sound source.",
+        "c": "Regularity and pattern of the sound waves.",
+        "d": "Medium of propagation."
+      },
+      "correctAnswer": "C",
+      "explanation": "Musical sound has a regular, periodic waveform, while noise has an irregular, non-periodic waveform.",
+      "subtopic": "Musical Sound vs Noise (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Which statement correctly describes a longitudinal wave?",
+      "options": {
+        "a": "Particles move perpendicular to the wave direction.",
+        "b": "It can only travel in a vacuum.",
+        "c": "Energy is transferred by compressions and rarefactions.",
+        "d": "It travels faster in gases than in solids."
+      },
+      "correctAnswer": "C",
+      "explanation": "Longitudinal waves, like sound, are characterized by regions of high pressure (compressions) and low pressure (rarefactions).",
+      "subtopic": "Longitudinal Wave Characteristics (Theory)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "If a lightning strike occurs $1700 \\text{ m}$ away, and the thunder is heard $5.0 \\text{ s}$ later, what is the average speed of sound in air?",
+      "options": {
+        "a": "$170 \\text{ m/s}$",
+        "b": "$340 \\text{ m/s}$",
+        "c": "$500 \\text{ m/s}$",
+        "d": "$850 \\text{ m/s}$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Speed $v = \\text{Distance} / \\text{Time}$. $v = 1700 \\text{ m} / 5.0 \\text{ s} = 340 \\text{ m/s}$.",
+      "subtopic": "Speed of Sound Calculation (Numerical)",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+

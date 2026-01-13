@@ -1,0 +1,237 @@
+{
+  "paperId": "shm-waves",
+  "title": "Simple Harmonic Motion and Waves",
+  "subjectCode": "SBPX-501",
+  "subjectName": "Physics",
+  "paperType": "MCQ",
+  "topic": "Simple Harmonic Motion (SHM) and Waves",
+  "totalQuestions": 15,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "What is the defining characteristic of a system executing Simple Harmonic Motion (SHM)?",
+      "options": {
+        "a": "The velocity is always constant.",
+        "b": "The acceleration is directed away from the mean position.",
+        "c": "The restoring force is directly proportional to the displacement from the mean position.",
+        "d": "The time period is dependent on the amplitude."
+      },
+      "correctAnswer": "C",
+      "explanation": "SHM is characterized by the restoring force (and thus acceleration) being directly proportional to the displacement ($F \\propto -x$) and always directed towards the mean position.",
+      "subtopic": "SHM Definition and Restoring Force (Theory)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "The time period ($T$) of a simple pendulum is given by which formula?",
+      "options": {
+        "a": "$T = 2\\\\pi \\\\sqrt{\\\\frac{g}{l}}$",
+        "b": "$T = 2\\\\pi \\\\sqrt{\\\\frac{m}{k}}$",
+        "c": "$T = 2\\\\pi \\\\sqrt{\\\\frac{l}{g}}$",
+        "d": "$T = \\\\frac{1}{f}$"
+      },
+      "correctAnswer": "C",
+      "explanation": "The formula for the time period of a simple pendulum is $T = 2\\\\pi \\\\sqrt{\\\\frac{l}{g}}$, where $l$ is the length and $g$ is the acceleration due to gravity.",
+      "subtopic": "Simple Pendulum Formula",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "If the length of a simple pendulum is doubled, its time period will change by a factor of:",
+      "options": {
+        "a": "2",
+        "b": "$\\\\sqrt{2}$",
+        "c": "$1/2$",
+        "d": "$1/\\\\sqrt{2}$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Since $T \\\\propto \\\\sqrt{l}$, doubling the length means the new period is $T' \\\\propto \\\\sqrt{2l} = \\\\sqrt{2} \\\\times \\\\sqrt{l}$, so the period increases by a factor of $\\\\sqrt{2}$.",
+      "subtopic": "Pendulum Time Period (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "A wave has a frequency ($f$) of $5.0 \\\\text{ Hz}$ and a wavelength ($\\\\lambda$) of $2.0 \\\\text{ m}$. What is the speed ($v$) of the wave?",
+      "options": {
+        "a": "$2.5 \\\\text{ m/s}$",
+        "b": "$10.0 \\\\text{ m/s}$",
+        "c": "$0.4 \\\\text{ m/s}$",
+        "d": "$7.0 \\\\text{ m/s}$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Use the wave equation $v = f\\\\lambda$. $v = (5.0 \\\\text{ Hz}) \\\\times (2.0 \\\\text{ m}) = 10.0 \\\\text{ m/s}$.",
+      "subtopic": "Wave Speed Calculation (Numerical)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "The maximum displacement of a particle from its mean position during wave propagation is called:",
+      "options": {
+        "a": "Wavelength",
+        "b": "Frequency",
+        "c": "Amplitude",
+        "d": "Time Period"
+      },
+      "correctAnswer": "C",
+      "explanation": "Amplitude is the largest displacement of a particle from its equilibrium position.",
+      "subtopic": "Wave Terminology (Theory)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "Which equation correctly relates wave speed ($v$), frequency ($f$), and wavelength ($\\\\lambda$)?",
+      "options": {
+        "a": "$f = v\\\\lambda$",
+        "b": "$v = f/\\\\lambda$",
+        "c": "$v = f\\\\lambda$",
+        "d": "$v = T\\\\lambda$"
+      },
+      "correctAnswer": "C",
+      "explanation": "The fundamental wave equation is $v = f\\\\lambda$ (speed equals frequency times wavelength).",
+      "subtopic": "Wave Equation Formula",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "If a pendulum completes 20 oscillations in $40 \\\\text{ seconds}$, what is the time period ($T$) of the pendulum?",
+      "options": {
+        "a": "$0.5 \\\\text{ s}$",
+        "b": "$2.0 \\\\text{ s}$",
+        "c": "$4.0 \\\\text{ s}$",
+        "d": "$20 \\\\text{ s}$"
+      },
+      "correctAnswer": "B",
+      "explanation": "Time period $T = \\\\text{Total Time} / \\\\text{Number of Oscillations}$. $T = 40 \\\\text{ s} / 20 = 2.0 \\\\text{ s}$.",
+      "subtopic": "Time Period Calculation (Numerical)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "In a simple pendulum undergoing SHM, at which position is the kinetic energy maximum?",
+      "options": {
+        "a": "At the extreme positions.",
+        "b": "At the mean position.",
+        "c": "Midway between the mean and extreme positions.",
+        "d": "Kinetic energy is constant throughout the motion."
+      },
+      "correctAnswer": "B",
+      "explanation": "Velocity is maximum at the mean position, hence kinetic energy is maximum there. Potential energy is zero at this point.",
+      "subtopic": "Energy in SHM (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "The distance between two consecutive crests or troughs in a transverse wave is called the:",
+      "options": {
+        "a": "Amplitude",
+        "b": "Period",
+        "c": "Frequency",
+        "d": "Wavelength ($\\\\lambda$)"
+      },
+      "correctAnswer": "D",
+      "explanation": "Wavelength ($\\\\lambda$) is the spatial period of the wave, measured as the distance between identical points on consecutive cycles.",
+      "subtopic": "Wavelength Definition (Theory)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "A wave in which the particles of the medium oscillate perpendicular to the direction of wave propagation is called a:",
+      "options": {
+        "a": "Longitudinal wave",
+        "b": "Mechanical wave",
+        "c": "Electromagnetic wave",
+        "d": "Transverse wave"
+      },
+      "correctAnswer": "D",
+      "explanation": "Transverse waves, such as light and water ripples, have particle displacement perpendicular to the wave's direction of travel.",
+      "subtopic": "Types of Waves (Theory)",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "A simple pendulum takes $4.0 \\\\text{ s}$ to complete one oscillation on Earth ($g = 9.8 \\\\text{ m/s}^2$). What is the approximate length ($l$) of the pendulum? (Use $\\\\pi = 3.14$)",
+      "options": {
+        "a": "$0.99 \\\\text{ m}$",
+        "b": "$2.0 \\\\text{ m}$",
+        "c": "$4.0 \\\\text{ m}$",
+        "d": "$9.8 \\\\text{ m}$"
+      },
+      "correctAnswer": "C",
+      "explanation": "From $T = 2\\\\pi \\\\sqrt{\\\\frac{l}{g}}$, we get $l = g \\\\frac{T^2}{4\\\\pi^2}$. $l \\\\approx 9.8 \\\\text{ m/s}^2 \\\\times (4.0 \\\\text{ s})^2 / (4 \\\\times (3.14)^2) \\\\approx 9.8 \\\\times 16 / 39.44 \\\\approx 4.0 \\\\text{ m}$.",
+      "subtopic": "Pendulum Length Calculation (Numerical)",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "What is the relationship between Time Period ($T$) and Frequency ($f$)?",
+      "options": {
+        "a": "$T = f$",
+        "b": "$T = f^2$",
+        "c": "$T = 1/f$",
+        "d": "$T = 2\\\\pi f$"
+      },
+      "correctAnswer": "C",
+      "explanation": "Time period is the time for one cycle, and frequency is the number of cycles per second; they are reciprocal quantities: $T = 1/f$.",
+      "subtopic": "Period and Frequency Formula",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "The unit of frequency is Hertz (Hz), which is equivalent to:",
+      "options": {
+        "a": "seconds (s)",
+        "b": "metres per second (m/s)",
+        "c": "cycles per second ($s^{-1}$)",
+        "d": "metres (m)"
+      },
+      "correctAnswer": "C",
+      "explanation": "Hertz is defined as one cycle per second ($1\\\\text{ Hz} = 1\\\\text{ cycle/s}$ or $1\\\\text{ s}^{-1}$).",
+      "subtopic": "Frequency Unit (Theory)",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "The expression for the speed of sound ($v$) in an ideal gas at temperature $T$ is proportional to:",
+      "options": {
+        "a": "$T$",
+        "b": "$1/T$",
+        "c": "$\\\\sqrt{T}$",
+        "d": "$1/\\\\sqrt{T}$"
+      },
+      "correctAnswer": "C",
+      "explanation": "The speed of sound is proportional to the square root of the absolute temperature, $v \\\\propto \\\\sqrt{T}$, as derived from the relationship $v=\\\\sqrt{\\\\frac{\\\\gamma RT}{M}}$.",
+      "subtopic": "Speed of Sound Formula (Conceptual)",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "questionNumber": 15,
+      "questionText": "If the acceleration due to gravity ($g$) on a celestial body is four times that of Earth ($4g$), how would the time period of a simple pendulum on that body compare to its time period on Earth?",
+      "options": {
+        "a": "It would be four times greater.",
+        "b": "It would be half as much.",
+        "c": "It would be twice as great.",
+        "d": "It would be one-fourth as much."
+      },
+      "correctAnswer": "B",
+      "explanation": "Since $T \\\\propto 1/\\\\sqrt{g}$, increasing $g$ by 4 times means the new period is $T' \\\\propto 1/\\\\sqrt{4g} = (1/2) \\\\times 1/\\\\sqrt{g}$. The period would be half as much.",
+      "subtopic": "Pendulum Time Period (Numerical/Conceptual)",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}
+

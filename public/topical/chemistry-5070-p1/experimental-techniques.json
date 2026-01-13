@@ -1,0 +1,257 @@
+{
+  "paperId": "chemistry-5070-topical-p1-experimental-techniques",
+  "paperType": "topical-p1",
+  "subjectCode": "5070",
+  "subjectName": "Chemistry",
+  "title": "Experimental Techniques",
+  "topic": "Experimental Techniques",
+  "totalQuestions": 14,
+  "questions": [
+    {
+      "questionNumber": 1,
+      "questionText": "In paper chromatography a substance has Rf = 0.40 in solvent A and Rf = 0.60 in solvent B. What does this suggest?",
+      "options": {
+        "A": "It is more soluble in solvent B",
+        "B": "It is a mixture of two compounds",
+        "C": "It decomposes during chromatography",
+        "D": "It is less polar than the solvent"
+      },
+      "correctAnswer": "A",
+      "explanation": "Higher Rf indicates the substance travels further with the solvent, implying greater solubility in solvent B.",
+      "keyConcept": "Interpreting Rf values",
+      "howToSolve": ["Recall definition of Rf", "Link larger Rf to greater solubility in the mobile phase"],
+      "topic": "Chromatography",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 2,
+      "questionText": "During fractional distillation of an ethanol–water mixture, the boiling point of the distillate decreases over time because the mixture becomes:",
+      "options": {
+        "A": "Richer in water",
+        "B": "Richer in ethanol",
+        "C": "Lower in atmospheric pressure",
+        "D": "Decomposed ethanol"
+      },
+      "correctAnswer": "B",
+      "explanation": "Ethanol is more volatile, so early fractions contain more ethanol, reducing the boiling point of the distillate.",
+      "keyConcept": "Fractional distillation behaviour",
+      "howToSolve": ["Recognise the more volatile component distils first", "Relate increasing ethanol content to lower boiling temperature"],
+      "topic": "Separation techniques",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 3,
+      "questionText": "A student obtains needle-shaped crystals by slow cooling during recrystallisation because slow cooling:",
+      "options": {
+        "A": "Excludes impurities better",
+        "B": "Allows more controlled crystal growth",
+        "C": "Makes solvent evaporate slower",
+        "D": "Reduces nucleation sites"
+      },
+      "correctAnswer": "B",
+      "explanation": "Slow cooling provides time for molecules to arrange into well-defined crystals, controlling growth.",
+      "keyConcept": "Crystallisation kinetics",
+      "howToSolve": ["Recall that slow cooling favours orderly crystal formation", "Choose the option highlighting controlled growth"],
+      "topic": "Purification",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 4,
+      "questionText": "Electrolysis of water produces hydrogen and oxygen gases in a volume ratio of 2:1. What is the corresponding mass ratio?",
+      "options": {
+        "A": "1:8",
+        "B": "1:16",
+        "C": "1:32",
+        "D": "2:1"
+      },
+      "correctAnswer": "A",
+      "explanation": "Equation 2H₂O → 2H₂ + O₂ gives 4 g H₂ and 32 g O₂, a mass ratio of 1:8.",
+      "keyConcept": "Stoichiometry of electrolysis",
+      "howToSolve": ["Use balanced equation to relate moles and masses", "Calculate the mass ratio of gases"],
+      "topic": "Electrolysis",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 5,
+      "questionText": "In paper chromatography the solvent front travels 12 cm. Spots with Rf 0.25 and 0.75 appear. What is the distance between the spots?",
+      "options": {
+        "A": "3 cm",
+        "B": "6 cm",
+        "C": "9 cm",
+        "D": "12 cm"
+      },
+      "correctAnswer": "B",
+      "explanation": "Positions are 0.25 × 12 = 3 cm and 0.75 × 12 = 9 cm from the origin; distance between them is 6 cm.",
+      "keyConcept": "Applying Rf calculations",
+      "howToSolve": ["Multiply Rf by solvent front distance for each spot", "Subtract positions to get separation"],
+      "topic": "Chromatography",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 6,
+      "questionText": "A pure liquid boils at 80 °C at 100 kPa. At higher altitude (70 kPa) it will boil at:",
+      "options": {
+        "A": "Above 80 °C",
+        "B": "Below 80 °C",
+        "C": "Exactly 80 °C",
+        "D": "An indeterminate temperature"
+      },
+      "correctAnswer": "B",
+      "explanation": "Lower external pressure reduces the boiling point because the liquid needs less vapour pressure to boil.",
+      "keyConcept": "Boiling point and pressure",
+      "howToSolve": ["Recall the relationship between external pressure and boiling point", "Select the option indicating a lower boiling point"],
+      "topic": "Physical properties",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 7,
+      "questionText": "A pure compound melts sharply at 120 °C. An impure sample would:",
+      "options": {
+        "A": "Melt at 120 °C",
+        "B": "Melt below 120 °C",
+        "C": "Melt above 120 °C",
+        "D": "Not melt"
+      },
+      "correctAnswer": "B",
+      "explanation": "Impurities generally lower and broaden the melting range compared with the pure substance.",
+      "keyConcept": "Melting point as purity criterion",
+      "howToSolve": ["Remember the effect of impurities on melting point", "Choose the option describing lowering"],
+      "topic": "Purity analysis",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 8,
+      "questionText": "A substance with Rf = 0.80 in chromatography is:",
+      "options": {
+        "A": "More soluble in the mobile phase than stationary phase",
+        "B": "Less soluble in the mobile phase than stationary phase",
+        "C": "A metal ion",
+        "D": "Decomposing during the experiment"
+      },
+      "correctAnswer": "A",
+      "explanation": "An Rf close to 1 indicates strong attraction to the mobile phase relative to the stationary phase.",
+      "keyConcept": "Rf interpretation",
+      "howToSolve": ["Recall Rf = distance compound / solvent front", "Link high Rf to strong affinity for the mobile phase"],
+      "topic": "Chromatography",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 9,
+      "questionText": "Fractional distillation separates liquids primarily based on differences in:",
+      "options": {
+        "A": "Density",
+        "B": "Boiling point",
+        "C": "Solubility",
+        "D": "Molecular size"
+      },
+      "correctAnswer": "B",
+      "explanation": "Separation is achieved because components have different boiling points, allowing them to vaporise at different temperatures.",
+      "keyConcept": "Principle of fractional distillation",
+      "howToSolve": ["Identify the property controlling vapourisation", "Select boiling point"],
+      "topic": "Separation techniques",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 10,
+      "questionText": "Slow cooling during recrystallisation produces larger crystals because:",
+      "options": {
+        "A": "Impurities are excluded more effectively",
+        "B": "Nucleation occurs more slowly than crystal growth",
+        "C": "Solvent evaporates faster",
+        "D": "Solution becomes supersaturated faster"
+      },
+      "correctAnswer": "B",
+      "explanation": "Fewer nuclei form, allowing existing crystals to grow larger before the solution reaches equilibrium.",
+      "keyConcept": "Crystal growth mechanics",
+      "howToSolve": ["Recall difference between nucleation and growth rates", "Link slow cooling to larger crystal size"],
+      "topic": "Purification",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 11,
+      "questionText": "A mixture of sand, salt, and water is best separated to obtain dry sand and dry salt by:",
+      "options": {
+        "A": "Filtration followed by evaporation and crystallisation",
+        "B": "Evaporation, filtration, then distillation",
+        "C": "Filtration followed by evaporation to dryness",
+        "D": "Filtration, evaporating the filtrate, washing and drying the residue"
+      },
+      "correctAnswer": "D",
+      "explanation": "Filter to remove sand, evaporate the filtrate for salt, and wash/dry the sand residue to remove remaining salt solution.",
+      "keyConcept": "Selecting separation sequences",
+      "howToSolve": ["Consider physical properties of each component", "Plan a stepwise separation addressing both phases"],
+      "topic": "Separation techniques",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "questionNumber": 12,
+      "questionText": "In paper chromatography a substance travels 8 cm while the solvent front travels 10 cm. What is the Rf value?",
+      "options": {
+        "A": "0.8",
+        "B": "1.25",
+        "C": "8.0",
+        "D": "18.0"
+      },
+      "correctAnswer": "A",
+      "explanation": "Rf = distance moved by substance ÷ solvent front = 8 ÷ 10 = 0.8.",
+      "keyConcept": "Calculating Rf",
+      "howToSolve": ["Apply the Rf formula", "Divide substance distance by solvent distance"],
+      "topic": "Chromatography",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 13,
+      "questionText": "What is the best method to obtain pure water from seawater?",
+      "options": {
+        "A": "Filtration",
+        "B": "Chromatography",
+        "C": "Simple distillation",
+        "D": "Fractional distillation"
+      },
+      "correctAnswer": "C",
+      "explanation": "Simple distillation separates water from dissolved salts by boiling and condensing the vapour.",
+      "keyConcept": "Separation of solvent and solute",
+      "howToSolve": ["Recognise seawater as salt solution", "Choose distillation to recover pure water"],
+      "topic": "Separation techniques",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "questionNumber": 14,
+      "questionText": "Chromatography of two substances A (Rf 0.25) and B (Rf 0.75) gives a mixture spot with Rf values 0.25 and 0.50. What conclusion can be drawn?",
+      "options": {
+        "A": "The mixture contains A and B",
+        "B": "A new substance has formed",
+        "C": "Substance A has decomposed",
+        "D": "Substance B is impure"
+      },
+      "correctAnswer": "B",
+      "explanation": "The appearance of a spot with Rf 0.50 indicates a component not matching A or B, suggesting formation of a new substance.",
+      "keyConcept": "Interpreting chromatograms",
+      "howToSolve": ["Compare sample Rf values to standards", "Identify unmatched spots as new components"],
+      "topic": "Chromatography",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}
+
+
+
+
+
+
+
+
